@@ -1,0 +1,347 @@
+{
+ "data": "2026-11-29",
+ "generato": "2026-11-29T14:00:43.205060+00:00",
+ "aree": {
+  "Italia": {
+   "temi": [],
+   "fonti": {
+    "google_trends": [
+     {
+      "ricerca": "motogp",
+      "paese": "IT",
+      "volume": 10000,
+      "volume_testo": "10000+",
+      "notizia": "LIVE MotoGP, alle 14 il GP di Valencia: Bez in pole, ultima corsa di Marc Marquez nel Motomondiale",
+      "url": "https://www.gazzetta.it/Moto/moto-GP/29-11-2026/live-motogp-valencia-la-diretta-della-gara-gp-valencia.shtml"
+     },
+     {
+      "ricerca": "ucraina",
+      "paese": "IT",
+      "volume": 5000,
+      "volume_testo": "5000+",
+      "notizia": "«Invasione dell'Ucraina poco probabile»: il report di Vannacci a Di Maio, 8 giorni prima dell'attacco di Putin",
+      "url": "https://www.corriere.it/politica/26_novembre_29/l-invasione-dell-ucraina-poco-probabile-il-report-di-vannacci-a-di-maio-8-giorni-prima-dell-attacco-di-putin-c1a6ffd1-45be-47f5-85f8-476443172xlk.shtml"
+     },
+     {
+      "ricerca": "ponte di legno",
+      "paese": "IT",
+      "volume": 1000,
+      "volume_testo": "1000+",
+      "notizia": "Terribile incidente nella notte, coinvolti 5 ragazzi: in azione 3 elicotteri",
+      "url": "https://www.ildolomiti.it/cronaca/2026/terribile-incidente-nella-notte-coinvolti-5-ragazzi-in-azione-3-elicotteri"
+     },
+     {
+      "ricerca": "ficarra e picone",
+      "paese": "IT",
+      "volume": 1000,
+      "volume_testo": "1000+",
+      "notizia": "Da Noi a Ruota Libera, Fialdini cancellata (con Marco Liorni): come cambia la programmazione di Rai 1",
+      "url": "https://www.libero.it/magazine/news/da-noi-a-ruota-libera-l-eredita-puntata-cancellata-domenica-29-novembre-2026-233438"
+     },
+     {
+      "ricerca": "juventus next gen - dolomiti bellunesi",
+      "paese": "IT",
+      "volume": 1000,
+      "volume_testo": "1000+",
+      "notizia": "Serie C | Juventus Next Gen-Dolomiti Bellunesi | Le formazioni ufficiali",
+      "url": "https://www.juventus.com/it/news/articoli/serie-c-juventus-next-gen-dolomiti-bellunesi-le-formazioni-ufficiali"
+     },
+     {
+      "ricerca": "picone",
+      "paese": "IT",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "Le fragole di Ficarra e Picone, Huppert scrittrice, la recita di Mastandrea, De Niro nonno Fotter e altri 6 film al cinema o in digitale",
+      "url": "https://www.corriere.it/spettacoli/cinema-serie-tv/cards/le-fragole-di-ficarra-e-picone-huppert-scrittrice-la-recita-di-mastandrea-de-niro-nonno-fotter-e-altri-6-film-al-cinema-o-in/la-notte-delle-fragole-nelle-sale_principale.shtml"
+     },
+     {
+      "ricerca": "modena - padova",
+      "paese": "IT",
+      "volume": 200,
+      "volume_testo": "200+",
+      "notizia": "Modena-Padova: le formazioni ufficiali",
+      "url": "https://modenacalcio.com/modena-padova-878/"
+     },
+     {
+      "ricerca": "lavoro nero",
+      "paese": "IT",
+      "volume": 200,
+      "volume_testo": "200+",
+      "notizia": "Lavoro nero a Girifalco: sospesa un'attività commerciale e sanzioni per oltre 10mila euro",
+      "url": "https://www.lanuovacalabria.it/lavoro-nero-a-girifalco-sospesa-un-attivita-commerciale-e-sanzioni-per-oltre-10mila-euro"
+     },
+     {
+      "ricerca": "brindisi report",
+      "paese": "IT",
+      "volume": 200,
+      "volume_testo": "200+",
+      "notizia": "Crollo di calcinacci su un'auto in sosta, a bordo un neonato: traffico bloccato e forti disagi",
+      "url": "https://www.brindisireport.it/cronaca/san-pietro-vernotico-crollo-calcinacci-auto-strada-chiusa-traffico-bloccato-disagi.html"
+     },
+     {
+      "ricerca": "cateno de luca",
+      "paese": "IT",
+      "volume": 200,
+      "volume_testo": "200+",
+      "notizia": "Mille euro per una cena con Cateno: il tour ‘gastro-politico’ di De Luca",
+      "url": "https://www.repubblica.it/politica/2026/11/29/news/cena_mille_euro_cateno_de_luca_finanziamenti-425758729/"
+     }
+    ]
+   }
+  },
+  "Europa": {
+   "temi": [],
+   "fonti": {
+    "google_trends": [
+     {
+      "ricerca": "sunderland vs spurs",
+      "paese": "GB",
+      "volume": 20000,
+      "volume_testo": "20000+",
+      "notizia": "Sunderland vs Tottenham Hotspur: Premier League preview, team news, stats & head-to-head",
+      "url": "https://www.bbc.co.uk/sport/football/live/cm3egnvne1dyt"
+     },
+     {
+      "ricerca": "jess thorup",
+      "paese": "DE",
+      "volume": 5000,
+      "volume_testo": "5000+",
+      "notizia": "Nach Sieglosserie: 1. FC Union Berlin trennt sich von Trainer Mauro Lustrinelli",
+      "url": "https://www.sportschau.de/regional/rbb/rbb-1-fc-union-berlin-trennt-sich-von-trainer-mauro-lustrinelli-100.html"
+     },
+     {
+      "ricerca": "marc marquez",
+      "paese": "FR",
+      "volume": 5000,
+      "volume_testo": "5000+",
+      "notizia": "Grand Prix de Valence 2026 : Victoire de Raul Fernandez",
+      "url": "https://www.lequipe.fr/Moto/course-en-direct/grand-prix-de-valence-motogp-2026/course-live/1108"
+     },
+     {
+      "ricerca": "freiburg – rb leipzig",
+      "paese": "DE",
+      "volume": 2000,
+      "volume_testo": "2000+",
+      "notizia": "Nächster Anlauf gegen Top-Gegner: Der SC Freiburg ein Spitzenteam? Nur eine Sache fehlt noch",
+      "url": "https://www.sportschau.de/regional/swr/swr-der-sc-freiburg-ein-spitzenteam-nur-eine-sache-fehlt-noch-100.html"
+     },
+     {
+      "ricerca": "ukraine",
+      "paese": "FR",
+      "volume": 2000,
+      "volume_testo": "2000+",
+      "notizia": "‘You’re constantly on alert’: keeping Ukraine’s trains running under threat of drone attacks",
+      "url": "https://www.theguardian.com/world/2026/nov/29/keeping-ukraine-trains-running-threat-drone-attacks"
+     },
+     {
+      "ricerca": "depor barca",
+      "paese": "ES",
+      "volume": 2000,
+      "volume_testo": "2000+",
+      "notizia": "Deportivo - Barcelona, en directo: previa y última hora de LaLiga EA Sports, hoy, en vivo",
+      "url": "https://as.com/futbol/primera/deportivo-barcelona-en-directo-previa-y-ultima-hora-de-laliga-ea-sports-hoy-en-vivo-f202611-d/"
+     },
+     {
+      "ricerca": "dordogne",
+      "paese": "FR",
+      "volume": 1000,
+      "volume_testo": "1000+",
+      "notizia": "« C’est du gagnant-gagnant » : en Dordogne, la police et des associations spécialisées s’unissent pour mieux accueillir les personnes en situation de handicap intellectuel",
+      "url": "https://www.sudouest.fr/dordogne/c-est-du-gagnant-gagnant-en-dordogne-la-police-et-des-associations-specialisees-s-unissent-pour-mieux-accueillir-les-personnes-en-situation-de-handicap-intellectuel-31695241.php"
+     },
+     {
+      "ricerca": "motogp",
+      "paese": "GB",
+      "volume": 1000,
+      "volume_testo": "1000+",
+      "notizia": "Grand Prix of Valencia LIVE – Marc Marquez starts from the front row for last-ever race before retirement",
+      "url": "https://www.tntsports.co.uk/moto/grand-prix-valencia/2026/grand-prix-of-valencia-live-marc-marquez-starts-from-the-front-row-for-last-ever-race-before-retirement_lci50031939/liveevent.shtml"
+     },
+     {
+      "ricerca": "trey nyoni",
+      "paese": "GB",
+      "volume": 1000,
+      "volume_testo": "1000+",
+      "notizia": "Liverpool tipped to sell Ryan Gravenberch with Trey Nyoni decision coming",
+      "url": "https://www.football365.com/news/ryan-gravenberch-sale-trey-nyoni-decision-liverpool"
+     },
+     {
+      "ricerca": "violent night 2",
+      "paese": "GB",
+      "volume": 1000,
+      "volume_testo": "1000+",
+      "notizia": "Violent Night 2: David Harbour Explains Why Extreme Gore Isn’t the Point of the Franchise",
+      "url": "https://www.yahoo.com/entertainment/movies/articles/violent-night-2-david-harbour-205635213.html"
+     },
+     {
+      "ricerca": "brighton – newcastle",
+      "paese": "FR",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "Brighton & Hove Albion vs Newcastle United: Premier League preview, team news, stats & head-to-head",
+      "url": "https://www.bbc.com/sport/football/live/cmj4re5e481jt"
+     },
+     {
+      "ricerca": "fulham – bournemouth",
+      "paese": "FR",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "Fulham vs Bournemouth predictions: Chris Sutton on Premier League game",
+      "url": "https://www.bbc.com/sport/football/articles/c67027qyz1kwo"
+     },
+     {
+      "ricerca": "ronald araújo",
+      "paese": "GB",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "Everton v Liverpool team news: Araujo benched",
+      "url": "https://www.fantasyfootballscout.co.uk/2026/11/29/everton-v-liverpool-team-news-araujo-benched/"
+     },
+     {
+      "ricerca": "harrison armstrong",
+      "paese": "GB",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "David Moyes says Harrison Armstrong has become a ‘big player’ for Everton",
+      "url": "https://www.toffeeweb.com/season/26-27/news/david-moyes-says-harrison-armstrong-has-become-a-big-player-for-everton/"
+     },
+     {
+      "ricerca": "brighton – newcastle",
+      "paese": "DE",
+      "volume": 200,
+      "volume_testo": "200+",
+      "notizia": "Brighton & Hove Albion vs Newcastle United: Premier League preview, team news, stats & head-to-head",
+      "url": "https://www.bbc.com/sport/football/live/cmj4re5e481jt"
+     }
+    ]
+   }
+  },
+  "Mondo": {
+   "temi": [],
+   "fonti": {
+    "google_trends": [
+     {
+      "ricerca": "ben stiller",
+      "paese": "US",
+      "volume": 5000,
+      "volume_testo": "5000+",
+      "notizia": "‘Focker In-Law’ Review: Ariana Grande Steals the Show",
+      "url": "https://www.nytimes.com/2026/11/25/movies/focker-in-law-review.html"
+     },
+     {
+      "ricerca": "pat freiermuth",
+      "paese": "US",
+      "volume": 2000,
+      "volume_testo": "2000+",
+      "notizia": "Friday’s game gives Steelers fans a chance to chime in on recent events",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/fridays-game-gives-steelers-fans-a-chance-to-chime-in-on-recent-events"
+     },
+     {
+      "ricerca": "fulham x bournemouth",
+      "paese": "BR",
+      "volume": 2000,
+      "volume_testo": "2000+",
+      "notizia": "Fulham x AFC Bournemouth ao vivo hoje: onde assistir na TV e online?",
+      "url": "https://www.goal.com/br/not%C3%ADcias/fulham-x-afc-bournemouth-ao-vivo-hoje-onde-assistir-na-tv-e-online/blt10d8ca832e6c5ef2"
+     },
+     {
+      "ricerca": "delimitation bill 2026",
+      "paese": "IN",
+      "volume": 2000,
+      "volume_testo": "2000+",
+      "notizia": "Prime Minister reiterates commitment to women’s empowerment, says Nari Shakti Vandan amendment is the need of the hour",
+      "url": "https://www.narendramodi.in/prime-minister-narendra-modi-reiterates-commitment-to-women-s-empowerment-says-nari-shakti-vandan-amendment-is-the-need-of-the-hour"
+     },
+     {
+      "ricerca": "sunderland vs spurs",
+      "paese": "IN",
+      "volume": 2000,
+      "volume_testo": "2000+",
+      "notizia": "Sunderland vs Tottenham Hotspur: Premier League preview, team news, stats & head-to-head",
+      "url": "https://www.bbc.com/sport/football/live/cm3egnvne1dyt"
+     },
+     {
+      "ricerca": "palace vs hull",
+      "paese": "US",
+      "volume": 1000,
+      "volume_testo": "1000+",
+      "notizia": "Crystal Palace vs Hull City: Premier League preview, team news, stats & head-to-head",
+      "url": "https://www.bbc.com/sport/football/live/c64gnd9dgzklt"
+     },
+     {
+      "ricerca": "brighton x newcastle",
+      "paese": "BR",
+      "volume": 1000,
+      "volume_testo": "1000+",
+      "notizia": "Brighton & Hove Albion x Newcastle United ao vivo hoje: onde assistir na TV e por streaming?",
+      "url": "https://www.goal.com/br/not%C3%ADcias/brighton-and-hove-albion-x-newcastle-united-ao-vivo-hoje-onde-assistir-na-tv-e-por-streaming/blte8ee242c5002754b"
+     },
+     {
+      "ricerca": "brighton vs newcastle",
+      "paese": "IN",
+      "volume": 1000,
+      "volume_testo": "1000+",
+      "notizia": "Brighton & Hove Albion vs Newcastle United: Premier League preview, team news, stats & head-to-head",
+      "url": "https://www.bbc.com/sport/football/live/cmj4re5e481jt"
+     },
+     {
+      "ricerca": "sassuolo vs napoli",
+      "paese": "IN",
+      "volume": 1000,
+      "volume_testo": "1000+",
+      "notizia": "Sassuolo vs Napoli Bet Builder Tips Today (2pm KO): Hojlund headlines our 9/1 treble",
+      "url": "https://www.squawka.com/en/news/sassuolo-vs-napoli-bet-builder-tips-today-29-11-2026/"
+     },
+     {
+      "ricerca": "brighton vs newcastle",
+      "paese": "US",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "Brighton & Hove Albion vs Newcastle United: Premier League preview, team news, stats & head-to-head",
+      "url": "https://www.bbc.com/sport/football/live/cmj4re5e481jt"
+     },
+     {
+      "ricerca": "cbs news sunday morning cbs news sunday morning",
+      "paese": "US",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "Weekend cold front coming to Houston. Here’s when it’ll arrive",
+      "url": "https://www.houstonchronicle.com/news/houston-weather/forecast/article/weekend-houston-cold-front-texas-wind-22552127.php"
+     },
+     {
+      "ricerca": "coreia do sul",
+      "paese": "BR",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "Agência de espionagem da Coreia do Sul diz que está 'monitorando' suposta visita secreta de Kim Jong-un a Xi Jinping",
+      "url": "https://oglobo.globo.com/mundo/noticia/2026/11/28/agencia-de-espionagem-da-coreia-do-sul-diz-que-esta-monitorando-possivel-visita-de-kim-jong-un-a-xi-jinping.ghtml"
+     },
+     {
+      "ricerca": "fulham",
+      "paese": "BR",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "Fulham vs Bournemouth Confirmed Lineups",
+      "url": "https://www.whoscored.com/news/yR-54ZciLkm3zVVqyTICkA/show/cng112-20261129-fulham-vs-bournemouth-confirmed-lineup-1795957281"
+     },
+     {
+      "ricerca": "fulham vs bournemouth",
+      "paese": "IN",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "Fulham vs Bournemouth: Premier League preview, team news, stats & head-to-head",
+      "url": "https://www.bbc.com/sport/football/live/c623jg0g3nz7t"
+     },
+     {
+      "ricerca": "fulham vs bournemouth",
+      "paese": "US",
+      "volume": 200,
+      "volume_testo": "200+",
+      "notizia": "Fulham vs Bournemouth: Premier League preview, team news, stats & head-to-head",
+      "url": "https://www.bbc.com/sport/football/live/c623jg0g3nz7t"
+     }
+    ]
+   }
+  }
+ }
+}

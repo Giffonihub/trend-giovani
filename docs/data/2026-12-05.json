@@ -1,0 +1,347 @@
+{
+ "data": "2026-12-05",
+ "generato": "2026-12-05T14:05:50.089293+00:00",
+ "aree": {
+  "Italia": {
+   "temi": [],
+   "fonti": {
+    "google_trends": [
+     {
+      "ricerca": "garofano",
+      "paese": "IT",
+      "volume": 2000,
+      "volume_testo": "2000+",
+      "notizia": "Garlasco, indagato anche l’ex generale Garofano: il mistero delle analisi mai trasmesse ai pm",
+      "url": "https://www.lastampa.it/cronaca/2026/12/05/news/garlasco-garofano-indagato-ris-analisi-dna-pedali-bici-stasi-15819372/"
+     },
+     {
+      "ricerca": "moregallo",
+      "paese": "IT",
+      "volume": 2000,
+      "volume_testo": "2000+",
+      "notizia": "Moregallo: 77enne rinvenuto privo di vita nelle acque del Lago",
+      "url": "https://www.leccoonline.com/notizie/100564/moregallo-77enne-rinvenuto-privo-di-vita-nelle-acque-del-lago"
+     },
+     {
+      "ricerca": "campobasso - pescara",
+      "paese": "IT",
+      "volume": 1000,
+      "volume_testo": "1000+",
+      "notizia": "Calcio: domani prima uscita del Pescara con la presidenza Fraccastoro",
+      "url": "https://www.ansa.it/abruzzo/notizie/2026/12/04/calcio-domani-prima-uscita-del-pescara-con-la-presidenza-fraccastoro_29f66c2c-ff24-48ac-86c3-b808844eabf4.html"
+     },
+     {
+      "ricerca": "elon musk",
+      "paese": "IT",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "Malore per il padre di Elon Musk, ricoverato in terapia intensiva all’Umberto I di Roma",
+      "url": "https://roma.repubblica.it/cronaca/2026/12/05/news/errol_musk_padre_elon_malore_terapia_intensiva-425774536/"
+     },
+     {
+      "ricerca": "cesena - carrarese",
+      "paese": "IT",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "Cesena-Carrarese: Formazioni ufficiali e Cronaca in diretta",
+      "url": "https://www.virgilio.it/sport/dirette/live/serie-b/5-12-2026/cesena-carrarese/2670810/"
+     },
+     {
+      "ricerca": "wall street",
+      "paese": "IT",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "OpenAI misses revenue targets; tech shares see a sell-off",
+      "url": "https://www.repubblica.it/en/economy/2026/12/04/news/openai_misses_revenue_targets_tech_shares_see_a_sell-off-425771696/"
+     },
+     {
+      "ricerca": "monza como formazioni",
+      "paese": "IT",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "LIVE Alle 15 Monza-Como: Juric punta su Varela, Fabregas di nuovo con i big dal 1'. E c'è Caqueret",
+      "url": "https://www.gazzetta.it/calcio/squadre/monza/notizie/05-12-2026/monza-como-live-risultato-e-gol-in-diretta-serie-a.shtml"
+     },
+     {
+      "ricerca": "monza vs como",
+      "paese": "IT",
+      "volume": 200,
+      "volume_testo": "200+",
+      "notizia": "Monza recibirá a Como 1907 por la fecha 14",
+      "url": "https://anecdotarios.com/2026/12/05/monza-vs-como-1907-previa-horario-y-como-llegan-para-la-fecha-14/"
+     },
+     {
+      "ricerca": "jsw combat",
+      "paese": "IT",
+      "volume": 200,
+      "volume_testo": "200+",
+      "notizia": "JSW unveils new 41 lakh plug-in hybrid SUV in India",
+      "url": "https://fuelcellsworks.com/2026/12/03/battery/india-s-jsw-launches-41-lakh-plug-in-hybrid-suv-using-chinese-technology-as-it-targets-one-million-cars-by-2030"
+     },
+     {
+      "ricerca": "marco carnesecchi",
+      "paese": "IT",
+      "volume": 100,
+      "volume_testo": "100+",
+      "notizia": "Coppa Italia: Vicario salva la Juve con il vestito da Superman: che parata su Bowie! Video",
+      "url": "https://mediasetinfinity.mediaset.it/video/coppaitalia/vicario-salva-la-juve-con-il-vestito-da-superman-che-parata-su-bowie_F313474102022C07"
+     }
+    ]
+   }
+  },
+  "Europa": {
+   "temi": [],
+   "fonti": {
+    "google_trends": [
+     {
+      "ricerca": "man united",
+      "paese": "GB",
+      "volume": 20000,
+      "volume_testo": "20000+",
+      "notizia": "Man Utd fans group tries to block team from leaving training ground",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqn0de2xn63wo"
+     },
+     {
+      "ricerca": "union berlin – hsv",
+      "paese": "DE",
+      "volume": 5000,
+      "volume_testo": "5000+",
+      "notizia": "Liveticker | 1. FC Union Berlin - Hamburger SV : | 12. Spieltag | Bundesliga 2026/27",
+      "url": "https://www.kicker.de/union-gegen-hsv-2026-bundesliga-5226914/ticker"
+     },
+     {
+      "ricerca": "hedegart",
+      "paese": "FR",
+      "volume": 5000,
+      "volume_testo": "5000+",
+      "notizia": "Première victoire de la saison pour Julia Simon, sur la poursuite d'Hochfilzen",
+      "url": "https://www.lequipe.fr/Biathlon/Actualites/Premiere-victoire-de-la-saison-pour-julia-simon-sur-la-poursuite-d-hochfilzen/1748619"
+     },
+     {
+      "ricerca": "leverkusen – mönchengladbach",
+      "paese": "DE",
+      "volume": 2000,
+      "volume_testo": "2000+",
+      "notizia": "Fohlen mit gleicher Startelf wie in Bremen",
+      "url": "https://www.borussia.de/news/fohlen-mit-gleicher-startelf-wie-in-bremen"
+     },
+     {
+      "ricerca": "cyberattaque",
+      "paese": "FR",
+      "volume": 2000,
+      "volume_testo": "2000+",
+      "notizia": "\"Quatre millions de pans d'intimité dans la nature\": l'inquiétude grandit après le piratage massif de données médicales au CHU de Bordeaux",
+      "url": "https://france3-regions.franceinfo.fr/nouvelle-aquitaine/gironde/bordeaux/quatre-millions-de-pans-d-intimite-dans-la-nature-l-inquietude-grandit-apres-le-piratage-massif-de-donnees-medicales-au-chu-de-bordeaux-3460895.html"
+     },
+     {
+      "ricerca": "bradley barcola",
+      "paese": "GB",
+      "volume": 2000,
+      "volume_testo": "2000+",
+      "notizia": "Virgil van Dijk urges Bradley Barcola to find consistency after hero moment",
+      "url": "https://www.espn.co.uk/football/story/_/id/50675960/bradley-barcola-liverpool-virgil-van-dijk"
+     },
+     {
+      "ricerca": "regionalliga nordost",
+      "paese": "DE",
+      "volume": 1000,
+      "volume_testo": "1000+",
+      "notizia": "Im Livestream: Meister Lok Leipzig kommt zum FCM II",
+      "url": "https://magdeburg-fussball.de/news/lok-leipzig-fcm-live-stream-wer-uebertraegt-regionalliga-nordost-4365311"
+     },
+     {
+      "ricerca": "jäger",
+      "paese": "DE",
+      "volume": 1000,
+      "volume_testo": "1000+",
+      "notizia": "Bleiverbot in Europa: Diese Fristen müssen Jäger und Angler unbedingt kennen",
+      "url": "https://www.pirsch.de/news/bleiverbot-europa-diese-fristen-muessen-jaeger-angler-unbedingt-kennen-44305"
+     },
+     {
+      "ricerca": "racing",
+      "paese": "ES",
+      "volume": 1000,
+      "volume_testo": "1000+",
+      "notizia": "Today on Sky Sports Racing: Chepstow and Newcastle",
+      "url": "https://www.skysports.com/racing/news/13619908/today-on-sky-sports-racing-chepstow-and-newcastle"
+     },
+     {
+      "ricerca": "lotería",
+      "paese": "ES",
+      "volume": 1000,
+      "volume_testo": "1000+",
+      "notizia": "Comprobar Lotería Nacional hoy, en directo: resultados, números, décimo ganador y premios del sorteo del ju...",
+      "url": "https://www.abc.es/loterias/loteria-nacional/loteria-nacional-hoy-jueves-directo-comprobar-resultados-numeros-sorteo-20261203183000-di.html"
+     },
+     {
+      "ricerca": "horario f1",
+      "paese": "ES",
+      "volume": 1000,
+      "volume_testo": "1000+",
+      "notizia": "Clasificación del GP de Abu Dabi F1, en directo | Alonso y Sainz hoy en vivo",
+      "url": "https://www.marca.com/motor/formula1/2026/12/05/05_0501_20261205_24_19-directo.html"
+     },
+     {
+      "ricerca": "twitch",
+      "paese": "GB",
+      "volume": 1000,
+      "volume_testo": "1000+",
+      "notizia": "Twitch CEO Dan Clancy steps down, wants \"time to explore\" other ventures",
+      "url": "https://www.gamesindustry.biz/twitch-ceo-dan-clancy-steps-down-wants-time-to-explore-other-ventures"
+     },
+     {
+      "ricerca": "epic games",
+      "paese": "GB",
+      "volume": 1000,
+      "volume_testo": "1000+",
+      "notizia": "PC users can claim a 9/10 ‘exceptional’ free game that’s one of 2025’s most underrated",
+      "url": "https://www.gamingbible.com/news/platform/pc/epic-games-store-pc-free-game-strange-antiquities-343831-20261204"
+     },
+     {
+      "ricerca": "jannik sinner",
+      "paese": "FR",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "Morta Camilla, la ragazzina che accompagnò Sinner in finale agli Internazionali d'Italia",
+      "url": "https://www.corriere.it/sport/tennis/26_dicembre_04/morta-camilla-bambina-malata-sinner-7cc55d03-fbc0-4fee-9098-cfa06c290xlk.shtml"
+     },
+     {
+      "ricerca": "boualem sansal",
+      "paese": "FR",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "«Appliquons à la Grande Mosquée de Paris les stricts principes de la souveraineté républicaine» : l’appel de Boualem Sansal et Xavier Driencourt",
+      "url": "https://www.lefigaro.fr/vox/societe/appliquons-a-la-grande-mosquee-de-paris-les-stricts-principes-de-la-souverainete-republicaine-l-appel-de-boualem-sansal-et-xavier-driencourt-20261204"
+     }
+    ]
+   }
+  },
+  "Mondo": {
+   "temi": [],
+   "fonti": {
+    "google_trends": [
+     {
+      "ricerca": "inter kashi vs mohun bagan",
+      "paese": "IN",
+      "volume": 10000,
+      "volume_testo": "10000+",
+      "notizia": "League-leaders Mohun Bagan SG eye seven in a row against winless Inter Kashi FC",
+      "url": "https://www.indiansuperleague.com/news/league-leaders-mohun-bagan-sg-eye-seven-in-a-row-against-winless-inter-kashi-fc"
+     },
+     {
+      "ricerca": "manchester united",
+      "paese": "US",
+      "volume": 5000,
+      "volume_testo": "5000+",
+      "notizia": "Man Utd fans group tries to block team from leaving training ground",
+      "url": "https://www.bbc.com/sport/football/articles/cqn0de2xn63wo"
+     },
+     {
+      "ricerca": "twitch",
+      "paese": "US",
+      "volume": 2000,
+      "volume_testo": "2000+",
+      "notizia": "Amazon's Twitch CEO plans to leave livestreaming site after nearly four years",
+      "url": "https://www.cnbc.com/2026/12/02/amazons-twitch-ceo-to-step-down-from-livestreamer.html"
+     },
+     {
+      "ricerca": "ufc today",
+      "paese": "US",
+      "volume": 2000,
+      "volume_testo": "2000+",
+      "notizia": "Fight By Fight Preview | UFC Saudi Arabia",
+      "url": "https://www.ufc.com/news/fight-fight-preview-ufc-saudi-arabia-adesanya-magomedov"
+     },
+     {
+      "ricerca": "gukesh vs sindarov game 10",
+      "paese": "IN",
+      "volume": 2000,
+      "volume_testo": "2000+",
+      "notizia": "Sindarov stays in control of FIDE World Championship match after wild draw in game 9 against Gukesh",
+      "url": "https://www.espn.in/chess/story/_/id/50683423/gukesh-sindarov-live-fide-world-chess-championship-2026-game-9-latest-updates"
+     },
+     {
+      "ricerca": "monza vs como",
+      "paese": "IN",
+      "volume": 1000,
+      "volume_testo": "1000+",
+      "notizia": "Monza vs Como - Pronóstico, dónde ver y alineaciones 05-12-2026",
+      "url": "https://onefootball.com/es/apuestas/pronosticos/monza-vs-como-05-12-2026"
+     },
+     {
+      "ricerca": "fraud",
+      "paese": "IN",
+      "volume": 1000,
+      "volume_testo": "1000+",
+      "notizia": "Three Assam Residents Held in Kolkata Over Cyber-Financial Fraud",
+      "url": "https://www.guwahatiplus.com/three-assam-residents-held-in-kolkata-over-cyber-financial-fraud"
+     },
+     {
+      "ricerca": "man u",
+      "paese": "US",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "Things are finally clicking for Matthias Jaissle and Newcastle – the timing couldn’t be better",
+      "url": "https://www.nytimes.com/athletic/7830344/2026/12/03/newcastle-manchester-united-barnes-sunderland/"
+     },
+     {
+      "ricerca": "monza vs como",
+      "paese": "US",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "Cuándo juegan Monza vs. Como por la Serie A: equipo, fecha, hora y TV en vivo",
+      "url": "https://espndeportes.espn.com/futbol/italia/nota/_/id/17595501/monza-vs-como-serie-a-fecha-14-italia-equipo-fecha-hora-y-tv-en-vivo"
+     },
+     {
+      "ricerca": "andré",
+      "paese": "BR",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "Corinthians recebe proposta de 15 milhões de euros do Napoli por André",
+      "url": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/05/corinthians-recebe-proposta-do-napoli-por-andre-de-15-milhoes-de-euros.ghtml"
+     },
+     {
+      "ricerca": "gate 2027",
+      "paese": "IN",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "IIT GATE 2027 Paper-Wise Timetable & Session Timings Live Updates",
+      "url": "https://engineering.careers360.com/articles/gate-2027-paper-wise-timetable-session-timings-live-updates"
+     },
+     {
+      "ricerca": "microsoft buyout offer",
+      "paese": "IN",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "Satya Nadella leads major overhaul of Microsoft in 2026",
+      "url": "https://www.bizjournals.com/seattle/news/2026/12/04/satya-nadella-tech-executive-2026.html"
+     },
+     {
+      "ricerca": "bradley barcola",
+      "paese": "US",
+      "volume": 200,
+      "volume_testo": "200+",
+      "notizia": "Virgil van Dijk urges Bradley Barcola to find consistency after hero moment",
+      "url": "https://www.espn.com/soccer/story/_/id/50675960/bradley-barcola-liverpool-virgil-van-dijk"
+     },
+     {
+      "ricerca": "barcola",
+      "paese": "US",
+      "volume": 200,
+      "volume_testo": "200+",
+      "notizia": "Premier League : Wilson Isidor buteur à Anfield",
+      "url": "https://lenouvelliste.com/article/274523/premier-league-wilson-isidor-buteur-a-anfield"
+     },
+     {
+      "ricerca": "blaise metreweli",
+      "paese": "US",
+      "volume": 200,
+      "volume_testo": "200+",
+      "notizia": "MI6 chief accuses Russia of sabotage, assassinations and cyber attacks",
+      "url": "https://www.bbc.com/news/articles/c63rgz4d957qo"
+     }
+    ]
+   }
+  }
+ }
+}

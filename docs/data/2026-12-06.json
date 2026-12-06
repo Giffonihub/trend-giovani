@@ -1,0 +1,347 @@
+{
+ "data": "2026-12-06",
+ "generato": "2026-12-06T14:14:40.190524+00:00",
+ "aree": {
+  "Italia": {
+   "temi": [],
+   "fonti": {
+    "google_trends": [
+     {
+      "ricerca": "mara venier",
+      "paese": "IT",
+      "volume": 2000,
+      "volume_testo": "2000+",
+      "notizia": "\"Domenica In\" con Mara Venier",
+      "url": "https://www.rai.it/ufficiostampa/assets/template/us-articolo.html?ssiPath=/articoli/2026/12/Domenica-In-con-Mara-Venier-5232cc30-3d13-43f4-b1ce-c47eb4a694fd-ssi.html"
+     },
+     {
+      "ricerca": "cremlino di mosca",
+      "paese": "IT",
+      "volume": 1000,
+      "volume_testo": "1000+",
+      "notizia": "Cremlino, 'in Europa arriveranno leader saggi e avremo migliori relazioni'",
+      "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/06/cremlino-in-europa-arriveranno-leader-saggi-e-avremo-migliori-relazioni_8f4c9e00-600a-4976-ac5f-9e9a83a08f37.html"
+     },
+     {
+      "ricerca": "atreju meloni",
+      "paese": "IT",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "Chi è Atreju? E perché la kermesse di Fratelli d'Italia si chiama così?",
+      "url": "https://www.corriere.it/politica/26_dicembre_06/chi-e-atreju-e-perche-la-kermesse-di-fratelli-d-italia-si-chiama-cosi-5c231db8-0fa8-408e-8ecc-2ad3e2fb8xlk.shtml"
+     },
+     {
+      "ricerca": "simona ventura",
+      "paese": "IT",
+      "volume": 200,
+      "volume_testo": "200+",
+      "notizia": "Simona Ventura: “Tra Rai e Mediaset scelgo Rai. Barbara? Ho messo un punto. Sempre grata a Maria, Milly è la mia testimone di nozze”",
+      "url": "https://www.quotidiano.net/magazine/simona-ventura-tra-rai-e-mediaset-scelgo-rai-barbara-ho-messo-un-punto-sempre-grata-a-maria-milly-testimone-di-nozze-c375iwk4"
+     },
+     {
+      "ricerca": "fotovoltaico",
+      "paese": "IT",
+      "volume": 200,
+      "volume_testo": "200+",
+      "notizia": "Come sbloccare il fotovoltaico: più impianti industriali e Ppa per le famiglie",
+      "url": "https://www.qualenergia.it/articoli/come-sbloccare-fotovoltaico-piu-impianti-capannoni-ppa-famiglie/"
+     },
+     {
+      "ricerca": "schalke 04 - borussia dortmund",
+      "paese": "IT",
+      "volume": 200,
+      "volume_testo": "200+",
+      "notizia": "BVB droht im Derby gegen Schalke ein Ausfall",
+      "url": "https://www.bild.de/sport/fussball/bvb-droht-im-derby-gegen-schalke-ein-ausfall-6b1518845dd56e60f2c8f397"
+     },
+     {
+      "ricerca": "commissione parlamentare antimafia",
+      "paese": "IT",
+      "volume": 200,
+      "volume_testo": "200+",
+      "notizia": "De Gennaro, si muove la commissione Antimafia: Colosimo chiede il testamento al procuratore Melillo",
+      "url": "https://www.repubblica.it/politica/2026/12/04/news/caso_de_gennaro_antimafia_testamento_procuratore_melillo-425772295/"
+     },
+     {
+      "ricerca": "dan thy",
+      "paese": "IT",
+      "volume": 200,
+      "volume_testo": "200+",
+      "notizia": "",
+      "url": ""
+     },
+     {
+      "ricerca": "alessandro colasanti frosinone",
+      "paese": "IT",
+      "volume": 100,
+      "volume_testo": "100+",
+      "notizia": "Latina, scontro frontale tra Ferrari e Alfa Romeo Spider: un morto e due feriti",
+      "url": "https://tg24.sky.it/cronaca/2026/12/06/latina-incidente-ferrari-alfa-romeo-spider"
+     },
+     {
+      "ricerca": "carlo iii",
+      "paese": "IT",
+      "volume": 100,
+      "volume_testo": "100+",
+      "notizia": "Gli alunni di Iseo scrivono a Re Carlo, da Londra arriva la risposta",
+      "url": "https://www.giornaledibrescia.it/storie/alunni-studenti-scuola-primaria-iseo-scrivono-re-carlo-londra-risposta-jl6qxcjp"
+     }
+    ]
+   }
+  },
+  "Europa": {
+   "temi": [],
+   "fonti": {
+    "google_trends": [
+     {
+      "ricerca": "schalke – dortmund",
+      "paese": "DE",
+      "volume": 50000,
+      "volume_testo": "50000+",
+      "notizia": "BVB droht im Derby gegen Schalke ein Ausfall",
+      "url": "https://www.bild.de/sport/fussball/bvb-droht-im-derby-gegen-schalke-ein-ausfall-6b1518845dd56e60f2c8f397"
+     },
+     {
+      "ricerca": "bauer sucht frau",
+      "paese": "DE",
+      "volume": 5000,
+      "volume_testo": "5000+",
+      "notizia": "Bauer sucht Frau 2026: Tränen-Drama bei Bauer Jochen!",
+      "url": "https://www.rtl.de/sendungen/bauer-sucht-frau/bauer-sucht-frau-jochen-bricht-lisa-das-herz-nach-diesen-worten-sackt-sie-zu-boden-id31593879.html"
+     },
+     {
+      "ricerca": "escroquerie",
+      "paese": "FR",
+      "volume": 2000,
+      "volume_testo": "2000+",
+      "notizia": "Un réseau d'escroqueries à l'assurance démantelé, sept personnes interpellées dans le sud de la France et en région parisienne",
+      "url": "https://www.franceinfo.fr/faits-divers/un-reseau-d-escroqueries-a-l-assurance-demantele-sept-personnes-interpellees-dans-le-sud-de-la-france-et-en-region-parisienne_8224597.html"
+     },
+     {
+      "ricerca": "newcastle – sunderland",
+      "paese": "FR",
+      "volume": 2000,
+      "volume_testo": "2000+",
+      "notizia": "Premier League: Newcastle host Sunderland as Everton face Fulham",
+      "url": "https://www.bbc.com/sport/football/live/ckge39g45exwt"
+     },
+     {
+      "ricerca": "ajax fc",
+      "paese": "GB",
+      "volume": 2000,
+      "volume_testo": "2000+",
+      "notizia": "Everton vs. Fulham (6 Dec, 2026) Team Stats",
+      "url": "https://www.espn.co.uk/football/team-stats/_/gameId/401879212/league/eng.1"
+     },
+     {
+      "ricerca": "manchester city financial rules decision",
+      "paese": "GB",
+      "volume": 2000,
+      "volume_testo": "2000+",
+      "notizia": "Dossier reveals details of Manchester City's 'sham contracts' after guilty verdict",
+      "url": "https://www.bbc.co.uk/sport/football/live/c6r7gj8z1188t"
+     },
+     {
+      "ricerca": "simon kaiser biathlon",
+      "paese": "DE",
+      "volume": 1000,
+      "volume_testo": "1000+",
+      "notizia": "CORRECTION Austria World Cup Biathlon",
+      "url": "https://www.daytondailynews.com/nation-world/correction-austria-world-cup-biathlon/image_1ca9c12a-1410-5af1-8a05-91d137f94f30.html"
+     },
+     {
+      "ricerca": "lawine",
+      "paese": "DE",
+      "volume": 1000,
+      "volume_testo": "1000+",
+      "notizia": "Österreich: Lawine reißt Deutschen (60) in den Tod",
+      "url": "https://www.bild.de/news/ausland/oesterreich-lawine-reisst-deutschen-60-in-den-tod-6b1544b574f0c32b518195ff"
+     },
+     {
+      "ricerca": "iran",
+      "paese": "FR",
+      "volume": 1000,
+      "volume_testo": "1000+",
+      "notizia": "Live - Pezeshkian labels January protests a plot to topple system as IRGC widens threats",
+      "url": "https://www.iranintl.com/en/liveblog/202612052272"
+     },
+     {
+      "ricerca": "schalke – dortmund",
+      "paese": "FR",
+      "volume": 1000,
+      "volume_testo": "1000+",
+      "notizia": "BVB droht im Derby gegen Schalke ein Ausfall",
+      "url": "https://www.bild.de/sport/fussball/bvb-droht-im-derby-gegen-schalke-ein-ausfall-6b1518845dd56e60f2c8f397"
+     },
+     {
+      "ricerca": "le canal de nantes à brest",
+      "paese": "FR",
+      "volume": 1000,
+      "volume_testo": "1000+",
+      "notizia": "« Ça a tapé fort » : dans le Morbihan, une voiture chute dans le canal de Nantes à Brest, le conducteur réussit à s’extraire de son véhicule",
+      "url": "https://www.ouest-france.fr/faits-divers/accidents/ca-a-tape-fort-dans-le-morbihan-une-voiture-chute-dans-le-canal-de-nantes-a-brest-le-conducteur-sain-et-sauf-cb5d8674-f15b-11f1-92a4-d1a3d49e8576"
+     },
+     {
+      "ricerca": "la ventana santander",
+      "paese": "ES",
+      "volume": 1000,
+      "volume_testo": "1000+",
+      "notizia": "Un joven de 21 años mata a un compañero de trabajo de 54 años en los bungalós turísticos junto al restaurante La Ventana",
+      "url": "https://www.eldiariomontanes.es/santander/detenido-joven-anos-matar-encargado-restaurante-ventana-20261206093850-nt.html"
+     },
+     {
+      "ricerca": "once upon a time... in hollywood",
+      "paese": "DE",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "12 Years Later, Quentin Tarantino Reconsiders One of His Biggest Career Decisions",
+      "url": "https://www.imdb.com/news/ni66139615/?ref_=nmnw_art_perm"
+     },
+     {
+      "ricerca": "handball frauen em 2026",
+      "paese": "DE",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "Kurioser EM-Einsatz: Warum die DHB-Managerin plötzlich Wäschesäcke schleppt",
+      "url": "https://www.bild.de/sport/mehr-sport/kurioser-em-einsatz-warum-die-dhb-managerin-ploetzlich-waeschesaecke-schleppt-6b1558eea267554989bb98a3"
+     },
+     {
+      "ricerca": "température",
+      "paese": "FR",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "Bilan climatique de l’année 2026, année la plus chaude jamais enregistrée en France",
+      "url": "https://meteofrance.com/actualites/bilan-climatique-de-lannee-2026-annee-la-plus-chaude-jamais-enregistree-en-france"
+     }
+    ]
+   }
+  },
+  "Mondo": {
+   "temi": [],
+   "fonti": {
+    "google_trends": [
+     {
+      "ricerca": "sharjah warriors vs mi emirates standings",
+      "paese": "IN",
+      "volume": 10000,
+      "volume_testo": "10000+",
+      "notizia": "MIE vs SW, 20th match, International League T20 2026 - Commentary",
+      "url": "https://m.cricbuzz.com/live-cricket-scores/175380/sw-vs-mie-20th-match-international-league-t20-2026"
+     },
+     {
+      "ricerca": "schalke x borussia",
+      "paese": "BR",
+      "volume": 2000,
+      "volume_testo": "2000+",
+      "notizia": "Schalke 04 x Borussia Dortmund: onde assistir, horário e escalações pelo Alemão",
+      "url": "https://www.gazetaesportiva.com/times/borussia-dortmund/schalke-04-x-borussia-dortmund-onde-assistir-horario-e-escalacoes-pelo-alemao/"
+     },
+     {
+      "ricerca": "newcastle x sunderland",
+      "paese": "BR",
+      "volume": 2000,
+      "volume_testo": "2000+",
+      "notizia": "Prévia de Newcastle United x Sunderland pela Premier League: Newcastle busca revanche no clássico de Tyne-Wear",
+      "url": "https://www.goal.com/br/not%C3%ADcias/previa-de-newcastle-united-x-sunderland-pela-premier-league-newcastle-busca-revanche-no-classico-de-tyne-wear/blt9f163d95691ea20e"
+     },
+     {
+      "ricerca": "schalke vs dortmund",
+      "paese": "US",
+      "volume": 1000,
+      "volume_testo": "1000+",
+      "notizia": "Schalke: Ultras marschieren vor dem Derby gegen BVB beim Training auf",
+      "url": "https://www.bild.de/sport/fussball/schalke-ultras-marschieren-vor-dem-derby-gegen-bvb-beim-training-auf-6b14182e957a99ce123edd6a"
+     },
+     {
+      "ricerca": "troyes x lyon",
+      "paese": "BR",
+      "volume": 1000,
+      "volume_testo": "1000+",
+      "notizia": "Troyes vs Olympique Lyonnais: French Ligue 1 stats & head-to-head",
+      "url": "https://www.bbc.com/sport/football/live/cmkg59ddz69zt"
+     },
+     {
+      "ricerca": "schalke vs dortmund",
+      "paese": "IN",
+      "volume": 1000,
+      "volume_testo": "1000+",
+      "notizia": "Schalke 04 - Borussia Dortmund: Prognose, Übertragung, Anstoßzeit und Aufstellungen 06-12-2026",
+      "url": "https://onefootball.com/de/wetten/tipps/schalke-04-vs-borussia-dortmund-06-12-2026"
+     },
+     {
+      "ricerca": "caitlin clark",
+      "paese": "US",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "Dowling Catholic girls basketball ends Johnston's 82-game win streak",
+      "url": "https://www.desmoinesregister.com/story/sports/high-school/2026/12/05/johnston-girls-basketball-win-streak-ends-82-games-dowling-catholic/93031593007/"
+     },
+     {
+      "ricerca": "yankees",
+      "paese": "US",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "Biggest Mistakes Yankees' Rivals Made So Far This Offseason",
+      "url": "https://www.si.com/mlb/yankees/onsi/biggest-mistakes-yankees-rivals-made-so-far-this-offseason-01m9108ahm83"
+     },
+     {
+      "ricerca": "ps5 recondicionado",
+      "paese": "BR",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "GTA 6 provoca corrida por consoles, esgota PS5 e faz preços dispararem",
+      "url": "https://exame.com/marketing/gta-6-provoca-corrida-por-consoles-esgota-ps5-e-faz-precos-dispararem/"
+     },
+     {
+      "ricerca": "lazio vs atalanta",
+      "paese": "IN",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "'The priority is not my records' - Gennaro Gattuso downplays Lazio history ahead of Atalanta test",
+      "url": "https://www.goal.com/en-in/news/the-priority-is-not-my-records-gennaro-gattuso-downplays-lazio-history-ahead-of-atalanta-test/blt6c8bb67d063dc28d"
+     },
+     {
+      "ricerca": "വാഹനം",
+      "paese": "IN",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "സൗദിയിൽ അപകടം: 4 മലയാളി ഉംറ തീർഥാടകർക്ക് ദാരുണാന്ത്യം, മരിച്ചവരിൽ 6 മാസം പ്രായമുള്ള രണ്ട് കു‍ഞ്ഞുങ്ങളും",
+      "url": "https://www.manoramaonline.com/news/latest-news/2026/12/06/tragic-road-accident-claims-four-malayalam-lives-near-riyadh-after-umrah.html"
+     },
+     {
+      "ricerca": "आवास",
+      "paese": "IN",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "PM आवास के निर्माण की प्रगति वेरिफिकेशन के बाद ही मिलेगी अगली किस्त, लाभार्थियों को मिलेंगे कुल 1.20 लाख रुपये",
+      "url": "https://www.jagran.com/uttar-pradesh/ballia-pm-awas-yojana-geo-tagging-mandatory-for-installments-40459690.html"
+     },
+     {
+      "ricerca": "troyes vs ol",
+      "paese": "US",
+      "volume": 200,
+      "volume_testo": "200+",
+      "notizia": "LE FOOTBALL PROFESSIONNEL UNI POUR OFFRIR AUX ENFANTS LE PLUS BEAU DES CADEAUX : LES PROTÉGER | LFP - Ligue de Football Professionnel",
+      "url": "https://www.lfp.fr/article/une-journee-dediee-aux-defenseurs-de-l-enfance-pour-le-plus-beau-des-cadeaux-les-proteger"
+     },
+     {
+      "ricerca": "troyes - lyon",
+      "paese": "US",
+      "volume": 200,
+      "volume_testo": "200+",
+      "notizia": "13e journée de Ligue 1 : suivez Troyes-Lyon EN DIRECT",
+      "url": "https://www.eurosport.fr/football/ligue-1/2026-2027/troyes-olympique-lyonnais_mtc21875549/live-commentary.shtml"
+     },
+     {
+      "ricerca": "cheryl hines",
+      "paese": "US",
+      "volume": 200,
+      "volume_testo": "200+",
+      "notizia": "Cheryl Hines, a Substack, private parties with RFK Jr.: How MAHA’s nonprofit spent millions",
+      "url": "https://www.ms.now/news/maha-action-inc-tax-filings-rfk-jr"
+     }
+    ]
+   }
+  }
+ }
+}

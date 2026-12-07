@@ -1,0 +1,347 @@
+{
+ "data": "2026-12-07",
+ "generato": "2026-12-07T16:45:03.021604+00:00",
+ "aree": {
+  "Italia": {
+   "temi": [],
+   "fonti": {
+    "google_trends": [
+     {
+      "ricerca": "meteorologia",
+      "paese": "IT",
+      "volume": 2000,
+      "volume_testo": "2000+",
+      "notizia": "Alerta de tempestade prevê chuva de até 100 mm e ventos de 100 km/h em MS; veja municípios",
+      "url": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/06/alerta-de-tempestade-preve-chuva-de-ate-100-mm-e-ventos-de-100-kmh-em-ms-veja-municipios.ghtml"
+     },
+     {
+      "ricerca": "galliani",
+      "paese": "IT",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "Galliani indagato dalla Procura di Roma: si ipotizza l'utilizzo di fatture false per operazioni inesistenti",
+      "url": "https://www.gazzetta.it/Calcio/Serie-A/07-12-2026/galliani-indagato-per-fatture-inesistenti-il-caso-caprari.shtml"
+     },
+     {
+      "ricerca": "sci",
+      "paese": "IT",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "GS a Beaver: vince Odermatt davanti a Pinheiro. Vinatzer 17/o",
+      "url": "https://www.fisi.org/gs-a-beaver-vince-odermatt-davanti-a-pinheiro-vinatzer-17-o/"
+     },
+     {
+      "ricerca": "manchester city football club",
+      "paese": "IT",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "Club Statement",
+      "url": "https://www.mancity.com/news/club/manchester-city-statement-63932161"
+     },
+     {
+      "ricerca": "diana spencer",
+      "paese": "IT",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "Queen Elizabeth's brilliant response when bridesmaid tripped and fell over at Charles and Diana's wedding",
+      "url": "https://www.hellomagazine.com/royalty/939302/queen-elizabeth-brilliant-response-when-bridesmaid-tripped-and-fell-over-at-charles-and-diana-wedding/"
+     },
+     {
+      "ricerca": "economista",
+      "paese": "IT",
+      "volume": 200,
+      "volume_testo": "200+",
+      "notizia": "L'economista brasiliano Felipe Salto entrerà nella squadra di transizione del futuro ministro delle Finanze, riferisce una fonte",
+      "url": "https://it.marketscreener.com/notizie/l-economista-brasiliano-felipe-salto-entrera-nella-squadra-di-transizione-del-futuro-ministro-delle-ce7851d3dc88f326"
+     },
+     {
+      "ricerca": "venezia sassuolo",
+      "paese": "IT",
+      "volume": 200,
+      "volume_testo": "200+",
+      "notizia": "Le partite di oggi: Venezia-Sassuolo e Fiorentina-Cagliari. In campo anche la Liga",
+      "url": "https://www.gazzetta.it/Calcio/Serie-A/07-12-2026/le-partite-di-oggi-in-campo-serie-a-e-liga.shtml"
+     },
+     {
+      "ricerca": "ambrogino d'oro",
+      "paese": "IT",
+      "volume": 200,
+      "volume_testo": "200+",
+      "notizia": "Elena Pero, consegnato l'Ambrogino d'Oro",
+      "url": "https://sport.sky.it/tennis/2026/12/07/elena-pero-ambrogino-d-oro-consegna-famiglia-video"
+     },
+     {
+      "ricerca": "mali u-17 - senegal u-17",
+      "paese": "IT",
+      "volume": 200,
+      "volume_testo": "200+",
+      "notizia": "Mali : le sélectionneur des Aigles met la main à la poche pour la Coupe du monde U17 !",
+      "url": "https://www.afrik-foot.com/mali-le-selectionneur-des-aigles-met-la-main-a-la-poche-pour-les-u17"
+     },
+     {
+      "ricerca": "fucilazione",
+      "paese": "IT",
+      "volume": 100,
+      "volume_testo": "100+",
+      "notizia": "Il reporter che ha assistito alla fucilazione dell'attentatore di Fort Hood: «Era legato, una maschera gli copriva la bocca. Testimoniare è il nostro compito di cronisti»",
+      "url": "https://www.corriere.it/esteri/26_dicembre_07/reporter-fucilazione-attentatore-fort-hood-324cf456-5632-4ea0-b833-cbd7633bdxlk.shtml"
+     }
+    ]
+   }
+  },
+  "Europa": {
+   "temi": [],
+   "fonti": {
+    "google_trends": [
+     {
+      "ricerca": "storm shadow missile",
+      "paese": "GB",
+      "volume": 5000,
+      "volume_testo": "5000+",
+      "notizia": "UK to provide more Storm Shadow missiles to Ukraine as Zelensky meets PM and Prince William",
+      "url": "https://www.bbc.com/news/articles/cwm2m90e470zo"
+     },
+     {
+      "ricerca": "hugues moutouh",
+      "paese": "FR",
+      "volume": 2000,
+      "volume_testo": "2000+",
+      "notizia": "Refus de mariage à Béziers : le ressortissant algérien porte plainte contre Gérald Darmanin et Hugues Moutouh",
+      "url": "https://www.lemonde.fr/societe/article/2026/12/07/refus-de-mariage-a-beziers-le-ressortissant-algerien-porte-plainte-contre-gerald-darmanin-et-hugues-moutouh_6819131_3224.html"
+     },
+     {
+      "ricerca": "malaysia airlines",
+      "paese": "ES",
+      "volume": 2000,
+      "volume_testo": "2000+",
+      "notizia": "Comienza una nueva búsqueda del MH370 de Malaysia Airlines",
+      "url": "https://www.rtve.es/noticias/20261206/reanuda-busqueda-vuelo-mh370-malaysia-airlines-desaparecido-hace-mas-12-anos/17346781.shtml"
+     },
+     {
+      "ricerca": "día de la constitución española",
+      "paese": "ES",
+      "volume": 2000,
+      "volume_testo": "2000+",
+      "notizia": "Una normalidad positiva",
+      "url": "https://elpais.com/opinion/2026-12-07/una-normalidad-positiva.html"
+     },
+     {
+      "ricerca": "gasspeicher deutschland",
+      "paese": "DE",
+      "volume": 1000,
+      "volume_testo": "1000+",
+      "notizia": "Deutsche Gasspeicher nur noch halb voll – drohen jetzt doch höhere Heizkosten?",
+      "url": "https://www.mdr.de/nachrichten/deutschland/wirtschaft/speicher-fuellstand-heizkosten-preis,gas-234.html"
+     },
+     {
+      "ricerca": "trump",
+      "paese": "DE",
+      "volume": 1000,
+      "volume_testo": "1000+",
+      "notizia": "Trump picks UN Ambassador Mike Waltz, who added a journalist to a Signal chat, as press secretary",
+      "url": "https://apnews.com/article/trump-press-secretary-un-mike-waltz-65505a7128b82541f350eb46179e995c"
+     },
+     {
+      "ricerca": "banksy",
+      "paese": "GB",
+      "volume": 1000,
+      "volume_testo": "1000+",
+      "notizia": "Banksy tribute to Michael Caine appears in central London",
+      "url": "https://www.bbc.co.uk/news/articles/cqy7r1j3xxrro"
+     },
+     {
+      "ricerca": "wir in bayern",
+      "paese": "DE",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "Gewinnspiel: Wir verlosen \"Wir in Bayern\"-Christbaumkugeln | BR.de",
+      "url": "https://www.br.de/br-fernsehen/sendungen/wir-in-bayern/verlosung-gewinnspiel-christbaumkugeln-100.html"
+     },
+     {
+      "ricerca": "rmv",
+      "paese": "DE",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "RMV-Fahrplan steht auf der Kippe: Was das für Frankfurt bedeuten könnte",
+      "url": "https://www.faz.net/aktuell/rhein-main/region-und-hessen/rmv-fahrplan-steht-auf-der-kippe-was-das-fuer-frankfurt-bedeuten-koennte-accg-201737575.html"
+     },
+     {
+      "ricerca": "rayan cherki",
+      "paese": "FR",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "« Rayan Cherki est en concurrence avec le fils du coach », ironise Nasri",
+      "url": "https://www.20minutes.fr/sport/football/premier_league/4268351-20261207-manchester-city-rayan-cherki-concurrence-fils-coach-ironise-samir-nasri-defend-francais"
+     },
+     {
+      "ricerca": "la bola negra estreno movistar",
+      "paese": "ES",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "Ian Gibson celebra el éxito internacional de ‘La bola negra’: “Si gracias a ella alguien se adentra en Lorca, le puede cambiar la vida”",
+      "url": "https://elpais.com/cultura/cine/2026-12-07/ian-gibson-celebra-el-exito-internacional-de-la-bola-negra-si-gracias-a-ella-alguien-se-adentra-en-lorca-le-puede-cambiar-la-vida.html"
+     },
+     {
+      "ricerca": "bolloré",
+      "paese": "ES",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "Vincent Bolloré giflé juste avant son procès pour corruption présumée du président du Togo",
+      "url": "https://www.lemonde.fr/societe/article/2026/12/07/vincent-bollore-gifle-juste-avant-son-proces-pour-corruption-presumee-du-president-du-togo_6819115_3224.html"
+     },
+     {
+      "ricerca": "gta vi pc",
+      "paese": "ES",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "GTA VI unofficial PC port now runs on Ryzen and SteamOS handhelds",
+      "url": "https://videocardz.com/newz/gta-vi-unofficial-pc-port-now-runs-on-ryzen-and-steamos-handhelds"
+     },
+     {
+      "ricerca": "2027 pdc world darts championship",
+      "paese": "GB",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "When is the World Darts Championship?",
+      "url": "https://www.skysports.com/darts/news/13621127/world-darts-championship-2026-27-dates-format-schedule-how-to-watch-and-favourites-to-stop-luke-littler-at-alexandra-palace"
+     },
+     {
+      "ricerca": "kasımpaşa – göztepe",
+      "paese": "DE",
+      "volume": 200,
+      "volume_testo": "200+",
+      "notizia": "Alfred Schreuder, annesinin sağlık durumu nedeniyle Göztepe karşılaşmasını kaçıracak",
+      "url": "https://www.dikgazete.com/haber/alfred-schreuder-annesinin-saglik-durumu-nedeniyle-goztepe-karsilasmasini-kaciracak-1045306.html"
+     }
+    ]
+   }
+  },
+  "Mondo": {
+   "temi": [],
+   "fonti": {
+    "google_trends": [
+     {
+      "ricerca": "sinethemba qeshile",
+      "paese": "IN",
+      "volume": 100000,
+      "volume_testo": "100000+",
+      "notizia": "RSA vs BAN, 3rd ODI, Bangladesh tour of South Africa, 2026 - Commentary",
+      "url": "https://m.cricbuzz.com/live-cricket-scores/148001/ban-vs-rsa-3rd-odi-bangladesh-tour-of-south-africa-2026"
+     },
+     {
+      "ricerca": "ryan williams",
+      "paese": "US",
+      "volume": 10000,
+      "volume_testo": "10000+",
+      "notizia": "Report: Alabama WR Ryan Coleman-Williams opting out of bowl game, preparing for NFL draft",
+      "url": "https://247sports.com/college/alabama/article/report-alabama-wr-ryan-coleman-williams-opting-out-of-bowl-game-preparing-for-nfl-draft-294053165/"
+     },
+     {
+      "ricerca": "keon coleman patriots game inactive",
+      "paese": "US",
+      "volume": 10000,
+      "volume_testo": "10000+",
+      "notizia": "Bills WR Keon Coleman inactive for loss to Patriots for 'disciplinary' reason",
+      "url": "https://www.espn.com/nfl/story/_/id/50710706/keon-coleman-inactive-disciplinary-reason-bills-lose"
+     },
+     {
+      "ricerca": "tax",
+      "paese": "US",
+      "volume": 10000,
+      "volume_testo": "10000+",
+      "notizia": "Gov. Hochul: Why I’m asking New York’s wealthiest to pay more for child care",
+      "url": "https://nypost.com/2026/12/07/opinion/gov-hochul-why-im-raising-taxes-on-businesses-and-the-wealthy-to-expand-free-childcare/"
+     },
+     {
+      "ricerca": "jk dobbins",
+      "paese": "US",
+      "volume": 2000,
+      "volume_testo": "2000+",
+      "notizia": "RB J.K. Dobbins signing one-year deal with Jaguars, his agents say",
+      "url": "https://www.espn.com/nfl/story/_/id/50714612/agents-rb-jk-dobbins-signing-one-year-deal-jaguars"
+     },
+     {
+      "ricerca": "playstation store",
+      "paese": "BR",
+      "volume": 2000,
+      "volume_testo": "2000+",
+      "notizia": "Corre: erro na PlayStation Store libera jogo de R$ 114,90 de graça no PS4 e PS5",
+      "url": "https://www.tudocelular.com/jogos/noticias/n268899/erro-playstation-store-libera-jogo-gratis-ps4-ps5.html"
+     },
+     {
+      "ricerca": "who won ticket to finale in bigg boss 20",
+      "paese": "IN",
+      "volume": 2000,
+      "volume_testo": "2000+",
+      "notizia": "Bigg Boss Bangla 3: Rajveer Dey Wins Trophy, Takes Home Rs 25 Lakh Cash Prize",
+      "url": "https://www.ndtv.com/entertainment/bigg-boss-bangla-3-rajveer-dey-beats-durnibar-saha-to-win-the-trophy-takes-home-rs-25-lakh-prize-money-12427460"
+     },
+     {
+      "ricerca": "al qadsiah vs al-shamal",
+      "paese": "IN",
+      "volume": 2000,
+      "volume_testo": "2000+",
+      "notizia": "Al Qadsiah Host Al-Shamal in AFC Champions League Elite Clash",
+      "url": "https://cwibc.co.id/en/al-qadsiah-host-al-shamal-december-7"
+     },
+     {
+      "ricerca": "gta 6 pc port",
+      "paese": "US",
+      "volume": 1000,
+      "volume_testo": "1000+",
+      "notizia": "GTA 6 PC Release Confirmed in Copyright Complaint Against Unofficial Ports",
+      "url": "https://www.pcmag.com/news/gta-6-pc-release-confirmed-in-copyright-complaint-against-unofficial-ports"
+     },
+     {
+      "ricerca": "aterrizaje de emergencia",
+      "paese": "US",
+      "volume": 1000,
+      "volume_testo": "1000+",
+      "notizia": "El piloto que voló sobre Cuba está desaparecido tras estrellarse en Florida",
+      "url": "https://elpais.com/us/2026-12-07/el-piloto-que-volo-sobre-cuba-esta-desaparecido-tras-estrellarse-en-florida.html"
+     },
+     {
+      "ricerca": "nagaland united sc vs chanmari fc standings",
+      "paese": "IN",
+      "volume": 1000,
+      "volume_testo": "1000+",
+      "notizia": "IFL 2026-27: Chanmari FC beats table-topper Nagaland United 3-2 in Hornbill Clash",
+      "url": "https://sportstar.thehindu.com/football/indian-football/chanmari-fc-beat-nagaland-ifl-today-hornbill-clash-goals-match-report-latest-indian-football/article71788262.ece"
+     },
+     {
+      "ricerca": "al wasl vs al-ittihad",
+      "paese": "IN",
+      "volume": 1000,
+      "volume_testo": "1000+",
+      "notizia": "Al-Ittihad hoodoo haunts Vitoria: will the Al-Nassr story repeat itself at Al-Wasl?",
+      "url": "https://www.goal.com/en-in/news/al-ittihad-hoodoo-haunts-vitoria-will-the-al-nassr-story-repeat-itself-at-al-wasl/bltfa46753e1510e2ad"
+     },
+     {
+      "ricerca": "big head todd bassist retiring",
+      "paese": "US",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "Beloved rock musician, founder of iconic band, retiring after 40 years: ‘It’s time’",
+      "url": "https://www.pennlive.com/entertainment/2026/12/beloved-rock-musician-founder-of-iconic-band-retiring-after-40-years-its-time.html"
+     },
+     {
+      "ricerca": "kieron pollard",
+      "paese": "IN",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "IPL 2027 captains list",
+      "url": "https://www.olympics.com/en/news/ipl-2027-captains-list-cricket-indian-premier-league"
+     },
+     {
+      "ricerca": "elder scrolls vi sentinel playtest reaction",
+      "paese": "US",
+      "volume": 200,
+      "volume_testo": "200+",
+      "notizia": "Bethesda flew an Elder Scrolls fan with cancer out to play an early Sentinel build: 'Every question I asked about what I wanted, was already planned to be in it or in it'",
+      "url": "https://www.pcgamer.com/games/the-elder-scrolls/bethesda-flew-an-elder-scrolls-fan-with-cancer-out-to-play-an-early-sentinel-build-every-question-i-asked-about-what-i-wanted-was-already-planned-to-be-in-it-or-in-it/"
+     }
+    ]
+   }
+  }
+ }
+}

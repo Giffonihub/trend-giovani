@@ -1,0 +1,347 @@
+{
+ "data": "2026-12-08",
+ "generato": "2026-12-08T16:24:04.892617+00:00",
+ "aree": {
+  "Italia": {
+   "temi": [],
+   "fonti": {
+    "google_trends": [
+     {
+      "ricerca": "ascoli - juve stabia",
+      "paese": "IT",
+      "volume": 2000,
+      "volume_testo": "2000+",
+      "notizia": "Ascoli-Juve Stabia: Formazioni ufficiali e Cronaca in diretta",
+      "url": "https://www.virgilio.it/sport/dirette/live/serie-b/8-12-2026/ascoli-juve-stabia/2670820/"
+     },
+     {
+      "ricerca": "al-gharafa - al-nassr",
+      "paese": "IT",
+      "volume": 2000,
+      "volume_testo": "2000+",
+      "notizia": "Preview: Al Gharafa SC (QAT) v Al Nassr Club (KSA)",
+      "url": "https://www.the-afc.com/en/club/afc_champions_league_elite.html/news/preview-al-gharafa-sc-qat-v-al-nassr-club-ksa"
+     },
+     {
+      "ricerca": "ucraina",
+      "paese": "IT",
+      "volume": 2000,
+      "volume_testo": "2000+",
+      "notizia": "Zelensky a Nato e Usa: “Non ci sono più linee rosse nella guerra con la Russia”",
+      "url": "https://www.ilfattoquotidiano.it/2026/12/08/zelensky-linee-rosse-russia-ucraina-notizie/8596044/"
+     },
+     {
+      "ricerca": "frank miller",
+      "paese": "IT",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "Frank Miller, Comic Book Titan Behind ‘Batman: Dark Knight Returns,’ ‘Sin City’ and ‘300,’ Dies at 69",
+      "url": "https://www.hollywoodreporter.com/movies/movie-news/frank-miller-dead-batman-dark-knight-returns-sin-city-1236771716/"
+     },
+     {
+      "ricerca": "stefano de martino",
+      "paese": "IT",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "Le rampallonate e l'incontro con Stefano De Martino: chi sono i Tamango, “figli della provincia\" di Torino attesi a Sanremo",
+      "url": "https://www.torinotoday.it/social/tamango-sanremo-chi-sono.html"
+     },
+     {
+      "ricerca": "sebastiano esposito",
+      "paese": "IT",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "Sassuolo, caso Esposito: tensione con D'Aversa, chiesta la cessione. Napoli in pole",
+      "url": "https://www.sportmediaset.mediaset.it/mercato/napoli/sassuolo-caso-esposito-tensione-con-d-aversa-chiesta-la-cessione-napoli-in-pole_119895693-202602k.shtml"
+     },
+     {
+      "ricerca": "benoît cosnefroy",
+      "paese": "IT",
+      "volume": 200,
+      "volume_testo": "200+",
+      "notizia": "Il se fait couper la route : Benoît Cosnefroy renversé par une voiture à l’entraînement",
+      "url": "https://actu.fr/normandie/rauville-la-bigot_50425/il-se-fait-couper-la-route-benoit-cosnefroy-renverse-par-une-voiture-a-lentrainement_65145168.html"
+     },
+     {
+      "ricerca": "aggiornamento gta 6",
+      "paese": "IT",
+      "volume": 200,
+      "volume_testo": "200+",
+      "notizia": "Arriva il primo aggiornamento di dicembre per GTA 6: tutte le novità della versione 930.087.001",
+      "url": "https://www.everyeye.it/notizie/arriva-aggiornamento-dicembre-gta-6-novita-versione-930-087-001-915752.html"
+     },
+     {
+      "ricerca": "alberto matano",
+      "paese": "IT",
+      "volume": 200,
+      "volume_testo": "200+",
+      "notizia": "Belve 11 - Elisabetta Gregoraci: “Vorrei co-condurre il Festival di Sanremo” - Video",
+      "url": "https://www.raiplay.it/video/2026/12/Anteprima-Belve---Elisabetta-Gregoraci-Vorrei-co-condurre-il-Festival-di-Sanremo---08122026-b66a69d7-1e38-4c29-baa4-85c26981c564.html"
+     },
+     {
+      "ricerca": "ipsos",
+      "paese": "IT",
+      "volume": 100,
+      "volume_testo": "100+",
+      "notizia": "“Italia pentola a pressione pronta a esplodere”: il Paese chiede salari più alti. Lo studio Ipsos",
+      "url": "https://www.repubblica.it/economia/2026/12/08/news/studio_ipsos_italia_pentola_pressione-425780224/"
+     }
+    ]
+   }
+  },
+  "Europa": {
+   "temi": [],
+   "fonti": {
+    "google_trends": [
+     {
+      "ricerca": "leyma coruña - real madrid",
+      "paese": "ES",
+      "volume": 10000,
+      "volume_testo": "10000+",
+      "notizia": "Coruña - Real Madrid, en directo: ACB (Liga Endesa) 2026/27 hoy en vivo",
+      "url": "https://as.com/baloncesto/acb/coruna-real-madrid-en-directo-acb-liga-endesa-202627-hoy-en-vivo-f202612-d/"
+     },
+     {
+      "ricerca": "condamné",
+      "paese": "FR",
+      "volume": 5000,
+      "volume_testo": "5000+",
+      "notizia": "Deux salariés de l’OGC Nice condamnés à quatre mois de prison avec sursis pour avoir proféré des propos racistes en marge du match contre l’OM",
+      "url": "https://www.lemonde.fr/sport/article/2026/12/08/deux-salaries-de-l-ogc-nice-condamnes-a-quatre-mois-de-prison-avec-sursis-pour-avoir-profere-des-propos-racistes-en-marge-du-match-contre-l-om_6819507_3242.html"
+     },
+     {
+      "ricerca": "al-gharafa – al-nasr",
+      "paese": "DE",
+      "volume": 2000,
+      "volume_testo": "2000+",
+      "notizia": "Preview: Al Gharafa SC (QAT) v Al Nassr Club (KSA)",
+      "url": "https://www.the-afc.com/en/club/afc_champions_league_elite.html/news/preview-al-gharafa-sc-qat-v-al-nassr-club-ksa"
+     },
+     {
+      "ricerca": "al gharafa - al-nassr",
+      "paese": "ES",
+      "volume": 2000,
+      "volume_testo": "2000+",
+      "notizia": "Al Gharafa - Al Nassr, en directo: Champions de Asia, en vivo hoy",
+      "url": "https://as.com/futbol/internacional/al-gharafa-al-nassr-en-directo-champions-de-asia-en-vivo-hoy-f202612-d/"
+     },
+     {
+      "ricerca": "ferrero rocher",
+      "paese": "ES",
+      "volume": 2000,
+      "volume_testo": "2000+",
+      "notizia": "Pueblos Ferrero Rocher: estas son las dos localidades que pasan a la final en 2026",
+      "url": "https://www.idealista.com/news/vacacional/destinos-turisticos/2026/12/07/927994-pueblos-ferrero-rocher-estas-son-las-dos-localidades-que-pasan-a-la-final"
+     },
+     {
+      "ricerca": "al-gharafa vs al-nassr",
+      "paese": "GB",
+      "volume": 2000,
+      "volume_testo": "2000+",
+      "notizia": "Preview: Al Gharafa SC (QAT) v Al Nassr Club (KSA)",
+      "url": "https://www.the-afc.com/en/club/afc_champions_league_elite.html/news/preview-al-gharafa-sc-qat-v-al-nassr-club-ksa"
+     },
+     {
+      "ricerca": "galeria",
+      "paese": "DE",
+      "volume": 1000,
+      "volume_testo": "1000+",
+      "notizia": "„Wir sind an der Grenze\": Offene Worte von Magdeburgs Galeria-Karstadt-Chefin",
+      "url": "https://www.volksstimme.de/lokal/magdeburg/wir-sind-an-der-grenze-offene-worte-von-magdeburgs-galeria-karstadt-chefin-4369648"
+     },
+     {
+      "ricerca": "schalke news",
+      "paese": "DE",
+      "volume": 1000,
+      "volume_testo": "1000+",
+      "notizia": "Führung erwartet mindestens vier Punkte: Muslic muss jetzt liefern",
+      "url": "https://www.kicker.de/fuehrung-erwartet-mindestens-vier-punkte-muslic-muss-jetzt-liefern-1279106/artikel"
+     },
+     {
+      "ricerca": "frank miller",
+      "paese": "GB",
+      "volume": 1000,
+      "volume_testo": "1000+",
+      "notizia": "Frank Miller, Comic Book Titan Behind ‘Batman: Dark Knight Returns,’ ‘Sin City’ and ‘300,’ Dies at 69",
+      "url": "https://www.hollywoodreporter.com/movies/movie-news/frank-miller-dead-batman-dark-knight-returns-sin-city-1236771716/"
+     },
+     {
+      "ricerca": "weather forecasting",
+      "paese": "GB",
+      "volume": 1000,
+      "volume_testo": "1000+",
+      "notizia": "Adelaide weather forecast for Tuesday December 8th and the days ahead",
+      "url": "https://glamadelaide.com.au/adelaide-weather-forecast-for-tuesday-december-8th-and-the-days-ahead/"
+     },
+     {
+      "ricerca": "fc carl zeiss jena",
+      "paese": "DE",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "Fußball: Traditionsklub will sein Frauen-Team abmelden",
+      "url": "https://www.bild.de/sport/fussball/fussball-traditionsklub-will-sein-frauen-team-abmelden-6b17f30231270324766e4847"
+     },
+     {
+      "ricerca": "balance commerciale",
+      "paese": "FR",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "Malgré les droits de douane de Trump, les États-Unis n'ont jamais autant importé de leur histoire et leur déficit commercial est au plus haut depuis 19 mois",
+      "url": "https://www.bfmtv.com/economie/international/malgre-les-droits-de-douane-de-trump-les-etats-unis-n-ont-jamais-autant-importe-de-leur-histoire-et-leur-deficit-commercial-est-au-plus-haut-depuis-19-mois_AD-202612080564.html"
+     },
+     {
+      "ricerca": "énergie solaire",
+      "paese": "FR",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "Électricité solaire : 220 000 contrats menacés",
+      "url": "https://www.tf1info.fr/economie/videos/video-electricite-solaire-220-000-contrats-menaces-83173-2480490.html"
+     },
+     {
+      "ricerca": "barcelona - espanyol",
+      "paese": "ES",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "Barça-Espanyol: derbi post selecciones",
+      "url": "https://www.fcbarcelona.es/es/futbol/femenino-a/noticias/4620483/barca-espanyol-derbi-post-selecciones"
+     },
+     {
+      "ricerca": "lilly jones",
+      "paese": "GB",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "Boy found guilty of murdering 14-year-old girl Lilly Jones",
+      "url": "https://news.sky.com/story/boy-found-guilty-of-murdering-14-year-old-girl-lilly-jones-13621390"
+     }
+    ]
+   }
+  },
+  "Mondo": {
+   "temi": [],
+   "fonti": {
+    "google_trends": [
+     {
+      "ricerca": "al-gharafa vs al-nassr",
+      "paese": "US",
+      "volume": 10000,
+      "volume_testo": "10000+",
+      "notizia": "How to Watch Al Gharafa vs. Al Nassr Online for Free? Start Time, Live Streaming & TV Channels in USA and Other Countries",
+      "url": "https://athlonsports.com/soccer/how-to-watch-al-gharafa-vs-al-nassr-online-for-free-start-time-live-streaming-tv-channels-in-usa-and-other-countries"
+     },
+     {
+      "ricerca": "frank miller",
+      "paese": "US",
+      "volume": 5000,
+      "volume_testo": "5000+",
+      "notizia": "Frank Miller, Comic Book Titan Behind ‘Batman: Dark Knight Returns,’ ‘Sin City’ and ‘300,’ Dies at 69",
+      "url": "https://www.hollywoodreporter.com/movies/movie-news/frank-miller-dead-batman-dark-knight-returns-sin-city-1236771716/"
+     },
+     {
+      "ricerca": "barcelona - espanyol",
+      "paese": "US",
+      "volume": 2000,
+      "volume_testo": "2000+",
+      "notizia": "El Espanyol busca dar la campanada en el derbi ante el Barça con la ilusión de su gran temporada",
+      "url": "https://pericos.es/2026/12/08/el-espanyol-busca-dar-la-campanada-en-el-derbi-ante-el-barca-con-la-ilusion-de-su-gran-temporada/"
+     },
+     {
+      "ricerca": "andrew van ginkel",
+      "paese": "US",
+      "volume": 2000,
+      "volume_testo": "2000+",
+      "notizia": "Initial Vikings at Patriots Injury Report for Week 14 of 2026",
+      "url": "https://www.vikings.com/news/patriots-injury-report-week-14-2026-nfl-season"
+     },
+     {
+      "ricerca": "al hussein vs al-seeb",
+      "paese": "IN",
+      "volume": 2000,
+      "volume_testo": "2000+",
+      "notizia": "Al Hussein vs Al-Seeb Club odds & lines",
+      "url": "https://m.dongqiudi.com/en/odds/54565901"
+     },
+     {
+      "ricerca": "arkheron xbox game pass closure",
+      "paese": "US",
+      "volume": 1000,
+      "volume_testo": "1000+",
+      "notizia": "Former Blizzard CCO announces closure of Bonfire Studios as developer runs out of money",
+      "url": "https://www.gamesindustry.biz/former-blizzard-cco-announces-closure-of-bonfire-studios-as-developer-runs-out-of-money"
+     },
+     {
+      "ricerca": "bomber",
+      "paese": "US",
+      "volume": 1000,
+      "volume_testo": "1000+",
+      "notizia": "Aichi D3A Val: Japan’s Fixed-Gear Dive Bomber of Pearl Harbor",
+      "url": "https://migflug.com/afterburner/es/aichi-d3a-val-dive-bomber-pearl-harbor-hms-hermes-type-99/"
+     },
+     {
+      "ricerca": "acl two",
+      "paese": "IN",
+      "volume": 1000,
+      "volume_testo": "1000+",
+      "notizia": "Al Shorta vs East Bengal LIVE score: Rashid still out with injury; Jeakson, Ramirez set to start; AFC Champions League Two updates",
+      "url": "https://sportstar.thehindu.com/football/indian-football/east-bengal-vs-al-shorta-live-score-updates-afc-champions-league-2-qualification-results-highlights-streaming/article71792176.ece"
+     },
+     {
+      "ricerca": "perijove covid variant",
+      "paese": "IN",
+      "volume": 1000,
+      "volume_testo": "1000+",
+      "notizia": "The New Covid Variant PJ.2.1 Appeared in a Single Evolutionary Leap",
+      "url": "https://www.forbes.com/sites/johndrake/2026/12/07/fast-spreading-covid-variant-arriving-for-the-holidays/"
+     },
+     {
+      "ricerca": "carey hart",
+      "paese": "US",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "Pink Files for Divorce from Carey Hart After Nearly 21 Years of Marriage",
+      "url": "https://people.com/pink-files-for-divorce-from-carey-hart-11915575"
+     },
+     {
+      "ricerca": "aircraft pilot",
+      "paese": "US",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "Pilot Who Dropped Leaflets Over Cuba Is Hiding in the Everglades",
+      "url": "https://www.nytimes.com/2026/12/07/us/cuba-operation-meat-stick-pilot-everglades.html"
+     },
+     {
+      "ricerca": "bob huggins",
+      "paese": "US",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "WVU athletics, Huggins' family issue joint statement with Hall of Fame coach to be honored later this season",
+      "url": "https://wvmetronews.com/2026/12/08/wvu-athletics-huggins-family-issue-joint-statement-with-hall-of-fame-coach-to-be-honored-later-this-season/"
+     },
+     {
+      "ricerca": "clarence seedorf",
+      "paese": "BR",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "Seedorf aceita 'barca' no Corinthians, mas pede manutenção de trio para 2027; Bidon entra na mira da Europa",
+      "url": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17615836/corinthians-seedorf-aceita-barca-pede-manutencao-trio-para-2027-bidon-entra-na-mira-da-europa"
+     },
+     {
+      "ricerca": "atualização gta vi",
+      "paese": "BR",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "GTA 6: nova atualização no PS5 e XBOX corrige bugs em missões e salvamento automático",
+      "url": "https://www.tudocelular.com/jogos/noticias/n268989/gta-6-atualizacao-ps5-xbox-bugs-missoes-autosave.html"
+     },
+     {
+      "ricerca": "manoj kumar bhatia actor",
+      "paese": "IN",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "Actor Manoj Kumar Bhatia passes away",
+      "url": "https://inshorts.com/en/news/actor-manoj-kumar-bhatia-passes-away-1796744994263"
+     }
+    ]
+   }
+  }
+ }
+}

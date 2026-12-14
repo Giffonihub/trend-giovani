@@ -1,0 +1,347 @@
+{
+ "data": "2026-12-14",
+ "generato": "2026-12-14T22:07:22.288726+00:00",
+ "aree": {
+  "Italia": {
+   "temi": [],
+   "fonti": {
+    "google_trends": [
+     {
+      "ricerca": "luisa ranieri",
+      "paese": "IT",
+      "volume": 5000,
+      "volume_testo": "5000+",
+      "notizia": "Gli ospiti del secondo e ultimo appuntamento con “This Is Me” di Silvia Toffanin",
+      "url": "https://www.iodonna.it/spettacoli/tv/2026/12/14/this-is-me-2026-canale-5-ospiti-ultima-puntata-14-dicembre-anticipazioni/"
+     },
+     {
+      "ricerca": "luca zingaretti",
+      "paese": "IT",
+      "volume": 5000,
+      "volume_testo": "5000+",
+      "notizia": "Che Tempo Che Fa, gli ospiti del 13 dicembre, da Alberto Angela a Claudio Bisio",
+      "url": "https://www.gazzetta.it/spettacolo-tv-gossip/storie/13-12-2026/che-tempo-che-fa-gli-ospiti-del-13-dicembre-da-fabio-fazio/che-tempo-che-fa-puntata-del-13-dicembre.shtml"
+     },
+     {
+      "ricerca": "gaspare mutolo",
+      "paese": "IT",
+      "volume": 2000,
+      "volume_testo": "2000+",
+      "notizia": "De Gennaro, il ritorno segreto di Contorno: il racconto inedito del poliziotto che lo accompagnò in un casolare",
+      "url": "https://www.glistatigenerali.com/attualita/criminalita/de-gennaro-il-ritorno-segreto-di-contorno-noi-poliziotti-lo-accompagnammo-in-un-casolare-dove-cerano-gia-le-armi/"
+     },
+     {
+      "ricerca": "silvia toffanin",
+      "paese": "IT",
+      "volume": 2000,
+      "volume_testo": "2000+",
+      "notizia": "Perché Silvia Toffanin e Pier Silvio Berlusconi non si sposano? Lei ha confessato",
+      "url": "https://www.lacapitalenews.it/attualita/perche-silvia-toffanin-e-pier-silvio-berlusconi-non-si-sposano/"
+     },
+     {
+      "ricerca": "federico gatti",
+      "paese": "IT",
+      "volume": 1000,
+      "volume_testo": "1000+",
+      "notizia": "Gatti è diventato papà per la seconda volta, è nata Vittoria. Gli auguri della Juve: “Congratulazioni\"",
+      "url": "https://www.tuttosport.com/news/calcio/serie-a/juventus/2026/12/12-153237442/gatti_diventato_pap_per_la_seconda_volta_nata_vittoria_gli_auguri_della_juve_congratulazioni"
+     },
+     {
+      "ricerca": "meloni",
+      "paese": "IT",
+      "volume": 1000,
+      "volume_testo": "1000+",
+      "notizia": "Lo schiaffo di Putin al mondo: «Ucraina? Non è stata un'invasione». E la pace si sposta ancora un po' più in là",
+      "url": "https://www.corriere.it/esteri/26_dicembre_14/putin-schiaffo-ucraina-invasione-2e35e673-ae4c-472a-a60e-9f07000fexlk.shtml"
+     },
+     {
+      "ricerca": "oracle",
+      "paese": "IT",
+      "volume": 200,
+      "volume_testo": "200+",
+      "notizia": "Oracle stock pops on earnings beat and 80% jump in cloud revenue",
+      "url": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html"
+     },
+     {
+      "ricerca": "brad pitt",
+      "paese": "IT",
+      "volume": 200,
+      "volume_testo": "200+",
+      "notizia": "Angelina Jolie, Brad Pitt’s Daughter Shiloh Is Following in Parents’ Footsteps With New Career Move",
+      "url": "https://www.eonline.com/news/1438802/angelina-jolie-brad-pitts-daughter-shiloh-stars-in-theater-production"
+     },
+     {
+      "ricerca": "matteo pessina",
+      "paese": "IT",
+      "volume": 100,
+      "volume_testo": "100+",
+      "notizia": "Monza, Pessina: \"Contento per Galliani, spero possa fare un grande lavoro\"",
+      "url": "https://www.tuttomercatoweb.com/serie-a/monza-pessina-contento-galliani-grande-lavoro-2303819"
+     },
+     {
+      "ricerca": "tommaso cerno",
+      "paese": "IT",
+      "volume": 100,
+      "volume_testo": "100+",
+      "notizia": "\"Lo Stato delle Cose\"",
+      "url": "https://www.rai.it/ufficiostampa/assets/template/us-articolo.html?ssiPath=/articoli/2026/12/-Lo-Stato-delle-Cose-c0a25517-e45f-49f0-9427-a9b867d82e6f-ssi.html"
+     }
+    ]
+   }
+  },
+  "Europa": {
+   "temi": [],
+   "fonti": {
+    "google_trends": [
+     {
+      "ricerca": "dani martin",
+      "paese": "ES",
+      "volume": 10000,
+      "volume_testo": "10000+",
+      "notizia": "Dani Martín convierte el dolor por la muerte de su padre en una canción: \"Dale besos a mi hermana y no te olvides de mí\"",
+      "url": "https://www.hola.com/actualidad/20261214940898/dani-martin-dolor-muerte-padre-cancion-besos-hermana/"
+     },
+     {
+      "ricerca": "microsoft",
+      "paese": "DE",
+      "volume": 2000,
+      "volume_testo": "2000+",
+      "notizia": "Microsoft's latest outage is mostly over",
+      "url": "https://www.theregister.com/off-prem/2026/12/13/microsofts-latest-outage-is-mostly-over/5316267"
+     },
+     {
+      "ricerca": "tremblement de terre",
+      "paese": "FR",
+      "volume": 2000,
+      "volume_testo": "2000+",
+      "notizia": "Un séisme fait 62 morts dans le nord-ouest de la Chine",
+      "url": "https://actu.orange.fr/monde/un-seisme-fait-62-morts-dans-le-nord-ouest-de-la-chine-CNT000002uh0CQ.html"
+     },
+     {
+      "ricerca": "la sociedad de la nieve",
+      "paese": "ES",
+      "volume": 2000,
+      "volume_testo": "2000+",
+      "notizia": "‘Más allá de la sociedad’, la secuela en clave documental de la película de J.A. Bayona con el dolor de las familias de los que no volvieron",
+      "url": "https://www.lavanguardia.com/television/20261212/11703786/mas-sociedad-secuela-clave-documental-pelicula-j-bayona-dolor-familias-volvieron.html"
+     },
+     {
+      "ricerca": "stephen mulhern",
+      "paese": "GB",
+      "volume": 2000,
+      "volume_testo": "2000+",
+      "notizia": "Andy Murray serves up five-star hospitality, but Stephen Mulhern is dealt a whole box of issues",
+      "url": "https://www.belfasttelegraph.co.uk/comment/andy-murray-serves-up-five-star-hospitality-but-stephen-mulhern-is-dealt-a-whole-box-of-issues/a/165910909.html"
+     },
+     {
+      "ricerca": "enzo vogrincic",
+      "paese": "ES",
+      "volume": 1000,
+      "volume_testo": "1000+",
+      "notizia": "La Revuelta de David Broncano, en directo hoy 14 de diciembre con J.A. Bayona y Enzo Vogrincic",
+      "url": "https://www.rtve.es/play/noticias/20261214/revuelta-broncano-invitado-directo-programa-completo-14-diciembre/17356914.shtml"
+     },
+     {
+      "ricerca": "rusty jake rodriguez",
+      "paese": "DE",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "Ross Smith 3-1 Rusty-Jake Rodriguez, Smith Wins in World Darts Championship",
+      "url": "https://www.vavel.com/en/more-sport/2026/12/14/1283776-ross-smith-vs-rusty-jake-rodriguez-live-set-by-set-score-180s-and-world-darts-championship-upda.html"
+     },
+     {
+      "ricerca": "paris",
+      "paese": "FR",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "INFO BFMTV. Des coups de feu tirés dans le 10e arrondissement de Paris, un policier touché par balle",
+      "url": "https://www.bfmtv.com/police-justice/info-bfmtv-des-coups-de-feu-tires-dans-le-10e-arrondissement-de-paris-un-important-dispositif-de-forces-de-l-ordre-sur-place_AN-202612140907.html"
+     },
+     {
+      "ricerca": "ouest-france",
+      "paese": "FR",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "« J’ai cru qu’on allait mourir » : supporters croates, saluts nazis, couteau de chasse… La soirée vire au cauchemar en plein Rennes",
+      "url": "https://www.ouest-france.fr/faits-divers/agression/jai-cru-quon-allait-mourir-supporters-croates-saluts-nazis-couteau-de-chasse-la-soiree-vire-au-cauchemar-en-plein-rennes-616b7ff0-f7be-11f1-b219-3f5f3696a494"
+     },
+     {
+      "ricerca": "j bayona",
+      "paese": "ES",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "¿Por qué Juan Antonio Bayona se hace llamar J. A. Bayona? El origen de su nombre artístico y sus primeras películas",
+      "url": "https://www.elpespunte.es/otros/que-juan-antonio-bayona-hace-llamar-j-bayona-origen-nombre-artistico-primeras-peliculas/20261214213401168526.html"
+     },
+     {
+      "ricerca": "oracle stock",
+      "paese": "ES",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "Oracle stock pops on earnings beat and 80% jump in cloud revenue",
+      "url": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html"
+     },
+     {
+      "ricerca": "tzolakis",
+      "paese": "GB",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "Hull City 2-0 Tottenham Hotspur: Hosts move into Premier League top six with with against wasteful visitors",
+      "url": "https://www.bbc.co.uk/sport/football/live/cwlyl7n7j2yet"
+     },
+     {
+      "ricerca": "holliday grainger",
+      "paese": "GB",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "Strike - The Running Grave full cast list for BBC show starring Tom Burke",
+      "url": "https://www.dissmercury.co.uk/news/national/uk-today/26780330.strike---running-grave-full-cast-list-bbc-series/"
+     },
+     {
+      "ricerca": "strike the running grave cast",
+      "paese": "GB",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "Who is Mark Wildish? Strike pays tribute to cast member who died aged 53",
+      "url": "https://www.independent.co.uk/bulletin/culture/mark-wildish-strike-series-bbc-death-b3102428.html"
+     },
+     {
+      "ricerca": "köln godorf",
+      "paese": "DE",
+      "volume": 200,
+      "volume_testo": "200+",
+      "notizia": "Unfall im Godorfer Hafen: Bagger beschädigt Schiff – Kölner Feuerwehr verhindert Sinken",
+      "url": "https://www.ksta.de/koeln/rodenkirchen/godorf/koelner-hafen-godorf-schiff-drohte-nach-bagger-unfall-zu-sinken-1439898"
+     }
+    ]
+   }
+  },
+  "Mondo": {
+   "temi": [],
+   "fonti": {
+    "google_trends": [
+     {
+      "ricerca": "airbnb",
+      "paese": "US",
+      "volume": 5000,
+      "volume_testo": "5000+",
+      "notizia": "Hobbit-themed Airbnb ordered to close over eco lavatory",
+      "url": "https://www.telegraph.co.uk/news/2026/12/14/council-orders-hobbit-themed-airbnb-close-pollution-risk/"
+     },
+     {
+      "ricerca": "college basketball top 25",
+      "paese": "US",
+      "volume": 5000,
+      "volume_testo": "5000+",
+      "notizia": "Breaking down the 2026-27 AP Top 25 men's basketball poll for Week 6",
+      "url": "https://www.espn.com/mens-college-basketball/story/_/id/50773580/ap-mens-top-25-poll-reaction-week-6"
+     },
+     {
+      "ricerca": "sabres",
+      "paese": "US",
+      "volume": 2000,
+      "volume_testo": "2000+",
+      "notizia": "Sabres at Senators projected lineups",
+      "url": "https://www.nhl.com/news/buffalo-sabres-ottawa-senators-game-preview-december-14-2026"
+     },
+     {
+      "ricerca": "james comey",
+      "paese": "US",
+      "volume": 2000,
+      "volume_testo": "2000+",
+      "notizia": "Judge Deals Blow to Justice Dept. Effort to Indict Comey Over Classified Leaks",
+      "url": "https://www.nytimes.com/2026/12/14/us/james-comey-leak-case-doj.html"
+     },
+     {
+      "ricerca": "trem",
+      "paese": "BR",
+      "volume": 2000,
+      "volume_testo": "2000+",
+      "notizia": "Chuva no RS: estação de trem fica alagada após temporal e é interditada em Porto Alegre",
+      "url": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/14/chuva-no-rs-estacao-de-trem-trensurb-alagada-porto-alegre.ghtml"
+     },
+     {
+      "ricerca": "caio vieira",
+      "paese": "BR",
+      "volume": 2000,
+      "volume_testo": "2000+",
+      "notizia": "Caio Vieira, cineasta mineiro, morre aos 30 anos; família aponta complicação após infecção por mpox",
+      "url": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/14/cineasta-mineiro-caio-vieira-morreu-apos-desenvolver-doenca-neurologica-rara-associada-a-mpox-diz-familia.ghtml"
+     },
+     {
+      "ricerca": "gate 2027 exam dates",
+      "paese": "IN",
+      "volume": 2000,
+      "volume_testo": "2000+",
+      "notizia": "GATE 2027 Exam Dates Branch-Wise (OUT) Live: Check Shift Timings, IIT Madras Latest Updates",
+      "url": "https://www.shiksha.com/news/engineering-gate-2027-branch-wise-exam-dates-live-updates-blogId-248992"
+     },
+     {
+      "ricerca": "doge mass layoffs halt settlement",
+      "paese": "US",
+      "volume": 1000,
+      "volume_testo": "1000+",
+      "notizia": "Trump administration settles after federal workers challenged mass layoffs",
+      "url": "https://thehill.com/regulation/court-battles/6279652-trump-federal-worker-reduction-force-settlement/"
+     },
+     {
+      "ricerca": "jamie ohara",
+      "paese": "US",
+      "volume": 1000,
+      "volume_testo": "1000+",
+      "notizia": "Hull City players troll former Spurs midfielder with mask celebration",
+      "url": "https://www.telegraph.co.uk/football/2026/12/14/hull-players-troll-former-spurs-midfielder-mask-celebration/"
+     },
+     {
+      "ricerca": "is tuten playing today",
+      "paese": "US",
+      "volume": 1000,
+      "volume_testo": "1000+",
+      "notizia": "O-Zone: Biggie at the 'Bank",
+      "url": "https://www.jaguars.com/news/o-zone-biggie-at-the-bank-x4469"
+     },
+     {
+      "ricerca": "fictor",
+      "paese": "BR",
+      "volume": 1000,
+      "volume_testo": "1000+",
+      "notizia": "Plano de saúde dos servidores federais em crise aportou em Master, Fictor, BRB e Digimais",
+      "url": "https://www.estadao.com.br/economia/plano-saude-servidores-federais-aportes-master-fictor-brb-digimais/"
+     },
+     {
+      "ricerca": "dune 3",
+      "paese": "IN",
+      "volume": 1000,
+      "volume_testo": "1000+",
+      "notizia": "Dune: Part Three First Reviews: Epic in Scope, Visually Stunning, and Packed with Spectacular Action",
+      "url": "https://editorial.rottentomatoes.com/article/dune-part-three-first-reviews/"
+     },
+     {
+      "ricerca": "ss rajamouli varanasi",
+      "paese": "IN",
+      "volume": 1000,
+      "volume_testo": "1000+",
+      "notizia": "RRR director SS Rajamouli is back with Varanasi – a film that's \"five times bigger\" (Exclusive)",
+      "url": "https://www.empireonline.com/movies/news/varanasi-five-times-bigger-than-rrr-ss-rajamouli-mahesh-babu-exclusive/"
+     },
+     {
+      "ricerca": "best movies 2026",
+      "paese": "US",
+      "volume": 200,
+      "volume_testo": "200+",
+      "notizia": "The 50 best films of 2026 in the UK: 50-5",
+      "url": "https://www.theguardian.com/film/ng-interactive/2026/dec/07/50-best-uk-films-of-2026"
+     },
+     {
+      "ricerca": "will hammond",
+      "paese": "US",
+      "volume": 200,
+      "volume_testo": "200+",
+      "notizia": "Texas Tech QB Hammond to enter transfer portal, agent says",
+      "url": "https://www.espn.com/college-football/story/_/id/50783138/texas-tech-qb-hammond-enter-transfer-portal-agent-says"
+     }
+    ]
+   }
+  }
+ }
+}

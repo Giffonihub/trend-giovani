@@ -1,90 +1,90 @@
 {
  "data": "2026-12-16",
- "generato": "2026-12-16T00:57:34.381453+00:00",
+ "generato": "2026-12-16T15:51:49.822777+00:00",
  "aree": {
   "Italia": {
    "temi": [],
    "fonti": {
     "google_trends": [
      {
-      "ricerca": "orsolini",
+      "ricerca": "dunith wellalage",
       "paese": "IT",
-      "volume": 2000,
-      "volume_testo": "2000+",
-      "notizia": "Coppa Italia: Citterio: \"Più forti delle difficoltà\" Video",
-      "url": "https://mediasetinfinity.mediaset.it/video/coppaitalia/citterio-piu-forti-delle-difficolta_F313474102024C09"
+      "volume": 5000,
+      "volume_testo": "5000+",
+      "notizia": "Cricbuzz Live: SL opt to bowl | Washington and Siraj IN",
+      "url": "https://www.cricbuzz.com/cricket-videos/224163/cricbuzz-live-sl-opt-to-bowl-washington-and-siraj-in"
      },
      {
-      "ricerca": "concerto eros ramazzotti canale 5",
-      "paese": "IT",
-      "volume": 2000,
-      "volume_testo": "2000+",
-      "notizia": "Eros Ramazzotti - Una storia importante, la scaletta del concerto in onda stasera",
-      "url": "https://tg24.sky.it/spettacolo/musica/2026/12/15/scaletta-eros-ramazzotti-concerto"
-     },
-     {
-      "ricerca": "estrazioni lotto 10elotto superenalotto",
-      "paese": "IT",
-      "volume": 1000,
-      "volume_testo": "1000+",
-      "notizia": "Lotto e Superenalotto, i numeri fortunati di oggi 15 dicembre",
-      "url": "https://tg24.sky.it/lifestyle/2026/12/15/lotto-superenalotto-ultima-estrazione-15-dicembre"
-     },
-     {
-      "ricerca": "diaco",
-      "paese": "IT",
-      "volume": 1000,
-      "volume_testo": "1000+",
-      "notizia": "Carlucci: “Le polemiche non sono pilotate, Ballando con le stelle riflette le anime del Paese”",
-      "url": "https://www.lastampa.it/spettacoli/2026/12/11/news/milly_carlucci_polemiche_e_colpi_di_scena_ballando_con_le_stelle_riflette_le_anime_del_paese-15824287/"
-     },
-     {
-      "ricerca": "dune",
+      "ricerca": "manu koné",
       "paese": "IT",
       "volume": 500,
       "volume_testo": "500+",
-      "notizia": "Dune: Part Three First Reviews: Epic in Scope, Visually Stunning, and Packed with Spectacular Action",
-      "url": "https://editorial.rottentomatoes.com/article/dune-part-three-first-reviews/"
+      "notizia": "Se Koné va al Chelsea a gennaio, la Roma ha già individuato il suo sostituto",
+      "url": "https://www.repubblica.it/sport/calcio/mercato/2026/12/16/news/kone_roma_chelsea_nowak_slavia_praga-425799722/"
      },
      {
-      "ricerca": "giulini",
+      "ricerca": "psg vs mamelodi sundowns",
+      "paese": "IT",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "Mamelodi: a look at the South African club set to take on PSG in the Intercontinental Cup final",
+      "url": "https://www.repubblica.it/en/sport/football/2026/12/15/news/mamelodi_a_look_at_the_south_african_club_set_to_take_on_psg_in_the_intercontinental_cup_final-425797647/"
+     },
+     {
+      "ricerca": "raccolta differenziata",
+      "paese": "IT",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "Locatelli: “Sostenere Comuni virtuosi sul ciclo dei rifiuti e colmare i divari territoriali”",
+      "url": "https://www.anci.it/locatelli-sostenere-comuni-virtuosi-sul-ciclo-dei-rifiuti-e-colmare-i-divari-territoriali/"
+     },
+     {
+      "ricerca": "branco di lupi",
+      "paese": "IT",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "Branco di lupi a Casarile: quattro esemplari nel centro abitato",
+      "url": "https://www.ilgiorno.it/cronaca/branco-di-lupi-a-casarile-quattro-esemplari-nel-centro-abitato-xhg2dnyq"
+     },
+     {
+      "ricerca": "stefano de martino achille lauro",
       "paese": "IT",
       "volume": 200,
       "volume_testo": "200+",
-      "notizia": "Cagliari, si dimette il presidente Giulini: \"Ho cercato di lasciare un'impronta\". Cessione in vista?",
-      "url": "https://www.gazzetta.it/Calcio/Serie-A/Cagliari/16-12-2026/cagliari-si-dimette-giulini-club-verso-la-cessione.shtml"
+      "notizia": "\"Quanto sarebbe stato bello mostrare questa fotografia a quei due ragazzini di vent'anni fa\": Achille Lauro dedica un messaggio a Stefano De Martino",
+      "url": "https://www.ilfattoquotidiano.it/2026/12/16/quanto-sarebbe-stato-bello-mostrare-questa-fotografia-a-quei-due-ragazzini-di-20-anni-fa-achille-lauro-dedica-un-messaggio-a-stefano-de-martino/8604122/2/"
      },
      {
-      "ricerca": "julia roberts",
+      "ricerca": "newcleo",
       "paese": "IT",
       "volume": 200,
       "volume_testo": "200+",
-      "notizia": "Sanremo 2027, sfida a distanza tra De Filippi e De Martino: Julia Roberts dice ‘no’ all’Ariston e sceglie C’è posta per te",
-      "url": "https://www.libero.it/magazine/news/sanremo-2027-sfida-distanza-de-filippi-de-martino-julia-roberts-no-ariston-c-e-posta-per-te-235872"
+      "notizia": "Nucleare, Newcleo sperimenta in Italia il reattore di nuova generazione più potente al mondo",
+      "url": "https://www.milanofinanza.it/news/newcleo-sperimenta-in-italia-il-reattore-di-nuova-generazione-piu-potente-al-mondo-202612161459505075"
      },
      {
-      "ricerca": "calenda",
+      "ricerca": "coppa intercontinentale fifa",
       "paese": "IT",
       "volume": 200,
       "volume_testo": "200+",
-      "notizia": "Calenda: \"Rifarò il centro di De Gasperi con Pina Picierno\"",
-      "url": "https://www.ilfattoquotidiano.it/2026/12/14/calenda-faro-il-centro-di-de-gasperi-con-picierno-fioroni-e-marcucci-e-soffre-ai-riformisti-pd-e-a-forza-italia-venite-con-noi-a-fare-il-centro/8602572/"
+      "notizia": "Mamelodi, alla scoperta del club sudafricano che sfiderà il Psg in finale dell’Intercontinentale",
+      "url": "https://www.repubblica.it/sport/calcio/2026/12/15/news/mamelodi_sundowns_squadra_contro_psg_finale_intercontinentale-425797643/"
      },
      {
-      "ricerca": "rotten tomatoes",
+      "ricerca": "comitato olimpico nazionale italiano",
       "paese": "IT",
-      "volume": 100,
-      "volume_testo": "100+",
-      "notizia": "‘Avengers: Doomsday’ Review: Everything the Russo Brothers Learned on the Unexpectedly Satisfying ‘Endgame’ Has Been Discarded in Another Universe",
-      "url": "https://www.hollywoodreporter.com/movies/movie-reviews/avengers-doomsday-review-robert-downey-jr-chris-evans-1236777702/"
+      "volume": 200,
+      "volume_testo": "200+",
+      "notizia": "La verità di Ranieri: “Venuti meno i presupposti per restare in Figc, è come successe con la Roma”",
+      "url": "https://www.repubblica.it/sport/calcio/2026/12/16/news/ranieri_verita_figc_addio_roma-425798462/"
      },
      {
-      "ricerca": "una finestra vista lago serie tv trama",
+      "ricerca": "intossicazione",
       "paese": "IT",
-      "volume": 100,
-      "volume_testo": "100+",
-      "notizia": "“Una finestra vista lago”: nel finale stasera in tv un furto bizzarro e un maresciallo che pensa al trasferimento",
-      "url": "https://www.amica.it/2026/12/15/una-finestra-vista-lago-trama-anticipazioni-quarta-ultima-puntata/"
+      "volume": 200,
+      "volume_testo": "200+",
+      "notizia": "Malore per diverse persone, evacuato centro commerciale a Savona",
+      "url": "https://tg24.sky.it/cronaca/2026/12/15/centro-commerciale-savona-malore"
      }
     ]
    }
@@ -94,124 +94,124 @@
    "fonti": {
     "google_trends": [
      {
-      "ricerca": "ciberataque redsys bancos",
+      "ricerca": "dunith wellalage",
+      "paese": "GB",
+      "volume": 20000,
+      "volume_testo": "20000+",
+      "notizia": "Ball by Ball Commentary & Live Score - IND vs SL, 2nd ODI",
+      "url": "https://www.cricinfo.com/series/sri-lanka-in-india-2026-27-1529220/india-vs-sri-lanka-2nd-odi-1529236/ball-by-ball-commentary"
+     },
+     {
+      "ricerca": "m6",
+      "paese": "FR",
+      "volume": 5000,
+      "volume_testo": "5000+",
+      "notizia": "\"L'Amour est dans le pré\" est (déjà) bientôt de retour sur M6 : on sait quand est diffusé le début de la saison 22",
+      "url": "https://actu.fr/loisirs-culture/l-amour-est-dans-le-pre-est-deja-bientot-de-retour-sur-m6-on-sait-quand-est-diffuse-le-debut-de-la-saison-22_65185368.html"
+     },
+     {
+      "ricerca": "estadio",
       "paese": "ES",
       "volume": 5000,
       "volume_testo": "5000+",
-      "notizia": "Los bancos bloquean miles de tarjetas tras el ciberataque del Black Friday para evitar un bum del fraude",
-      "url": "https://elpais.com/economia/2026-12-15/los-bancos-bloquean-miles-de-tarjetas-tras-el-ciberataque-del-black-friday-para-evitar-un-bum-del-fraude.html"
+      "notizia": "El Barça presenta una queja formal por los incidentes en Zaragoza",
+      "url": "https://www.marca.com/futbol/barcelona/2026/12/16/barca-presenta-queja-formal-incidentes-zaragoza.html"
      },
      {
-      "ricerca": "siegmund tesla cybertruck",
-      "paese": "DE",
-      "volume": 2000,
-      "volume_testo": "2000+",
-      "notizia": "AfD: Siegmund erwägt Cybertruck von Tesla als Dienstwagen",
-      "url": "https://www.handelsblatt.com/politik/deutschland/afd-siegmund-erwaegt-cybertruck-von-tesla-als-dienstwagen/100277190.html"
+      "ricerca": "psg vs mamelodi sundowns",
+      "paese": "GB",
+      "volume": 5000,
+      "volume_testo": "5000+",
+      "notizia": "Intercontinental Cup: Luis Enrique sends PSG warning over 'surprise' finalists",
+      "url": "https://www.espn.co.uk/football/story/_/id/50791035/intercontinental-cup-final-2026-psg-mamelodi-sundowns"
      },
      {
-      "ricerca": "toulboubou",
+      "ricerca": "al feiha – al-nassr fc",
       "paese": "FR",
       "volume": 2000,
       "volume_testo": "2000+",
-      "notizia": "Ancien camp de nomades de Pontivy : le conseil divisé autour du dépôt d’une plaque commémorative à Toulboubou",
-      "url": "https://www.ouest-france.fr/culture/histoire/ancien-camp-de-nomades-de-pontivy-le-conseil-divise-autour-du-depot-dune-plaque-commemorative-a-toulboubou-999ba362-f88d-11f1-8d3c-6c4c1e8f88a2"
+      "notizia": "Al Fayha vs Al Nassr: Saudi Pro League stats & head-to-head",
+      "url": "https://www.bbc.com/sport/football/live/cre3dqlegepwt"
      },
      {
-      "ricerca": "kyle anderson",
+      "ricerca": "kevin doets",
+      "paese": "GB",
+      "volume": 2000,
+      "volume_testo": "2000+",
+      "notizia": "World Darts Championship: Kevin Doets, Josh Rock, Raymond van Barneveld, Luke Humphries all in first-round action at Alexandra Palace",
+      "url": "https://www.skysports.com/darts/live-blog/13623759/world-darts-championship-kevin-doets-josh-rock-raymond-van-barneveld-luke-humphries-all-in-first-round-action-at-alexandra-palace"
+     },
+     {
+      "ricerca": "sturm der liebe",
       "paese": "DE",
       "volume": 1000,
       "volume_testo": "1000+",
-      "notizia": "Game Recap: Hornets 110, Raptors 99 (Dec. 14)",
-      "url": "https://www.nba.com/watch/video/game-recap-hornets-110-raptors-99-dec-14"
+      "notizia": "Sturm der Liebe - Folge 4693 - hier anschauen",
+      "url": "https://www.ardmediathek.de/video/sturm-der-liebe/folge-4693/ard/Y3JpZDovL2FyZC5kZS9wbGFuQVJEX2IwYzk4ODlkLWE5ZmMtNDBjNC1hMGJmLTkxZWViZDM4NWFiZF9nYW56ZVNlbmR1bmc"
      },
      {
-      "ricerca": "vaccin",
+      "ricerca": "künstliche intelligenz",
+      "paese": "DE",
+      "volume": 1000,
+      "volume_testo": "1000+",
+      "notizia": "",
+      "url": ""
+     },
+     {
+      "ricerca": "mini-série",
       "paese": "FR",
       "volume": 1000,
       "volume_testo": "1000+",
-      "notizia": "Grippe, Covid-19, bronchiolite : les gestes de prévention à renforcer avant les fêtes",
-      "url": "https://www.lemoniteurdespharmacies.fr/nouvelles-missions/prevention/grippe-covid-19-bronchiolite-les-gestes-de-prevention-a-renforcer-avant-les-fetes"
+      "notizia": "Mais pourquoi Netflix se demande encore qui a tué la mini-miss dans “Le Meurtre de JonBenét Ramsey” ?",
+      "url": "https://www.telerama.fr/series-tv/mais-pourquoi-netflix-se-demande-encore-qui-a-tue-la-mini-miss-dans-le-meurtre-de-jonbenet-ramsey_cri-7047371.php"
      },
      {
-      "ricerca": "avengers doomsday",
-      "paese": "ES",
+      "ricerca": "pêche",
+      "paese": "FR",
       "volume": 1000,
       "volume_testo": "1000+",
-      "notizia": "Avengers: Doomsday review – collapse of the multiverse as Marvel hits the skids",
-      "url": "https://www.theguardian.com/film/2026/dec/15/avengers-doomsday-review-marvel-movie-x-men-fantastic-four-doctor-doom"
+      "notizia": "L’UE conclut un accord sur les quotas de pêche en 2027, avec une baisse pour la sole",
+      "url": "https://www.lemonde.fr/planete/article/2026/12/16/l-union-europeenne-conclut-un-accord-sur-les-quotas-de-peche-en-2027-avec-une-baisse-pour-la-sole_6822176_3244.html"
      },
      {
-      "ricerca": "thunderball results euromillions",
+      "ricerca": "al-fayha vs al-nassr",
       "paese": "GB",
       "volume": 1000,
       "volume_testo": "1000+",
-      "notizia": "EuroMillions results: Winning lottery and Thunderball numbers for Tuesday 15 December",
-      "url": "https://www.independent.co.uk/bulletin/news/national-lottery-euromillions-results-uk-thunderball-15-december-b3103368.html"
+      "notizia": "Al Fayha vs Al Nassr: Saudi Pro League stats & head-to-head",
+      "url": "https://www.bbc.co.uk/sport/football/live/cre3dqlegepwt"
      },
      {
-      "ricerca": "melina bauer sucht frau 2026",
+      "ricerca": "ab wann werden die tage wieder länger",
       "paese": "DE",
       "volume": 500,
       "volume_testo": "500+",
-      "notizia": "Folge 12 - Bauer sucht Frau - Staffel 22",
-      "url": "https://plus.rtl.de/bauer-sucht-frau-p_2412/video/folge-12-c_2229807"
+      "notizia": "Wintersonnenwende: Kürzester Tag des Jahres – so schnell gewinnen wir danach Tageslicht zurück",
+      "url": "https://www.fr.de/hessen/wintersonnenwende-kuerzester-tag-des-jahres-und-sonnenlauf-zr-94639699.html"
      },
      {
-      "ricerca": "hamid mossadegh",
+      "ricerca": "psg vs mamelodi sundowns",
       "paese": "DE",
       "volume": 500,
       "volume_testo": "500+",
-      "notizia": "Zwischen Hypercars und Crash: Hamid Mossadeghs riskantes Leben im Luxus",
-      "url": "https://www.braunschweiger-zeitung.de/wirtschaft/Presseportal/article413918318/zwischen-hypercars-und-crash-hamid-mossadeghs-riskantes-leben-im-luxus.html"
+      "notizia": "PSG travel to Intercontinental Cup final",
+      "url": "https://onefootball.com/de/video/psg-travel-to-intercontinental-cup-final-3NVqVgC8JPuH5S0gHXosfI2GdMc"
      },
      {
-      "ricerca": "markus lanz heute gäste zdf",
-      "paese": "DE",
-      "volume": 500,
-      "volume_testo": "500+",
-      "notizia": "Markus Lanz am heutigen Dienstag, 15.12. – die Talk-Gäste",
-      "url": "https://www.stern.de/kultur/tv/markus-lanz-am-heutigen-dienstag--15-12----die-talk-gaeste-38703932.html"
-     },
-     {
-      "ricerca": "cavaliers – spurs",
-      "paese": "FR",
-      "volume": 500,
-      "volume_testo": "500+",
-      "notizia": "Game Preview: San Antonio Spurs at Cleveland Cavaliers",
-      "url": "https://www.poundingtherock.com/spurs-game-previews/112044/game-preview-san-antonio-spurs-at-cleveland-cavaliers"
-     },
-     {
-      "ricerca": "mar flores",
+      "ricerca": "psg - mamelodi",
       "paese": "ES",
       "volume": 500,
       "volume_testo": "500+",
-      "notizia": "Lara Ferreiro, psicóloga: \"En la relación de Mar Flores y Carlo Costanzia aparece un movimiento pendular: se busca la cercanía, pero si las expectativas no se cumplen, se produce un alejamiento\"",
-      "url": "https://www.semana.es/corazon/lara-ferreiro-psicologa-en-la-relacion-de-mar-flores-y-carlo-costanzia-aparece-un-movimiento-pendular-se-busca-la-cercania-pero-si-las-expectativas-no-se-cumplen-se-produce-un-alejamiento_2823824"
+      "notizia": "Le PSG met son équipe type avec Warren Zaïre-Emery au milieu pour la finale de la Coupe intercontinentale",
+      "url": "https://www.lequipe.fr/Football/Actualites/Le-psg-met-son-equipe-type-avec-warren-zaire-emery-au-milieu-pour-la-finale-de-la-coupe-intercontinentale/1751325"
      },
      {
-      "ricerca": "gonzalo miro",
-      "paese": "ES",
-      "volume": 500,
-      "volume_testo": "500+",
-      "notizia": "El tormentoso noviazgo de Gonzalo Miró y Eugenia Martínez de Irujo: \"Un día estábamos en un pueblecito muy bonito dando un paseo y un turista nos sacó fotos\"",
-      "url": "https://www.lecturas.com/epoca-dorada/gonzalo-miro-y-eugenia-martinez-irujo_202796"
-     },
-     {
-      "ricerca": "esquire",
+      "ricerca": "uk coastguard chief steps down",
       "paese": "GB",
       "volume": 500,
       "volume_testo": "500+",
-      "notizia": "THE ESQ&A: ALAN FAENA",
-      "url": "https://www.esquireme.com/culture/the-esqa-alan-faena"
-     },
-     {
-      "ricerca": "rotten tomatoes",
-      "paese": "DE",
-      "volume": 200,
-      "volume_testo": "200+",
-      "notizia": "Avengers: Doomsday review – collapse of the multiverse as Marvel hits the skids",
-      "url": "https://www.theguardian.com/film/2026/dec/15/avengers-doomsday-review-marvel-movie-x-men-fantastic-four-doctor-doom"
+      "notizia": "Head of UK coastguard resigns after collapse of plan to strip rescue officers of pay",
+      "url": "https://www.theguardian.com/society/2026/dec/16/head-uk-coastguard-resigns-rescue-officers-pay"
      }
     ]
    }
@@ -221,124 +221,124 @@
    "fonti": {
     "google_trends": [
      {
-      "ricerca": "brad marchand",
+      "ricerca": "psg vs mamelodi sundowns",
+      "paese": "IN",
+      "volume": 20000,
+      "volume_testo": "20000+",
+      "notizia": "Intercontinental Cup: Luis Enrique sends PSG warning over 'surprise' finalists",
+      "url": "https://www.espn.in/football/story/_/id/50791035/intercontinental-cup-final-2026-psg-mamelodi-sundowns"
+     },
+     {
+      "ricerca": "psg vs mamelodi sundowns",
       "paese": "US",
       "volume": 10000,
       "volume_testo": "10000+",
-      "notizia": "Brad Marchand says Matvei Michkov has ‘a lot to learn about being a good teammate’ after on-ice exchange",
-      "url": "https://www.nytimes.com/athletic/7864626/2026/12/14/marchand-michkov-flyers-panthers/"
+      "notizia": "Paris Saint Germain vs. Mamelodi Sundowns - FIFA Intercontinental Cup final LIVE, as it happens",
+      "url": "https://www.espn.com/espn/story/_/id/50796767/paris-saint-germain-vs-mamelodi-sundowns-fifa-intercontinental-cup-final-live-happens"
      },
      {
-      "ricerca": "lotofacil 3855",
+      "ricerca": "dunith wellalage",
+      "paese": "US",
+      "volume": 10000,
+      "volume_testo": "10000+",
+      "notizia": "India look to restore normalcy as Sri Lanka eye milestone win",
+      "url": "https://www.cricinfo.com/series/sri-lanka-in-india-2026-27-1529220/india-vs-sri-lanka-2nd-odi-1529236/match-preview"
+     },
+     {
+      "ricerca": "al-fayha vs al-nassr",
+      "paese": "IN",
+      "volume": 10000,
+      "volume_testo": "10000+",
+      "notizia": "How to get Al Fateh FC vs Al Nassr FC tickets: Saudi Pro League prices, fixture information, last-minute sales & more",
+      "url": "https://www.goal.com/en-in/tickets-travel/match/al-fateh-fc-al-nassr-fc-tickets/A~bltf36da536fca08cb7"
+     },
+     {
+      "ricerca": "estados unidos",
       "paese": "BR",
+      "volume": 5000,
+      "volume_testo": "5000+",
+      "notizia": "Lula paga para ver ao assumir confronto com Trump; empresários temem reação do americano",
+      "url": "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/16/lula-paga-para-ver-ao-assumir-confronto-com-trump-empresarios-temem-reacao-do-americano.ghtml"
+     },
+     {
+      "ricerca": "al-fayha vs al-nassr",
+      "paese": "US",
       "volume": 2000,
       "volume_testo": "2000+",
-      "notizia": "Lotofácil hoje: resultado do concurso 3855 e números sorteados",
-      "url": "https://g1.globo.com/loterias/lotofacil/noticia/2026/12/15/lotofacil-hoje-resultado-do-concurso-3855-e-numeros-sorteados.ghtml"
+      "notizia": "Al Fayha vs Al Nassr: Saudi Pro League stats & head-to-head",
+      "url": "https://www.bbc.com/sport/football/live/cre3dqlegepwt"
      },
      {
-      "ricerca": "ಕ್ರಿಕೆಟ್",
-      "paese": "IN",
+      "ricerca": "mu stock",
+      "paese": "US",
       "volume": 2000,
       "volume_testo": "2000+",
-      "notizia": "IPL Auction 2027: ಆರ್‌ಸಿಬಿ ಅಭಿಮಾನಿಗಳಿಗೆ ಶಾಕಿಂಗ್ ನ್ಯೂಸ್; ಹರಾಜಿನಿಂದ ಹೊರಬಿದ್ದು PSL ಸೇರಿದ ಆಲ್‌ರೌಂಡರ್!",
-      "url": "https://kannada.asianetnews.com/cricket-sports/ipl-auction-2027-former-rcb-all-rounder-michael-bracewell-joins-psl/articleshow-auumnwh"
+      "notizia": "Micron Reports on Thursday. History Says What Sandisk Stock Usually Does the Day After.",
+      "url": "https://www.fool.com/investing/2026/12/15/micron-reports-on-thursday-history-says-what-sandisk-stock-usually-does-the-day-after/"
      },
      {
-      "ricerca": "carolina hurricanes",
-      "paese": "US",
-      "volume": 1000,
-      "volume_testo": "1000+",
-      "notizia": "Preview: December 15 at Columbus",
-      "url": "https://www.nhl.com/hurricanes/news/preview-december-15-at-columbus"
-     },
-     {
-      "ricerca": "dayton basketball",
-      "paese": "US",
-      "volume": 1000,
-      "volume_testo": "1000+",
-      "notizia": "Men's Basketball Returns To Action Against UTRGV Tuesday Night - University of Dayton Athletics",
-      "url": "https://daytonflyers.com/news/2026/12/14/mens-basketball-returns-to-action-against-utrgv-tuesday-night.aspx"
-     },
-     {
-      "ricerca": "ryan seacrest",
-      "paese": "US",
-      "volume": 1000,
-      "volume_testo": "1000+",
-      "notizia": "Carly Rae Jepsen to Perform at ‘Dick Clark’s New Year’s Rockin’ Eve’",
-      "url": "https://www.rollingstone.com/music/music-news/carly-rae-jepsen-new-years-rockin-eve-2027-1235674625/"
-     },
-     {
-      "ricerca": "eamonn holmes",
-      "paese": "US",
-      "volume": 1000,
-      "volume_testo": "1000+",
-      "notizia": "Funeral held for beloved daytime TV host who died at 67",
-      "url": "https://www.cleveland.com/entertainment/2026/12/beloved-daytime-tv-host-laid-to-rest-after-death-at-67.html"
-     },
-     {
-      "ricerca": "red wings",
-      "paese": "US",
-      "volume": 1000,
-      "volume_testo": "1000+",
-      "notizia": "Larkin cleans up the loose change for PPG",
-      "url": "https://www.nhl.com/video/edm-mtl-larkin-scores-ppg-against-devon-levi-6409712327112"
-     },
-     {
-      "ricerca": "resultado da quina 7187",
+      "ricerca": "alerta extremo",
       "paese": "BR",
       "volume": 1000,
       "volume_testo": "1000+",
-      "notizia": "Quina tem prêmio acumulado de R$ 16,2 milhões; confira dezenas sorteadas",
-      "url": "https://noticias.uol.com.br/ultimas-noticias/redacao/2026/12/15/quina-concurso-7187-sorteio-15-de-dezembro.htm"
+      "notizia": "Temporal transforma ruas em rios e deixa carros submersos na Zona Leste de SP; capital entra em estado de atenção para alagamentos",
+      "url": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/16/sao-paulo-entra-em-estado-de-atencao-para-alagamentos-inmet-emite-alerta-de-tempestade-para-todo-o-estado.ghtml"
      },
      {
-      "ricerca": "cavaliers x spurs",
+      "ricerca": "kathryn newton",
+      "paese": "US",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "Kathryn Newton has something she's especially curious to find out about in 'Avengers: Doomsday'",
+      "url": "https://abc7ny.com/videoClip/20166523/"
+     },
+     {
+      "ricerca": "e jean carroll",
+      "paese": "US",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "Supreme Court Will Hear Appeal of $83 Million E. Jean Carroll Payment",
+      "url": "https://www.nytimes.com/2026/12/16/us/politics/supreme-court-e-jean-carroll-trump.html"
+     },
+     {
+      "ricerca": "chris jansing",
+      "paese": "US",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "Chris Jansing Signs Off From MS NOW After Years of Delivering News to Viewers",
+      "url": "https://variety.com/2026/tv/news/chris-jansing-signs-off-ms-now-1236976280/"
+     },
+     {
+      "ricerca": "zendaya",
       "paese": "BR",
-      "volume": 1000,
-      "volume_testo": "1000+",
-      "notizia": "Spurs vs. Cavaliers odds, NBA picks, prediction, start time: Use Polymarket promo code CBSSPORTS for $25 bonus",
-      "url": "https://www.cbssports.com/prediction/news/spurs-vs-cavaliers-odds-nba-picks-prediction-start-time-use-polymarket-promo-code-cbssports-for-25-bonus/"
-     },
-     {
-      "ricerca": "இந்தியன் பிரீமியர் லீக்",
-      "paese": "IN",
-      "volume": 1000,
-      "volume_testo": "1000+",
-      "notizia": "ஐபிஎல்லில் விளையாடிய மிட்செல் மார்ஷ், குசால் மெண்டிஸ்,\nஜேக் ஃப்ரேசர்-மெக்கர்க் பாகிஸ்தான் சூப்பர் லீக் சென்றது ஏன்?",
-      "url": "https://www.bbc.com/tamil/articles/cqly4k2jn2rjo"
-     },
-     {
-      "ricerca": "ai bot earns college degree",
-      "paese": "US",
       "volume": 500,
       "volume_testo": "500+",
-      "notizia": "A software engineer enrolled an AI bot in an online college. It graduated and earned a degree.",
-      "url": "https://www.yahoo.com/news/us/article/a-software-engineer-enrolled-an-ai-bot-in-an-online-college-it-graduated-and-earned-a-degree-220458155.html"
+      "notizia": "Zendaya sobre o hábito de beber de Tom Holland: \"Não acho que poderíamos ter o futuro que desejamos sem essa mudança\"",
+      "url": "https://www.adorocinema.com/noticias/filmes/noticia-1000236874/"
      },
      {
-      "ricerca": "drexel vs pittsburgh",
-      "paese": "US",
+      "ricerca": "climatempo",
+      "paese": "BR",
       "volume": 500,
       "volume_testo": "500+",
-      "notizia": "Staff Picks: Can Pitt get back on track against Drexel?",
-      "url": "https://247sports.com/college/pittsburgh/article/pitt-basketball-preview-drexel-dragons-chase-foster-jonathan-powell-294413790/"
+      "notizia": "Chuva extrema no PR, MS e em SP na primeira quizena de dezembro de 2026",
+      "url": "https://www.climatempo.com.br/noticia/primavera/chuva-extrema-no-pr-ms-e-em-sp-na-primeira-quizena-de-dezembro-de-2026"
      },
      {
-      "ricerca": "एल नीनो",
+      "ricerca": "finn allen",
       "paese": "IN",
       "volume": 500,
       "volume_testo": "500+",
-      "notizia": "फिजी में 112 साल का बारिश का रिकॉर्ड टूटा! नवंबर में एक बूंद भी नहीं बरसी, अल-नीनो से सूखा और पानी का संकट गहराया",
-      "url": "https://www.aajtak.in/science/story/fiji-zero-rainfall-november-2026-112-year-record-el-nino-drought-dskc-2722236-2026-12-15"
+      "notizia": "ADKR vs DCP, 30th Match, International League T20 2026 - Commentary",
+      "url": "https://www.cricbuzz.com/live-cricket-scores/175450/dcp-vs-adkr-30th-match-ilt20-026"
      },
      {
-      "ricerca": "రుతుపవనం",
+      "ricerca": "ജ്യോതിഷം",
       "paese": "IN",
       "volume": 500,
       "volume_testo": "500+",
-      "notizia": "El Nino: ఆరు రెట్లు పెరిగిన సూపర్‌ ఎల్‌నినోల ముప్పు",
-      "url": "https://www.eenadu.net/telugu-news/technology/super-el-nino-threat-rises-to-6-times/5609/126223812"
+      "notizia": "കഷ്ടകാലം വിട്ടൊഴിയുന്നു; ഇന്ന് മുതൽ തലവര തെളിയുന്ന 7 നക്ഷത്രക്കാർ, സമ്പൂർണഫലം",
+      "url": "https://www.manoramaonline.com/astrology/star-predictions/2026/12/16/dhanu-monthly-prediction-2026-by-v-sajeev-shastharam.html"
      }
     ]
    }

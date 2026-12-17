@@ -1,0 +1,347 @@
+{
+ "data": "2026-12-17",
+ "generato": "2026-12-17T11:30:17.144939+00:00",
+ "aree": {
+  "Italia": {
+   "temi": [],
+   "fonti": {
+    "google_trends": [
+     {
+      "ricerca": "piazza degli affari",
+      "paese": "IT",
+      "volume": 1000,
+      "volume_testo": "1000+",
+      "notizia": "Borse, Europa positiva nel giorno della Bce. A Milano scatta il tech",
+      "url": "https://www.ilsole24ore.com/art/borse-asia-positiva-il-rally-tech-wall-street-petrolio-rialzo-AJiQqfoC"
+     },
+     {
+      "ricerca": "scuderia ferrari",
+      "paese": "IT",
+      "volume": 1000,
+      "volume_testo": "1000+",
+      "notizia": "Ferrari, Vigna: \"Nuovo team principal, la scelta coinvolge solo Elkann e me\"",
+      "url": "https://sport.sky.it/formula-1/2026/12/16/f1-vigna-ferrari-intervista-vanzini"
+     },
+     {
+      "ricerca": "rocío muñoz morales",
+      "paese": "IT",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "«Rocío Muñoz Morales e il nuovo amore con Raffaele Palladino». Il gossip sull'ex compagna di Raoul Bova e l'allenatore del Bologna",
+      "url": "https://corrieredibologna.corriere.it/notizie/sport/26_dicembre_17/rocio-munoz-morales-raffaele-palladino-d3e9896e-b22e-4c5e-9064-10fdb8504xlk.shtml"
+     },
+     {
+      "ricerca": "sicilia",
+      "paese": "IT",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "Sicilia, varato il «reddito di restanza»: 500 euro al mese ai giovani che decidono di non emigrare",
+      "url": "https://www.corriere.it/economia/consumi/26_dicembre_16/sicilia-varato-il-reddito-di-restanza-500-euro-al-mese-ai-giovani-che-decidono-di-non-emigrare-3651caba-5251-453d-9c09-f172f45a0xlk.shtml"
+     },
+     {
+      "ricerca": "lara colturi",
+      "paese": "IT",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "La bandiera albanese e l’ipocrisia italiana: oltre il caso Lara Colturi",
+      "url": "https://www.editorialedomani.it/sport/lara-colturi-albania-italia-sci-ipocrisia-fisi-cambi-regole-rfysm5s4"
+     },
+     {
+      "ricerca": "franco causio",
+      "paese": "IT",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "Causio esclusivo: \"È un ex giocatore… Juve, non prenderlo! Spalletti, basta. Ci sono due fotocopie\"",
+      "url": "https://www.tuttosport.com/news/calcio/serie-a/juventus/2026/12/17-153356925/causio_esclusivo_un_ex_giocatore_juve_non_prenderlo_spalletti_basta_ci_sono_due_fotocopie"
+     },
+     {
+      "ricerca": "donald trump groenlandia",
+      "paese": "IT",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "G20, Trump: 'Ora abbiamo la Groenlandia per sempre, grazie a Danimarca e Rutte",
+      "url": "https://tg24.sky.it/mondo/2026/12/16/g20-trump-groenlandia"
+     },
+     {
+      "ricerca": "sfratto",
+      "paese": "IT",
+      "volume": 200,
+      "volume_testo": "200+",
+      "notizia": "Sfrattata a dieci giorni da Natale, ma non è lei l'intestataria del contratto",
+      "url": "https://www.triesteprima.it/cronaca/sfrattata-dieci-giorni-da-natale.html"
+     },
+     {
+      "ricerca": "preside",
+      "paese": "IT",
+      "volume": 200,
+      "volume_testo": "200+",
+      "notizia": "L'autunno caldissimo del liceo Montale, dalle tre occupazioni al cambio di preside: cosa sta succedendo",
+      "url": "https://www.romatoday.it/politica/liceo-montale-roma-cambio-preside-perche.html"
+     },
+     {
+      "ricerca": "red bull-bora-hansgrohe",
+      "paese": "IT",
+      "volume": 200,
+      "volume_testo": "200+",
+      "notizia": "FINN A SAN SIRO: «MI ALLENO CON EVENEPEOL, MA... CHI RIESCE A STARGLI DIETRO?»",
+      "url": "https://www.tuttobiciweb.it/article/2026/12/17/1797446420/lorenzo-finn-red-bull-bora-hansgrohe-remco-evenepoel-tour-down-under-tourdownunder"
+     }
+    ]
+   }
+  },
+  "Europa": {
+   "temi": [],
+   "fonti": {
+    "google_trends": [
+     {
+      "ricerca": "ginette kolinka",
+      "paese": "FR",
+      "volume": 50000,
+      "volume_testo": "50000+",
+      "notizia": "EN DIRECT, hommage national à Ginette Kolinka, survivante de la Shoah | « Il est des voix et des visages qui traversent le temps, guident dans les tempêtes, déchirent le silence » : le témoignage d’une enseignante aux Invalides",
+      "url": "https://www.lemonde.fr/societe/live/2026/12/17/en-direct-hommage-national-a-ginette-kolinka-survivante-de-la-shoah-il-est-des-voix-et-des-visages-qui-traversent-le-temps-guident-dans-les-tempetes-dechirent-le-silence-le-temoignage-d-une-enseignante-aux-invalides_6822513_3224.html"
+     },
+     {
+      "ricerca": "laurent ruquier",
+      "paese": "FR",
+      "volume": 5000,
+      "volume_testo": "5000+",
+      "notizia": "« Juste tous les deux au restaurant » : Laurent Ruquier officialise sa nouvelle histoire d’amour et évoque leurs projets pour Noël",
+      "url": "https://www.parismatch.com/juste-tous-deux-restaurant-laurent-ruquier-officialise-sa-nouvelle-histoire-damour-evoque-leurs-projets-pour-noel-6K6nnC0kf3lWUqnX8WFJAu"
+     },
+     {
+      "ricerca": "obernzell",
+      "paese": "DE",
+      "volume": 2000,
+      "volume_testo": "2000+",
+      "notizia": "Verletzte: Schulbus kommt von Straße ab und rammt geparkte Autos",
+      "url": "https://www.br.de/nachrichten/bayern/verletzte-schulbus-kommt-von-strasse-ab-und-rammt-geparkte-autos,Ve2gcq3"
+     },
+     {
+      "ricerca": "ukraine",
+      "paese": "GB",
+      "volume": 2000,
+      "volume_testo": "2000+",
+      "notizia": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
+      "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o"
+     },
+     {
+      "ricerca": "miroslav klose",
+      "paese": "DE",
+      "volume": 1000,
+      "volume_testo": "1000+",
+      "notizia": "Der KSC bleibt bei Kwasniok hartnäckig und hofft auf dessen Ja-Wort",
+      "url": "https://bnn.de/sport/ksc/der-ksc-bleibt-bei-kwasniok-hartnaeckig-und-hofft-auf-dessen-ja-wort"
+     },
+     {
+      "ricerca": "vitré",
+      "paese": "FR",
+      "volume": 1000,
+      "volume_testo": "1000+",
+      "notizia": "Un incendie se déclare dans un espace de stockage de 100 m², la propagation évitée dans cette commune au nord est de Vitré",
+      "url": "https://www.ouest-france.fr/faits-divers/incendie/un-incendie-se-declare-dans-un-espace-de-stockage-de-100-m2-la-propagation-evitee-dans-cette-commune-au-nord-est-de-vitre-2afd4cfa-f97b-11f1-8d3c-6c4c1e8f88a2"
+     },
+     {
+      "ricerca": "brigitte macron",
+      "paese": "FR",
+      "volume": 1000,
+      "volume_testo": "1000+",
+      "notizia": "Au cœur du très bling-bling Mar-a-Lago, entourée de Melania et Ivanka Trump, Brigitte Macron joue l’élégance en longue robe noire",
+      "url": "https://www.parismatch.com/cur-tres-bling-bling-mar-a-lago-entouree-melania-ivanka-trump-brigitte-macron-joue-lelegance-en-longue-robe-noire-7kPLp0LYCKuJAlvpqAhTGB"
+     },
+     {
+      "ricerca": "fc nantes",
+      "paese": "FR",
+      "volume": 1000,
+      "volume_testo": "1000+",
+      "notizia": "Coupe de France - Du côté de Versailles...",
+      "url": "https://www.fcnantes.com/articles/article2809.php?num=50107"
+     },
+     {
+      "ricerca": "kevin de bruyne",
+      "paese": "ES",
+      "volume": 1000,
+      "volume_testo": "1000+",
+      "notizia": "Transfer news LIVE: PSV improve De Bruyne bid, Juventus linked with shock Delap move",
+      "url": "https://www.transfermarkt.com/transfer-news-live-chelsea-want-rayan-cherki-as-barcelona-eye-pio-esposito/view/news/445145"
+     },
+     {
+      "ricerca": "suhl",
+      "paese": "DE",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "Suhl: Nächster Einbruch auf dem Weihnachtsmarkt",
+      "url": "https://www.insuedthueringen.de/inhalt.suhl-naechster-einbruch-auf-dem-weihnachtsmarkt.43dd550c-9aac-4241-bf44-af177b9e9e3a.html"
+     },
+     {
+      "ricerca": "guy novès",
+      "paese": "FR",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "XV de France : \"On s’est posés comme des adultes, on a discuté et on a mis des mots dessus\"... Le Catalan Patrick Arlettaz revient sur l'altercation qu'il a eue durant l'été avec Fabien Galthié",
+      "url": "https://www.lindependant.fr/2026/12/16/xv-de-france-on-sest-poses-comme-des-adultes-on-a-discute-et-on-a-mis-des-mots-dessus-le-catalan-patrick-arlettaz-revient-sur-laltercation-quil-a-eue-13706955.php"
+     },
+     {
+      "ricerca": "óscar freire",
+      "paese": "FR",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "Detenido el exciclista Óscar Freire por agredir a su exmujer y a otra persona",
+      "url": "https://elpais.com/sociedad/2026-12-17/detenido-el-exciclista-oscar-freire-por-agredir-a-su-exmujer-y-a-otra-persona.html"
+     },
+     {
+      "ricerca": "italie",
+      "paese": "FR",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "Italie : à peine annoncée, l'« exit tax » de Giorgia Meloni déjà vidée de sa substance",
+      "url": "https://www.lesechos.fr/monde/europe/italie-a-peine-annoncee-l-exit-tax-de-giorgia-meloni-deja-videe-de-sa-substance-2268312"
+     },
+     {
+      "ricerca": "longevidad",
+      "paese": "ES",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "Apple amplia la utilidad de Siri AI con las actualizaciones de software 27.3",
+      "url": "https://www.apple.com/es/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/"
+     },
+     {
+      "ricerca": "bank of england",
+      "paese": "GB",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "UK interest rates could rise today; failing English water companies to be taken under mutual ownership – business live",
+      "url": "https://www.theguardian.com/business/live/2026/dec/17/bank-of-england-interest-rates-european-central-bank-water-industry-latest-news-updates"
+     }
+    ]
+   }
+  },
+  "Mondo": {
+   "temi": [],
+   "fonti": {
+    "google_trends": [
+     {
+      "ricerca": "jcp bradesco",
+      "paese": "BR",
+      "volume": 10000,
+      "volume_testo": "10000+",
+      "notizia": "Mariana Barbosa: Bradesco distribui R$ 3,9 bi a acionistas após 'desenrola dos bancos'",
+      "url": "https://economia.uol.com.br/colunas/mariana-barbosa/2026/12/16/bradesco-distribui-r-39-bi-a-acionistas-apos-desenrola-dos-bancos.htm"
+     },
+     {
+      "ricerca": "mumbai city vs mohun bagan",
+      "paese": "IN",
+      "volume": 10000,
+      "volume_testo": "10000+",
+      "notizia": "Mumbai City vs Mohun Bagan, Bengaluru FC vs East Bengal in ISL: Indian Sports LIVE, December 17",
+      "url": "https://www.espn.in/espn/story/_/id/50798616/mumbai-city-vs-mohun-bagan-bengaluru-fc-vs-east-bengal-isl-pvl-continues-indian-sports-live-december-17"
+     },
+     {
+      "ricerca": "energia elétrica",
+      "paese": "BR",
+      "volume": 5000,
+      "volume_testo": "5000+",
+      "notizia": "Aneel aprova redução de 27,7% em tarifa provisória de Itaipu, que impacta conta de luz no Brasil",
+      "url": "https://www1.folha.uol.com.br/mercado/2026/12/aneel-aprova-reducao-de-277-em-tarifa-provisoria-de-itaipu.shtml"
+     },
+     {
+      "ricerca": "कुलदीप यादव",
+      "paese": "IN",
+      "volume": 5000,
+      "volume_testo": "5000+",
+      "notizia": "विराट-गंभीर आमने-सामने आए, फिर क्या हुआ..? इस VIDEO ने खींचा सबका ध्यान",
+      "url": "https://www.aajtak.in/sports/cricket/story/virat-kohli-gautam-gambhir-handshake-viral-bengaluru-odi-bmsp-dskc-2723781-2026-12-17"
+     },
+     {
+      "ricerca": "nba scores",
+      "paese": "US",
+      "volume": 2000,
+      "volume_testo": "2000+",
+      "notizia": "NBA Nightly Recap | December 16, 2026",
+      "url": "https://www.nba.com/watch/video/nba-nightly-recap-december-16-2026?plsrc=nba&collection=2026-27-game-recaps"
+     },
+     {
+      "ricerca": "நீதிமன்றம்",
+      "paese": "IN",
+      "volume": 2000,
+      "volume_testo": "2000+",
+      "notizia": "பாலியல் வன்கொடுமை விதிகளில் பாலின வேறுபாடுகளை நீக்க கோரி மனு: மத்திய அரசு ஆராய உச்சநீதிமன்றம் அறிவுறுத்தல்",
+      "url": "https://www.dinamani.com/india/2026/Dec/16/plea-seeking-removal-of-gender-based-distinctions-in-sexual-assault-laws-supreme-court-directs-centre-to-examine-the-matter"
+     },
+     {
+      "ricerca": "natures own bread recall",
+      "paese": "US",
+      "volume": 1000,
+      "volume_testo": "1000+",
+      "notizia": "Packaged Bread Sold in 12 States Is Recalled Over Aluminum Risk",
+      "url": "https://www.nytimes.com/2026/12/16/business/bread-recall-aluminum-flowers-foods.html"
+     },
+     {
+      "ricerca": "thursday night football this week",
+      "paese": "US",
+      "volume": 1000,
+      "volume_testo": "1000+",
+      "notizia": "5 Final Thoughts Ahead of Chargers-49ers in Week 15",
+      "url": "https://www.chargers.com/news/49ers-game-preview-week-15"
+     },
+     {
+      "ricerca": "linha verde",
+      "paese": "BR",
+      "volume": 1000,
+      "volume_testo": "1000+",
+      "notizia": "Linha 15-Prata do Metrô volta a operar normalmente após falha provocar caos e protestos na Zona Leste de SP",
+      "url": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/16/falha-em-equipamento-de-via-fecha-estacoes-da-linha-15-prata-do-metro-de-sp-nesta-quarta-feira.ghtml"
+     },
+     {
+      "ricerca": "cajamar",
+      "paese": "BR",
+      "volume": 1000,
+      "volume_testo": "1000+",
+      "notizia": "Jovem arrastado por correnteza durante chuva na Grande SP consegue sair de córrego e é encontrado em casa",
+      "url": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/17/jovem-arrastado-por-correnteza-durante-chuva-na-grande-sp-consegue-sair-de-corrego-e-e-encontrado-em-casa.ghtml"
+     },
+     {
+      "ricerca": "air india",
+      "paese": "IN",
+      "volume": 1000,
+      "volume_testo": "1000+",
+      "notizia": "First look: Inside Air India’s new A350-1000 that will fly non-stop to the US",
+      "url": "https://www.cntraveller.in/story/first-look-inside-air-indias-new-a350-1000-that-will-fly-non-stop-to-the-us/"
+     },
+     {
+      "ricerca": "shuai zhang",
+      "paese": "US",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "December 17, 2026: Hiroki Moriya vs Hayato Matsuoka Tennis Prediction Market",
+      "url": "https://robinhood.com/us/en/prediction-markets/tennis/events/5e14ba90-b183-4d72-812e-de44d0193ce2/"
+     },
+     {
+      "ricerca": "cuba",
+      "paese": "US",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "U.S. planning to send hundreds of troops to Guantanamo Bay to conduct training, officials say",
+      "url": "https://www.cbsnews.com/news/u-s-troops-guantanamo-bay-training-cuba/"
+     },
+     {
+      "ricerca": "కాగ్నిజెంట్",
+      "paese": "IN",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "జీతాలపై ఉద్యోగులకు తీపి కబురు చెప్పిన కాగ్నిజెంట్ !",
+      "url": "https://www.v6velugu.com/cognizant-employees-to-receive-salary-hikes-from-april-2027"
+     },
+     {
+      "ricerca": "cricketer siddharth joon",
+      "paese": "IN",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "How Siddharth Joon became a serial six-hitter, and worth 19.75 crore",
+      "url": "https://www.cricbuzz.com/cricket-news/141310/how-siddharth-joon-became-a-serial-six-hitter-and-worth-1975-crore-cricbuzzcom"
+     }
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,347 @@
+{
+ "data": "2026-12-18",
+ "generato": "2026-12-18T11:00:15.723400+00:00",
+ "aree": {
+  "Italia": {
+   "temi": [],
+   "fonti": {
+    "google_trends": [
+     {
+      "ricerca": "esercitazione militare",
+      "paese": "IT",
+      "volume": 2000,
+      "volume_testo": "2000+",
+      "notizia": "La Germania ha partecipato per la prima volta a un'esercitazione militare francese che simulava un attacco nucleare",
+      "url": "https://www.ilpost.it/2026/12/18/francia-germania-esercitazioni-congiunte-deterrenza-nucleare/"
+     },
+     {
+      "ricerca": "giuseppe cruciani",
+      "paese": "IT",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "«Foggia è bruttissima». Il nuovo attacco di Cruciani, ma la sindaca Episcopo non ci sta. E annuncia querela",
+      "url": "https://foggia.corriere.it/notizie/cronaca/26_dicembre_17/foggia-e-bruttissima-il-nuovo-attacco-di-cruciani-ma-la-sindaca-episcopo-non-ci-sta-e-annuncia-querela-c6022545-19b9-436b-9ffc-9fb461aeexlk.shtml"
+     },
+     {
+      "ricerca": "principe",
+      "paese": "IT",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "Il principe Harry e Meghan Markle a Windsor per rendere omaggio alla Regina Elisabetta II e al principe Filippo prima di tornare in California per Natale",
+      "url": "https://www.vanityfair.it/article/principe-harry-meghan-markle-windsor-omaggio-regina-elisabetta-e-filippo"
+     },
+     {
+      "ricerca": "serie c",
+      "paese": "IT",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "Serie C, le gare della 19^ giornata su Sky",
+      "url": "https://sport.sky.it/calcio/serie-c/2026/12/18/serie-c-partite-sky-giornata-19"
+     },
+     {
+      "ricerca": "lorenzo lucca",
+      "paese": "IT",
+      "volume": 200,
+      "volume_testo": "200+",
+      "notizia": "Altro esame steccato per Lucca, l'addio al Napoli a gennaio ora diventa necessario",
+      "url": "https://www.tuttomercatoweb.com/serie-a/esame-steccato-lucca-addio-napoli-gennaio-necessario-2304570"
+     },
+     {
+      "ricerca": "legge di bilancio",
+      "paese": "IT",
+      "volume": 200,
+      "volume_testo": "200+",
+      "notizia": "Il governo riscrive la manovra. Le opposizioni attaccano: 'Parlamento svilito'",
+      "url": "https://www.ansa.it/sito/notizie/politica/2026/12/17/manovra-ancora-nessun-voto-oggi-in-commissione-nuovo-rinvio-della-seduta_60733e51-f020-4442-b130-5d490c5e70e4.html"
+     },
+     {
+      "ricerca": "sangue",
+      "paese": "IT",
+      "volume": 200,
+      "volume_testo": "200+",
+      "notizia": "San Gennaro, Napoli aspetta il miracolo ma il sangue resta solido",
+      "url": "https://www.rainews.it/articoli/2026/12/tradizione-religione-san-gennaro-il-sangue-resta-solidonon-si-scioglie-niente-prodigio-a-napoli-4afd066f-06bc-46ba-8960-0767d1386e25.html"
+     },
+     {
+      "ricerca": "il futuro di luciano spalletti alla juventus è sotto esame prima della partita contro la sua ex squadra as roma tra crescenti pressioni.",
+      "paese": "IT",
+      "volume": 200,
+      "volume_testo": "200+",
+      "notizia": "",
+      "url": ""
+     },
+     {
+      "ricerca": "rimborso 730 agenzia entrate quando arriva",
+      "paese": "IT",
+      "volume": 100,
+      "volume_testo": "100+",
+      "notizia": "Rimborso 730 2026 senza sostituto d'imposta, quando arriva",
+      "url": "https://tg24.sky.it/economia/2026/12/18/rimborso-730-2026-agenzia-entrate-quando"
+     },
+     {
+      "ricerca": "ethereum",
+      "paese": "IT",
+      "volume": 100,
+      "volume_testo": "100+",
+      "notizia": "Languishing Ether Finds Rare Edge Over Bitcoin on Quantum Fears",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/languishing-ether-finds-rare-edge-190631234.html"
+     }
+    ]
+   }
+  },
+  "Europa": {
+   "temi": [],
+   "fonti": {
+    "google_trends": [
+     {
+      "ricerca": "édouard geffray",
+      "paese": "FR",
+      "volume": 10000,
+      "volume_testo": "10000+",
+      "notizia": "Des lycées français envoient leurs élèves aider l’armée israélienne",
+      "url": "https://disclose.ngo/fr/article/des-lycees-francais-envoient-leurs-eleves-aider-larmee-en-israel"
+     },
+     {
+      "ricerca": "biathlon-weltcup",
+      "paese": "DE",
+      "volume": 5000,
+      "volume_testo": "5000+",
+      "notizia": "Olympia-Sensation als Auftakt: Michelons komentenhafter Aufstieg",
+      "url": "https://www.sportschau.de/wintersport/biathlon/oceane-michelon-kometenhafter-aufstieg-olympia-sensation-nur-der-anfang,biathlon-oceane-michelon-aufstieg-nach-olympia-sensation-100.html"
+     },
+     {
+      "ricerca": "remboursement",
+      "paese": "FR",
+      "volume": 5000,
+      "volume_testo": "5000+",
+      "notizia": "La Sécu ne rembourse que 19 euros sur une consultation à 30 euros mais près de 4 cadres sur 10 pensent qu'elle prend intégralement en charge les soins essentiels",
+      "url": "https://www.bfmtv.com/economie/la-secu-ne-rembourse-que-19-euros-sur-une-consultation-a-30-euros-mais-pres-de-4-cadres-sur-10-pensent-qu-elle-prend-integralement-en-charge-les-soins-essentiels_AN-202612180274.html"
+     },
+     {
+      "ricerca": "arrollamiento metro bilbao",
+      "paese": "ES",
+      "volume": 5000,
+      "volume_testo": "5000+",
+      "notizia": "Restablecido el servicio de metro entre San Ignacio y Leioa tras dos horas suspendido por un arrollamiento mortal",
+      "url": "https://www.elcorreo.com/bizkaia/interrumpido-servicio-metro-san-ignacio-leioa-arrollamiento-20261218074045-nt.html"
+     },
+     {
+      "ricerca": "princesse maria carolina de bourbon des deux-siciles",
+      "paese": "FR",
+      "volume": 2000,
+      "volume_testo": "2000+",
+      "notizia": "Jordan Bardella et la princesse Maria Carolina fêtent Noël avant l’heure : les photos de leur soirée dans un sublime appartement de Paris avec vue sur la Tour Eiffel",
+      "url": "https://www.gala.fr/politique/jordan-bardella-et-la-princesse-maria-carolina-fetent-noel-avant-l-heure-les-photos-de-leur-soiree-dans-un-sublime-appartement-de-paris-avec-vue-sur-la-tour-eiffel-20261218"
+     },
+     {
+      "ricerca": "mister olympia",
+      "paese": "ES",
+      "volume": 2000,
+      "volume_testo": "2000+",
+      "notizia": "2027 Olympia Dates and Location Officially Announced",
+      "url": "https://generationiron.com/2027-olympia-dates-announced/"
+     },
+     {
+      "ricerca": "pilar garcía de la granja",
+      "paese": "ES",
+      "volume": 2000,
+      "volume_testo": "2000+",
+      "notizia": "Pilar García de la Granja se consolida en Cope: \"El suflé de la polarización ha bajado en diez días. La gente quiere reencontrase\"",
+      "url": "https://www.eleconomista.es/informalia/television/noticias/14037440/12/26/pilar-garcia-de-la-granja-se-consolida-en-cope-el-sufle-de-la-polarizacion-ha-bajado-en-diez-dias-la-gente-quiere-reencontrase.html"
+     },
+     {
+      "ricerca": "tv licence prosecution plea",
+      "paese": "GB",
+      "volume": 2000,
+      "volume_testo": "2000+",
+      "notizia": "Woman prosecuted over TV licence blunder pleads ‘don’t send me to prison’ | ITV News",
+      "url": "https://www.itv.com/news/2026-12-18/woman-prosecuted-over-tv-licence-blunder-pleads-dont-send-me-to-prison"
+     },
+     {
+      "ricerca": "infection respiratoire",
+      "paese": "FR",
+      "volume": 1000,
+      "volume_testo": "1000+",
+      "notizia": "L'épidémie de grippe sévit dans tout l'Hexagone, le Covid-19 progresse chez les personnes âgées",
+      "url": "https://www.franceinfo.fr/sante/maladie/grippe/l-epidemie-de-grippe-sevit-dans-tout-l-hexagone-le-covid-19-progresse-chez-les-personnes-agees_8332389.html"
+     },
+     {
+      "ricerca": "saint-christophe-de-valains",
+      "paese": "FR",
+      "volume": 1000,
+      "volume_testo": "1000+",
+      "notizia": "Ille-et-Vilaine : un important incendie dans un haras, 1 000 m2 brûlés",
+      "url": "https://actu.fr/bretagne/saint-christophe-de-valains_35261/ille-et-vilaine-un-important-incendie-dans-un-haras-2-000-m2-en-flammes_65196255.html"
+     },
+     {
+      "ricerca": "jesús owono",
+      "paese": "ES",
+      "volume": 1000,
+      "volume_testo": "1000+",
+      "notizia": "El Andorra confirma que Owono volverá a jugar cuando termine su sanción",
+      "url": "https://www.elmundo.es/deportes/futbol/segunda-division/2026/12/18/6b24f547e85ece07578b45a2.html"
+     },
+     {
+      "ricerca": "block-prozess",
+      "paese": "DE",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "Block-Prozess: Christina Blocks Glaubhaftigkeit zerbricht",
+      "url": "https://www.lto.de/recht/nachrichten/n/block-prozess-tag-92-treffen-hotel-gericht-glaubt-israelis-glaubhaftigkeit-zerbricht"
+     },
+     {
+      "ricerca": "nicole",
+      "paese": "DE",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "Bewegende Trauerfeier für den Münchner Musik-Giganten: Nicole weint am Grab von Ralph Siegel (†81)",
+      "url": "https://www.bild.de/unterhaltung/musik/bewegende-trauerfeier-fuer-den-muenchner-musik-giganten-nicole-weint-am-grab-von-ralph-siegel-81-6b22995910ac5a83e014b34d"
+     },
+     {
+      "ricerca": "stefan kretzschmar",
+      "paese": "DE",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "Handball: Kretzschmar haut über die EM der Frauen raus",
+      "url": "https://www.bild.de/sport/mehr-sport/handball-kretzschmar-haut-ueber-die-em-der-frauen-raus-6b23a2eb2864999b0c269d70"
+     },
+     {
+      "ricerca": "bruno genesio",
+      "paese": "FR",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "Mercato : l’OM vise trois recrues",
+      "url": "https://www.footmercato.net/a4836652963151890054-mercato-lom-vise-trois-recrues"
+     }
+    ]
+   }
+  },
+  "Mondo": {
+   "temi": [],
+   "fonti": {
+    "google_trends": [
+     {
+      "ricerca": "ipva 2027",
+      "paese": "BR",
+      "volume": 10000,
+      "volume_testo": "10000+",
+      "notizia": "IPVA 2027 SP tem valores venais divulgados; veja calendário e descontos",
+      "url": "https://www.uol.com.br/carros/noticias/redacao/2026/12/18/ipva-2027-sp-tem-calendario-divulgado-veja-datas-parcelamento-e-descontos.ghtm"
+     },
+     {
+      "ricerca": "gst",
+      "paese": "IN",
+      "volume": 5000,
+      "volume_testo": "5000+",
+      "notizia": "GST overhaul, anti-doping law, banking reforms: Centre lines up six Bills for Winter session",
+      "url": "https://www.telegraphindia.com/india/gst-overhaul-anti-doping-law-banking-reforms-centre-lines-up-six-bills-for-winter-session/cid/2194880"
+     },
+     {
+      "ricerca": "edital receita federal",
+      "paese": "BR",
+      "volume": 2000,
+      "volume_testo": "2000+",
+      "notizia": "Concurso Receita Federal: sai edital com 146 vagas e até R$24 mil",
+      "url": "https://folha.qconcursos.com/n/concurso-receita-federal-2026-edital"
+     },
+     {
+      "ricerca": "marvel avengers secret wars",
+      "paese": "IN",
+      "volume": 1000,
+      "volume_testo": "1000+",
+      "notizia": "Kevin Feige Confirms 'Avengers: Secret Wars' Already Filmed Scenes Ahead of 2027 Production Start",
+      "url": "https://hypebeast.com/2026/12/kevin-feige-confirms-avengers-secret-wars-already-filmed-scenes-ahead-of-2027-production-start"
+     },
+     {
+      "ricerca": "paul walter",
+      "paese": "IN",
+      "volume": 1000,
+      "volume_testo": "1000+",
+      "notizia": "IPL 2027 Auction: Paul Walter sold to Delhi Capitals for Rs 5.2 crore",
+      "url": "https://www.rediff.com/cricket/commentary/2026/dec/16/ipl-2027-auction-paul-walter-sold-to-delhi-capitals-for-rs-5.2-crore/0ed2bd88ccb8404301da4c572c523c0e"
+     },
+     {
+      "ricerca": "fgv",
+      "paese": "BR",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "Ajuste fiscal pode acelerar retomada da economia ou aprofundar desaceleração? O debate do FGV Ibre que reflete as dúvidas do governo",
+      "url": "https://oglobo.globo.com/economia/fabio-graner/noticia/2026/12/18/ajuste-fiscal-pode-acelerar-retomada-da-economia-ou-aprofundar-desaceleracao-o-debate-do-fgv-ibre-que-reflete-as-duvidas-do-governo.ghtml"
+     },
+     {
+      "ricerca": "neet",
+      "paese": "IN",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "Bihar Board announces free JEE, NEET coaching in Patna; hostel facilities and scholarships included",
+      "url": "https://bestcolleges.indiatoday.in/latest-news/bihar-board-announces-free-jee-neet-coaching-in-patna-hostel-facilities-and-scholarships-included-13134"
+     },
+     {
+      "ricerca": "brad pitt",
+      "paese": "IN",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "Angelina Jolie and Brad Pitt's daughter Shiloh appears to make first public statement",
+      "url": "https://thenationaldesk.com/news/entertainment/angelina-jolie-and-brad-pitts-daughter-shiloh-appears-to-make-first-public-statement"
+     },
+     {
+      "ricerca": "বেতন",
+      "paese": "IN",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "8th Pay Commission : সুপারিশের আগেই পোস্ট করল অষ্টম বেতন কমিশন, ২০২৭ অর্থবর্ষে কী হতে চলেছে ?",
+      "url": "https://bengali.abplive.com/banking-and-service/8th-pay-commission-central-govt-employees-may-reach-3-62-million-in-fy-2027-1202317"
+     },
+     {
+      "ricerca": "florida lottery",
+      "paese": "US",
+      "volume": 200,
+      "volume_testo": "200+",
+      "notizia": "Florida Lottery Fantasy 5, Cash Pop results for Dec. 17, 2026",
+      "url": "https://www.floridatoday.com/story/news/local/2026/12/17/florida-lottery-results-thursday-december-17-2026/93290496007/"
+     },
+     {
+      "ricerca": "brad pitt",
+      "paese": "US",
+      "volume": 200,
+      "volume_testo": "200+",
+      "notizia": "Angelina Jolie and Brad Pitt’s daughter Shiloh Jolie requests privacy in rare public comment",
+      "url": "https://www.latimes.com/entertainment-arts/story/2026-12-17/angelina-jolie-brad-pitt-daughter-shiloh-requests-privacy"
+     },
+     {
+      "ricerca": "eng vs sa",
+      "paese": "US",
+      "volume": 200,
+      "volume_testo": "200+",
+      "notizia": "South Africa vs England LIVE: First Test, day two, Johannesburg - cricket score & updates",
+      "url": "https://www.bbc.com/sport/cricket/live/cj9gd3wznvet"
+     },
+     {
+      "ricerca": "dunkin tote bag",
+      "paese": "US",
+      "volume": 200,
+      "volume_testo": "200+",
+      "notizia": "Sweet Holiday Gift Ideas from Dunkin’®",
+      "url": "https://news.dunkindonuts.com/blog/sweet-holiday-gift-ideas-from-dunkin-2026"
+     },
+     {
+      "ricerca": "paulo figueiredo",
+      "paese": "BR",
+      "volume": 200,
+      "volume_testo": "200+",
+      "notizia": "Em 11 anos, imobiliária de Paulo Figueiredo vendeu um imóvel na Flórida",
+      "url": "https://www.metropoles.com/colunas/ramiro-brites/em-11-anos-imobiliaria-de-paulo-figueiredo-vendeu-um-imovel-na-florida"
+     },
+     {
+      "ricerca": "steven spielberg",
+      "paese": "BR",
+      "volume": 200,
+      "volume_testo": "200+",
+      "notizia": "Steven Spielberg completa 80 anos: relembre 8 momentos marcantes da carreira do cineasta",
+      "url": "https://gshow.globo.com/cultura-pop/filmes/noticia/steven-spielberg-completa-80-anos-relembre-8-momentos-marcantes-da-carreira-do-cineasta.ghtml"
+     }
+    ]
+   }
+  }
+ }
+}

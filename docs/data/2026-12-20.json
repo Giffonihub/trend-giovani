@@ -1,0 +1,347 @@
+{
+ "data": "2026-12-20",
+ "generato": "2026-12-20T10:39:19.036480+00:00",
+ "aree": {
+  "Italia": {
+   "temi": [],
+   "fonti": {
+    "google_trends": [
+     {
+      "ricerca": "banconota",
+      "paese": "IT",
+      "volume": 1000,
+      "volume_testo": "1000+",
+      "notizia": "Il denaro vola via da sempre. Ora di più",
+      "url": "https://www.corriere.it/padiglione-italia-grasso/26_dicembre_20/il-denaro-vola-via-da-sempre-ora-di-piu-81155b6b-2f9f-4e6d-ab5a-573cd704cxlk.shtml"
+     },
+     {
+      "ricerca": "capodanno",
+      "paese": "IT",
+      "volume": 1000,
+      "volume_testo": "1000+",
+      "notizia": "Capodanno 2027, dal concerto in diretta Rai ai veglioni: tutti gli eventi in programma a Palermo e provincia",
+      "url": "https://www.palermotoday.it/eventi/capodanno-2027-concerti-veglioni.html"
+     },
+     {
+      "ricerca": "john stones",
+      "paese": "IT",
+      "volume": 1000,
+      "volume_testo": "1000+",
+      "notizia": "Da acquisti top a oggetti misteriosi: l'Inter si interroga su Stones, Jones e Spence",
+      "url": "https://www.gazzetta.it/Calcio/Serie-A/Inter/15-12-2026/inter-jones-stones-spence-non-convincono-club-si-interroga.shtml"
+     },
+     {
+      "ricerca": "romatoday",
+      "paese": "IT",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "Incidente a Rocca di Papa, scende dall'autobus e viene investita: morta a 33 anni",
+      "url": "https://www.romatoday.it/cronaca/incidente-stradale/chiara-mattiello-morta-19-dicembre-2026.html"
+     },
+     {
+      "ricerca": "global combat air programme",
+      "paese": "IT",
+      "volume": 200,
+      "volume_testo": "200+",
+      "notizia": "GCAP, come sarà il caccia di sesta generazione di Italia, Regno Unito e Giappone a cui punta anche la Germania",
+      "url": "https://www.geopop.it/gcap-come-sara-il-caccia-di-sesta-generazione-di-italia-regno-unito-e-giappone-a-cui-punta-anche-la-germania/"
+     },
+     {
+      "ricerca": "gonçalo ramos",
+      "paese": "IT",
+      "volume": 200,
+      "volume_testo": "200+",
+      "notizia": "Erroracci, sfortuna, pressione: Ramos, la crisi continua. E arrivano anche i fischi di San Siro",
+      "url": "https://www.gazzetta.it/Calcio/Serie-A/Milan/20-12-2026/milan-crisi-goncalo-ramos-fischi-san-siro.shtml"
+     },
+     {
+      "ricerca": "virtus pallacanestro bologna",
+      "paese": "IT",
+      "volume": 200,
+      "volume_testo": "200+",
+      "notizia": "Reggio Emilia-Virtus Bologna alle 19.30 su Sky",
+      "url": "https://sport.sky.it/basket/serie-a/2026/12/20/reggio-emilia-virtus-bologna-dove-vedere-tv-streaming"
+     },
+     {
+      "ricerca": "pompa di calore",
+      "paese": "IT",
+      "volume": 200,
+      "volume_testo": "200+",
+      "notizia": "Bonus mobili 2027 e voucher elettrodomestici: come funzionano gli incentivi e quanto si può risparmiare",
+      "url": "https://www.panorama.it/attualita/economia/bonus-mobili-2027-e-voucher-elettrodomestici-come-funzionano-gli-incentivi-e-quanto-si-puo-risparmiare"
+     },
+     {
+      "ricerca": "manovra 2027",
+      "paese": "IT",
+      "volume": 100,
+      "volume_testo": "100+",
+      "notizia": "Manovra 2027, tutte le novità e il rush finale: dalla pace fiscale a «Quota 64». Cosa cambia il prossimo anno",
+      "url": "https://www.corriere.it/economia/aziende/26_dicembre_20/manovra-2027-novita-8fc323d8-60a0-48eb-871f-138536c99xlk.shtml"
+     },
+     {
+      "ricerca": "tevez",
+      "paese": "IT",
+      "volume": 100,
+      "volume_testo": "100+",
+      "notizia": "Partido de despedida de Carlos Tevez: hora, TV, formaciones y más",
+      "url": "https://www.tycsports.com/boca-juniors/partido-de-despedida-de-carlos-tevez-formaciones-tv-horario-y-mas-id775755.html"
+     }
+    ]
+   }
+  },
+  "Europa": {
+   "temi": [],
+   "fonti": {
+    "google_trends": [
+     {
+      "ricerca": "marruecos",
+      "paese": "ES",
+      "volume": 10000,
+      "volume_testo": "10000+",
+      "notizia": "La estrategia a tres bandas de Feijóo para recuperar una posición de fuerza frente a Marruecos",
+      "url": "https://www.vozpopuli.com/espana/politica/la-estrategia-a-tres-bandas-de-feijoo-para-recuperar-una-posicion-de-fuerza-frente-a-marruecos.html"
+     },
+     {
+      "ricerca": "gerwyn price",
+      "paese": "DE",
+      "volume": 2000,
+      "volume_testo": "2000+",
+      "notizia": "Kurz nach WM-Aus: Darts-Star Gerwyn Price in Trauer",
+      "url": "https://sportbild.bild.de/sportmix/darts/kurz-nach-wm-aus-darts-star-gerwyn-price-in-trauer-6b277f403ba59c369938db2f"
+     },
+     {
+      "ricerca": "puerto de gijón",
+      "paese": "ES",
+      "volume": 2000,
+      "volume_testo": "2000+",
+      "notizia": "Cientos de coches eléctricos en el Puerto de Gijón arden por culpa del oleaje y el temporal",
+      "url": "https://www.lne.es/gijon/gijon-oeste/2026/12/20/cientos-coches-electricos-puerto-gijon-137680462.html"
+     },
+     {
+      "ricerca": "maud (star academy)",
+      "paese": "FR",
+      "volume": 1000,
+      "volume_testo": "1000+",
+      "notizia": "Star Academy 2026 - L’autoportrait de Maud (Prime 11)",
+      "url": "https://www.tf1.fr/tf1/star-academy/videos/star-academy-2026-lautoportrait-de-maud-prime-11_xt-20261219-6720.html"
+     },
+     {
+      "ricerca": "gasolina",
+      "paese": "ES",
+      "volume": 1000,
+      "volume_testo": "1000+",
+      "notizia": "Precio de la gasolina y diésel hoy, 20 de diciembre en España: consulta el precio de los carburantes",
+      "url": "https://www.elperiodico.com/es/economia/20261220/precio-gasolina-diesel-hoy-20-diciembre-dv-137682735"
+     },
+     {
+      "ricerca": "sigourney weaver",
+      "paese": "GB",
+      "volume": 1000,
+      "volume_testo": "1000+",
+      "notizia": "Sigourney Weaver to formalise UK citizenship",
+      "url": "https://uk.movies.yahoo.com/sigourney-weaver-formalise-uk-citizenship-004205897.html"
+     },
+     {
+      "ricerca": "doppelpass",
+      "paese": "DE",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "Am Sonntagvormittag: Simon Rolfes im SPORT1 Doppelpass zu Gast",
+      "url": "https://www.bayer04.de/de-de/news/bayer04/am-sonntagvormittag-simon-rolfes-im-sport1-doppelpass-zu-gast"
+     },
+     {
+      "ricerca": "linus gechter",
+      "paese": "DE",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "Hertha BSC: Kein Wechsel! Gechter: „Will Saison bei Hertha beenden!“",
+      "url": "https://www.bild.de/sport/fussball/hertha-bsc-kein-wechsel-gechter-will-saison-bei-hertha-beenden-6b26cb13b95cbfb855acc689"
+     },
+     {
+      "ricerca": "gençlerbirliği – çorum fk",
+      "paese": "DE",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "Canlı Anlatım: Gençlerbirliği - Çorum FK maçı",
+      "url": "https://www.hurriyet.com.tr/sporarena/canli-anlatim-genclerbirligi-corum-fk-maci-43420523"
+     },
+     {
+      "ricerca": "dro fernández",
+      "paese": "FR",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "PSG : Dro Fernández a envoyé un nouveau message fort à Luis Enrique",
+      "url": "https://www.footmercato.net/a5478078717610955681-psg-dro-fernandez-a-envoye-un-nouveau-message-fort-a-luis-enrique"
+     },
+     {
+      "ricerca": "esquela",
+      "paese": "ES",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "Itziar Ojanguren Iraola",
+      "url": "https://esquelas.elcorreo.com/necrologicas/itziar-ojanguren-iraola-748688.html"
+     },
+     {
+      "ricerca": "ray gunn rotten tomatoes",
+      "paese": "GB",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "‘Ray Gunn’ Sets New Rotten Tomatoes Audience Score Record For Brad Bird",
+      "url": "https://www.forbes.com/sites/timlammers/2026/12/19/ray-gunn-sets-new-rotten-tomatoes-audience-score-record-for-brad-bird/"
+     },
+     {
+      "ricerca": "clarkson criticizes hamilton after musk",
+      "paese": "GB",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "Jeremy Clarkson joins Elon Musk in scathing Lewis Hamilton attack",
+      "url": "https://www.planetf1.com/news/jeremy-clarkson-elon-musk-lewis-hamilton-criticism"
+     },
+     {
+      "ricerca": "la voix",
+      "paese": "GB",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "Replonges : un mur s'effondre sur un trottoir, des habitants évacués",
+      "url": "https://www.lavoixdelain.fr/mur-replonges-route-danger-pompiers-travaux/"
+     },
+     {
+      "ricerca": "pforzheimer zeitung",
+      "paese": "DE",
+      "volume": 200,
+      "volume_testo": "200+",
+      "notizia": "Kurioser Vorfall in Pizzeria: Polizei muss älterer Dame aus der Klemme helfen",
+      "url": "https://www.t-online.de/nachrichten/panorama/buntes-kurioses/id_101586112/mannheim-kurioser-vorfall-in-pizzeria-polizei-muss-frau-helfen.html"
+     }
+    ]
+   }
+  },
+  "Mondo": {
+   "temi": [],
+   "fonti": {
+    "google_trends": [
+     {
+      "ricerca": "starship",
+      "paese": "US",
+      "volume": 2000,
+      "volume_testo": "2000+",
+      "notizia": "SpaceX launching Starship megarocket's Flight 16 on Dec. 20: Watch it live",
+      "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launching-starship-megarockets-flight-16-on-dec-20-watch-it-live"
+     },
+     {
+      "ricerca": "epic games jogo grátis",
+      "paese": "BR",
+      "volume": 2000,
+      "volume_testo": "2000+",
+      "notizia": "Jogo grátis misterioso da Epic Games está disponível, mas por tempo limitado; resgate agora (19)",
+      "url": "https://www.estadao.com.br/tecmundo/voxel/jogo-gratis-misterioso-da-epic-games-esta-disponivel-mas-por-tempo-limitado-resgate-agora-19/"
+     },
+     {
+      "ricerca": "perácio grande rio",
+      "paese": "BR",
+      "volume": 2000,
+      "volume_testo": "2000+",
+      "notizia": "Paolla Oliveira, Brunna Gonçalves e mais famosos lamentam morte de Milton Perácio, presidente da Grande Rio",
+      "url": "https://gshow.globo.com/carnaval/2027/noticia/famosos-lamentam-morte-de-milton-peracio-presidente-da-academicos-do-grande-rio.ghtml"
+     },
+     {
+      "ricerca": "பாக்ஸ் ஆபிஸ்",
+      "paese": "IN",
+      "volume": 2000,
+      "volume_testo": "2000+",
+      "notizia": "‘Avengers: Doomsday’ Heads for a Box Office Record Despite Poor Reviews",
+      "url": "https://www.nytimes.com/2026/12/19/business/media/avengers-doomsday-dune-part-three-box-office.html"
+     },
+     {
+      "ricerca": "सोने",
+      "paese": "IN",
+      "volume": 2000,
+      "volume_testo": "2000+",
+      "notizia": "रायपुर में सोना 1.29 लाख के पार, चांदी भी 1.53 लाख प्रति किलो पहुंची, जानें आज के ताजा भाव",
+      "url": "https://navbharatlive.com/chhattisgarh/raipur/raipur-gold-rate-129-lakh-silver-price-today-rkb06"
+     },
+     {
+      "ricerca": "heather locklear",
+      "paese": "US",
+      "volume": 1000,
+      "volume_testo": "1000+",
+      "notizia": "Heather Locklear says she hid in a closet to avoid being caught lying to Tom Cruise",
+      "url": "https://www.foxnews.com/entertainment/heather-locklear-says-she-hid-closet-avoid-being-caught-lying-tom-cruise"
+     },
+     {
+      "ricerca": "antti niemi hockey",
+      "paese": "US",
+      "volume": 1000,
+      "volume_testo": "1000+",
+      "notizia": "Antti Niemi on kuollut",
+      "url": "https://www.iltalehti.fi/jaakiekko/a/0e217482-8e89-4254-aec7-f7465afd9cb6"
+     },
+     {
+      "ricerca": "brb",
+      "paese": "BR",
+      "volume": 1000,
+      "volume_testo": "1000+",
+      "notizia": "BRB, da expansão ao colapso: entenda como o banco do DF cresceu, entrou em crise e agora tenta se salvar",
+      "url": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/20/brb-da-expansao-ao-colapso-entenda-como-o-banco-do-df-cresceu-entrou-em-crise-e-agora-tenta-se-salvar.ghtml"
+     },
+     {
+      "ricerca": "श्रीलंका महिला राष्ट्रीय क्रिकेट टीम",
+      "paese": "IN",
+      "volume": 1000,
+      "volume_testo": "1000+",
+      "notizia": "U19 Women Asia Cup: भारत ने बांग्लादेश को 86 रन पर समेटा, अब खिताब के लिए श्रीलंका से मुकाबला",
+      "url": "https://navbharatlive.com/sports/cricket/india-u19-women-beat-bangladesh-reach-asia-cup-2026-final-ars24"
+     },
+     {
+      "ricerca": "to",
+      "paese": "US",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "MLB, in memo to teams, says Pride Night uniforms no longer allowed",
+      "url": "https://www.espn.com/mlb/story/_/id/50823253/mlb-no-longer-allow-pride-night-uniforms-cites-needless-counterproductive-controversy"
+     },
+     {
+      "ricerca": "osasco voleibol clube",
+      "paese": "BR",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "Osasco 3 X 1 Barueri | Melhores momentos | 11ª rodada | Superliga feminina de vôlei",
+      "url": "https://ge.globo.com/volei/video/osasco-3-x-1-barueri-melhores-momentos-11a-rodada-superliga-feminina-de-volei-15350214.ghtml"
+     },
+     {
+      "ricerca": "lily collins",
+      "paese": "BR",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "Lily Collins Pulled Out of ‘Emily in Paris’ Event Over JD Vance’s Attendance",
+      "url": "https://variety.com/2026/tv/news/lily-collins-emily-in-paris-jd-vance-1236979016/"
+     },
+     {
+      "ricerca": "பங்குச்சந்தை",
+      "paese": "IN",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "பங்குச் சந்தையில் ஏற்றத்துடன் வாரம் நிறைவு",
+      "url": "https://www.dinamani.com/trade/2026/Dec/18/stock-market-ends-the-week-on-a-high-note-5"
+     },
+     {
+      "ricerca": "प्रधानमंत्री किसान सन्मान निधी योजना",
+      "paese": "IN",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "",
+      "url": ""
+     },
+     {
+      "ricerca": "loterias da caixa",
+      "paese": "BR",
+      "volume": 200,
+      "volume_testo": "200+",
+      "notizia": "Loterias: Caixa antecipa sorteios do domingo para este sábado",
+      "url": "https://g1.globo.com/loterias/noticia/2026/12/19/loterias-caixa-antecipa-sorteios-do-domingo-para-este-sabado.ghtml"
+     }
+    ]
+   }
+  }
+ }
+}

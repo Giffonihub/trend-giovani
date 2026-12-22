@@ -1,0 +1,347 @@
+{
+ "data": "2026-12-22",
+ "generato": "2026-12-22T12:28:54.584543+00:00",
+ "aree": {
+  "Italia": {
+   "temi": [],
+   "fonti": {
+    "google_trends": [
+     {
+      "ricerca": "stellantis",
+      "paese": "IT",
+      "volume": 5000,
+      "volume_testo": "5000+",
+      "notizia": "Stellantis, nuovi stop produttivi in Francia. Equita stima un free cash flow negativo anche nel 2027",
+      "url": "https://www.milanofinanza.it/news/stellantis-nuovi-stop-produttivi-in-francia-equita-ora-vede-un-free-cash-flow-negativo-anche-nel-202612221027522777"
+     },
+     {
+      "ricerca": "india women's national cricket team vs south africa women's national cricket team match scorecard",
+      "paese": "IT",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "Indian women’s cricket team to take on South Africa in 3rd and final ODI in Bloemfontein today",
+      "url": "https://newsonair.gov.in/indian-womens-cricket-team-to-take-on-south-africa-in-3rd-and-final-odi-in-bloemfontein-today/"
+     },
+     {
+      "ricerca": "sci oggi in tv",
+      "paese": "IT",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "Rossetti: “A Courchevel per crescere di un altro gradino in slalom”",
+      "url": "https://www.fisi.org/rossetti-a-courchevel-per-crescere-di-un-altro-gradino-in-slalom/"
+     },
+     {
+      "ricerca": "lorenzo palmisani",
+      "paese": "IT",
+      "volume": 200,
+      "volume_testo": "200+",
+      "notizia": "La Juve guarda al futuro: incontro per Palmisani. In quattro in uscita, c'è anche Douglas Luiz",
+      "url": "https://www.sportmediaset.mediaset.it/mercato/juventus/la-juve-guarda-al-futuro-incontro-per-palmisani-in-quattro-in-uscita-c-e-anche-douglas-luiz_120426234-202602k.shtml"
+     },
+     {
+      "ricerca": "crocifisso",
+      "paese": "IT",
+      "volume": 200,
+      "volume_testo": "200+",
+      "notizia": "Lo sfregio al Crocifisso a Bari: l'arcivescovo chiede ai responsabili «un segno concreto di riparazione»",
+      "url": "https://www.avvenire.it/attualita/a-bari-vandalizzato-il-crocifisso-delle-carmelitane_117440"
+     },
+     {
+      "ricerca": "fabrizio romano",
+      "paese": "IT",
+      "volume": 200,
+      "volume_testo": "200+",
+      "notizia": "Il Liverpool osserva Lamine Camara, già cercato dal Chelsea",
+      "url": "https://www.tufutbolero.com/it/notizie/il-liverpool-osserva-lamine-camara-gia-cercato-dal-chelsea-0cd5ca"
+     },
+     {
+      "ricerca": "qatar",
+      "paese": "IT",
+      "volume": 200,
+      "volume_testo": "200+",
+      "notizia": "MOPH organizes Training of Trainers Workshop on Qatar Dietary Guidelines",
+      "url": "https://thepeninsulaqatar.com/article/22/12/2026/moph-organizes-training-of-trainers-workshop-on-qatar-dietary-guidelines"
+     },
+     {
+      "ricerca": "fabio cannavaro",
+      "paese": "IT",
+      "volume": 200,
+      "volume_testo": "200+",
+      "notizia": "Cannavaro, guarda chi si rivede... Il Lecce pensa a lui per l'impresa salvezza",
+      "url": "https://www.gazzetta.it/Calcio/Serie-A/Lecce/22-12-2026/cannavaro-allenatore-del-lecce-e-l-uzbekistan-la-situazione.shtml"
+     },
+     {
+      "ricerca": "transfermarkt",
+      "paese": "IT",
+      "volume": 100,
+      "volume_testo": "100+",
+      "notizia": "Eliteserien Market Values: Chiakha +€10m and Reed +300% Headline Season-End Update",
+      "url": "https://www.transfermarkt.com/eliteserien-market-values-chiakha-euro-10m-and-reed-300-headline-season-end-update/view/news/492835"
+     },
+     {
+      "ricerca": "românia",
+      "paese": "IT",
+      "volume": 100,
+      "volume_testo": "100+",
+      "notizia": "Cum se pregătesc firmele pentru o criză digitală: Directorii angajează negociatori specializați în atacuri informatice, verifică polițele de asigurare și tipăresc documente esențiale pe hârtie",
+      "url": "https://adevarul.ro/stiri-externe/in-lume/cum-se-pregatesc-firmele-pentru-o-criza-digitala-2580601.html"
+     }
+    ]
+   }
+  },
+  "Europa": {
+   "temi": [],
+   "fonti": {
+    "google_trends": [
+     {
+      "ricerca": "jared kushner",
+      "paese": "GB",
+      "volume": 20000,
+      "volume_testo": "20000+",
+      "notizia": "US tells Europe: Make a security deal with Putin or we won’t protect Ukraine",
+      "url": "https://www.politico.eu/article/europe-eu-donald-trump-russia-vladimir-putin-rewrite-security-order/"
+     },
+     {
+      "ricerca": "notarzt weimar",
+      "paese": "DE",
+      "volume": 5000,
+      "volume_testo": "5000+",
+      "notizia": "Arzt (61) drei Monate nach Explosion seiner Villa tot gefunden",
+      "url": "https://www.bild.de/regional/thueringen/arzt-61-drei-monate-nach-explosion-seiner-villa-tot-gefunden-6b2a3e65b3d7a2398e63f72f"
+     },
+     {
+      "ricerca": "nvidia",
+      "paese": "DE",
+      "volume": 2000,
+      "volume_testo": "2000+",
+      "notizia": "‘Unnecessary and Unwise’: China, Europe and Japan Blast U.S. Chip Curbs",
+      "url": "https://www.nytimes.com/2026/12/22/business/ai-chips-export-us-china-eu-japan.html"
+     },
+     {
+      "ricerca": "michel-édouard leclerc",
+      "paese": "FR",
+      "volume": 2000,
+      "volume_testo": "2000+",
+      "notizia": "Prix des carburants : voici les tarifs en France ce mardi 22 décembre 2026",
+      "url": "https://media.roole.fr/quotidien/au-volant/prix-des-carburants-voici-les-tarifs-en-france-ce-mardi-22-decembre-2026"
+     },
+     {
+      "ricerca": "donostia / san sebastián",
+      "paese": "ES",
+      "volume": 2000,
+      "volume_testo": "2000+",
+      "notizia": "Alegría tinerfeña con el segundo premio de la Lotería de Navidad: \"Me iré a ver el Bernabéu, soy del Madrid desde que la tele era en blanco y negro\"",
+      "url": "https://www.marca.com/loteria/loteria-navidad/2026/12/22/alegria-tinerfena-segundo-premio-loteria-navidad-me-ire-ver-bernabeu-madrid-tele-blanco-negro.html"
+     },
+     {
+      "ricerca": "india women's national cricket team vs south africa women's national cricket team match scorecard",
+      "paese": "GB",
+      "volume": 2000,
+      "volume_testo": "2000+",
+      "notizia": "India opt to bat in Cape Town's first women's ODI in 17 years",
+      "url": "https://www.cricinfo.com/story/sa-vs-ind-women-india-opt-to-bat-in-cape-town-s-first-women-s-odi-in-17-years-1567682"
+     },
+     {
+      "ricerca": "roblox",
+      "paese": "DE",
+      "volume": 1000,
+      "volume_testo": "1000+",
+      "notizia": "Roblox safety features show cracks as wave of parents say gaming platform is dangerous: \"A predator's buffet\"",
+      "url": "https://www.cbsnews.com/news/roblox-safety-features-age-verification-lawsuits/"
+     },
+     {
+      "ricerca": "sylvester stallone",
+      "paese": "DE",
+      "volume": 1000,
+      "volume_testo": "1000+",
+      "notizia": "Sylvester Stallone Biopic Removed From 1,772 Theaters",
+      "url": "https://www.imdb.com/news/ni66163415/?ref_=nm_nwr_1"
+     },
+     {
+      "ricerca": "sarthe",
+      "paese": "FR",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "Un jeune conducteur de 18 ans désincarcéré puis héliporté après un accident grave en Sarthe, son véhicule prend feu",
+      "url": "https://www.ouest-france.fr/faits-divers/accidents/un-jeune-conducteur-de-18-ans-desincarcere-puis-heliporte-apres-un-accident-grave-en-sarthe-son-vehicule-prend-feu-6de2a788-fded-11f1-941a-fad2d65d6924"
+     },
+     {
+      "ricerca": "data breach",
+      "paese": "FR",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "HMRC denies 'covering up' hack stealing 8.5 million people's data",
+      "url": "https://www.bbc.com/news/articles/cjlyy6wxwpkxo"
+     },
+     {
+      "ricerca": "militaire",
+      "paese": "FR",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "À Paris, des militaires de Sentinelle violentent un homme au sol",
+      "url": "https://www.mediapart.fr/journal/international/221226/paris-des-militaires-de-sentinelle-violentent-un-homme-au-sol"
+     },
+     {
+      "ricerca": "diputación permanente del congreso de los diputados",
+      "paese": "ES",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "El Congreso debate la traca final de medidas sociales de Sánchez antes de ceder el testigo a la mayoría de PP y Vox",
+      "url": "https://www.eldiario.es/economia/congreso-debate-traca-final-medidas-sociales-sanchez-ceder-testigo-mayoria-pp-vox_1_13751483.html"
+     },
+     {
+      "ricerca": "sorteig extraordinari de nadal",
+      "paese": "ES",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "",
+      "url": ""
+     },
+     {
+      "ricerca": "soria",
+      "paese": "ES",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "Informativo Castilla-La Mancha Matinal - 22/12/26",
+      "url": "https://www.rtve.es/play/audios/castilla-la-mancha-informativos/informativo-castilla-mancha-matinal-22-12-26/17370307/"
+     },
+     {
+      "ricerca": "ha acabado el sorteo de navidad",
+      "paese": "ES",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "Los gafes de la Lotería de Navidad: números y localidades canarias que nunca han ganado el Gordo",
+      "url": "https://www.canarias7.es/loteria/navidad/gafes-loteria-navidad-numeros-localidades-canarias-nunca-20261222053000-nt.html"
+     }
+    ]
+   }
+  },
+  "Mondo": {
+   "temi": [],
+   "fonti": {
+    "google_trends": [
+     {
+      "ricerca": "smriti mandhana",
+      "paese": "IN",
+      "volume": 5000,
+      "volume_testo": "5000+",
+      "notizia": "Smriti Mandhana wins toss, India bat first in third ODI against South Africa",
+      "url": "https://telanganatoday.com/smriti-mandhana-wins-toss-india-bat-first-in-third-odi-against-south-africa"
+     },
+     {
+      "ricerca": "charley crockett",
+      "paese": "US",
+      "volume": 2000,
+      "volume_testo": "2000+",
+      "notizia": "Charley Crockett Reveals He and Wife Taylor Day Grace are Divorcing",
+      "url": "https://tasteofcountry.com/charley-crockett-divorce-taylor-day-grace/"
+     },
+     {
+      "ricerca": "granizo",
+      "paese": "BR",
+      "volume": 2000,
+      "volume_testo": "2000+",
+      "notizia": "Temporais com ventos de até 90 km/h atingem o Sul nesta terça (22); veja previsão para o início do verão",
+      "url": "https://g1.globo.com/meio-ambiente/noticia/2026/12/22/temporais-com-ventos-de-ate-90-kmh-atingem-o-sul-nesta-terca-22-veja-previsao-para-o-inicio-do-verao.ghtml"
+     },
+     {
+      "ricerca": "भारतीय महिला बनाम दक्षिण अफ़्रीका महिलाएं",
+      "paese": "IN",
+      "volume": 2000,
+      "volume_testo": "2000+",
+      "notizia": "I was just trying to put it in the right areas – Sayali Satghare on her match-winning spell against South Africa",
+      "url": "https://www.royalchallengers.com/rcb-cricket-news/news/i-was-just-trying-to-put-it-in-the-right-areas-sayali-satghare-on-her-match"
+     },
+     {
+      "ricerca": "कल्याण बनर्जी",
+      "paese": "IN",
+      "volume": 2000,
+      "volume_testo": "2000+",
+      "notizia": "लोकसभा में कल्याण बनर्जी और यूसुफ़ पठान के बीच तीखी बहस क्यों हुई?",
+      "url": "https://www.bbc.com/hindi/live/cvwyy58kk27dt"
+     },
+     {
+      "ricerca": "sunrise",
+      "paese": "US",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "Winter solstice celebrations at Stonehenge draws thousands to stone circle",
+      "url": "https://www.bbc.com/news/videos/cwvgglpy4klko"
+     },
+     {
+      "ricerca": "dom sergio da rocha",
+      "paese": "BR",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "Dom Odilo Cardeal Scherer deixa Arquidiocese de São Paulo após 19 anos",
+      "url": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/22/dom-odilo-cardeal-scherer-deixa-arquidiocese-de-sao-paulo.ghtm"
+     },
+     {
+      "ricerca": "vedanta aluminium 3400 crore buyback",
+      "paese": "IN",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "Vedanta Aluminium announces ₹3,400 crore share buyback at ₹425 per share; record date Dec 29",
+      "url": "https://www.cnbctv18.com/market/stocks/vedanta-aluminium-announces-rs-3400-crore-share-buyback-at-rs-425-per-share-record-date-dec-29-20058984.htm"
+     },
+     {
+      "ricerca": "शाहरुख़ ख़ान",
+      "paese": "IN",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "शाहरुख़ की फ़िल्म 'किंग' में नुसरत फ़तह अली ख़ान का 35 साल पुराना गाना, पाकिस्तान में इसको लेकर कैसी चर्चा",
+      "url": "https://www.bbc.com/hindi/articles/cqkgg2nl665lo"
+     },
+     {
+      "ricerca": "ഇറാന്",
+      "paese": "IN",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "ട്രംപ്-ഐസൻകോട്ട് നിർണായക കൂടിക്കാഴ്ച ഇന്ന്, 'ഇറാൻ പ്ലാൻ' പൊളിഞ്ഞെന്ന് നെതന്യാഹു; സ്വർണം ഇടിഞ്ഞു, പലിശപ്പേടി വീണ്ടും",
+      "url": "https://www.manoramaonline.com/business/stock-market/2026/12/22/trump-eisenkot-meeting-iran-war-global-markets-2026.html"
+     },
+     {
+      "ricerca": "rob ezell",
+      "paese": "US",
+      "volume": 200,
+      "volume_testo": "200+",
+      "notizia": "3R Report: Inside Rob Ezell’s Path to Michigan, the Gio Lopez Connection & Defensive Staff Intel",
+      "url": "https://247sports.com/college/michigan/article/michigan-football-rob-ezell-offensive-coordinator-gio-lopez-transfer-portal-defensive-staff-intel-294703452/"
+     },
+     {
+      "ricerca": "new york knicks",
+      "paese": "US",
+      "volume": 200,
+      "volume_testo": "200+",
+      "notizia": "Josh Hart warns 'trades will be made' if Knicks don't improve",
+      "url": "https://www.espn.com/nba/story/_/id/50855095/hart-warns-knicks-improve-trades-made"
+     },
+     {
+      "ricerca": "maradona",
+      "paese": "BR",
+      "volume": 200,
+      "volume_testo": "200+",
+      "notizia": "Hoy se conoce el veredicto por la muerte de Maradona: quiénes son los acusados y qué penas podrían recibir",
+      "url": "https://www.infobae.com/sociedad/policiales/2026/12/22/hoy-se-conoce-el-veredicto-por-la-muerte-de-maradona-quienes-son-los-acusados-y-que-penas-podrian-recibir/"
+     },
+     {
+      "ricerca": "datafolha",
+      "paese": "BR",
+      "volume": 200,
+      "volume_testo": "200+",
+      "notizia": "Só 16% dizem que economia melhorou nos últimos meses, pior marca do Lula 3, diz Datafolha",
+      "url": "https://www1.folha.uol.com.br/mercado/2026/12/so-16-dizem-que-economia-melhorou-nos-ultimos-meses-pior-marca-do-lula-3-diz-datafolha.shtml"
+     },
+     {
+      "ricerca": "willer tomaz",
+      "paese": "BR",
+      "volume": 200,
+      "volume_testo": "200+",
+      "notizia": "PF mira escritório de Flávio Bolsonaro e Willer Tomaz em operação contra lavagem de dinheiro",
+      "url": "https://g1.globo.com/politica/noticia/2026/12/22/pf-faz-operacao-contra-esquema-de-lavagem-de-dinheiro-que-envolve-empresas-e-plataformas-de-apostas.ghtml"
+     }
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,347 @@
+{
+ "data": "2026-12-24",
+ "generato": "2026-12-24T12:12:56.721805+00:00",
+ "aree": {
+  "Italia": {
+   "temi": [],
+   "fonti": {
+    "google_trends": [
+     {
+      "ricerca": "fabrizio pregliasco",
+      "paese": "IT",
+      "volume": 1000,
+      "volume_testo": "1000+",
+      "notizia": "Influenza, il picco arriverà a gennaio: i medici lanciano l’allarme anche sul Covid",
+      "url": "https://www.fnob.it/2026/12/23/influenza-il-picco-arrivera-a-gennaio-i-medici-lanciano-lallarme-anche-sul-covid/"
+     },
+     {
+      "ricerca": "stefano domenicali",
+      "paese": "IT",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "Kimi Antonelli in Ferrari? Domenicali: \"Deve essere un obiettivo, per forza o per volontà\"",
+      "url": "https://www.lastampa.it/sport/2026/12/22/video/kimi_antonelli_ferrari_domenicali-15834805/"
+     },
+     {
+      "ricerca": "tumore del pancreas",
+      "paese": "IT",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "Tumore del pancreas, il test RAS non può ritardare la cura: AIFA sblocca l’accesso al nuovo farmaco",
+      "url": "https://www.mondosanita.it/news/salute/120737/tumore-del-pancreas-il-test-ras-non-puo-ritardare-la-cura-aifa-sblocca-laccesso-al-nuovo-farmaco.html"
+     },
+     {
+      "ricerca": "antonio filosa",
+      "paese": "IT",
+      "volume": 200,
+      "volume_testo": "200+",
+      "notizia": "Stellantis, la cura Filosa arriva fino a Las Vegas: salta tutto a tre settimane dall'evento",
+      "url": "https://www.automoto.it/news/stellantis-la-cura-filosa-arriva-fino-a-las-vegas-salta-tutto-a-tre-settimane-dall-evento.html"
+     },
+     {
+      "ricerca": "coinbase",
+      "paese": "IT",
+      "volume": 200,
+      "volume_testo": "200+",
+      "notizia": "Coinbase moves Bitcoin cold wallets to single-use keys",
+      "url": "https://crypto.news/coinbase-code-red-bitcoin-wallets/"
+     },
+     {
+      "ricerca": "michelangelo rampulla",
+      "paese": "IT",
+      "volume": 200,
+      "volume_testo": "200+",
+      "notizia": "Rampulla in esclusiva: \"Tre acquisti per una grande Juve, ho le idee chiare sull'esonero di Spalletti\"",
+      "url": "https://www.virgilio.it/sport/rampulla-tre-acquisti-juve-esonero-spalletti-esclusiva-985581"
+     },
+     {
+      "ricerca": "christmas",
+      "paese": "IT",
+      "volume": 200,
+      "volume_testo": "200+",
+      "notizia": "Millions on alert from deadly cross-country storm",
+      "url": "https://weather.com/2026/12/24/travel/christmas-travel-forecast-storm"
+     },
+     {
+      "ricerca": "meteolive",
+      "paese": "IT",
+      "volume": 100,
+      "volume_testo": "100+",
+      "notizia": "Meteo - Più anticiclone dopo Natale e Santo Stefano ma per fine anno e Capodanno torna il maltempo",
+      "url": "https://www.3bmeteo.com/giornale-meteo/meteo-piu-anticiclone-dopo-natale-santo-stefano-ma-ultimo-anno-torna-maltempo-1000145028"
+     },
+     {
+      "ricerca": "prefetto",
+      "paese": "IT",
+      "volume": 100,
+      "volume_testo": "100+",
+      "notizia": "È Pinuccia Niglio il nuovo prefetto di Forlì-Cesena",
+      "url": "https://www.corrierecesenate.it/e-pinuccia-niglio-il-nuovo-prefetto-di-forli-cesena/"
+     },
+     {
+      "ricerca": "gerardo scala",
+      "paese": "IT",
+      "volume": 100,
+      "volume_testo": "100+",
+      "notizia": "“Permettete un pensiero poetico?”: morto l'attore Gerardo Scala, il poeta di “Così parlò Bellavista”",
+      "url": "https://napoli.repubblica.it/cronaca/2026/12/24/news/permettete_un_pensiero_poetico_morto_l_attore_gerardo_scala_il_poeta_di_cosi_parlo_bellavista-425823746/"
+     }
+    ]
+   }
+  },
+  "Europa": {
+   "temi": [],
+   "fonti": {
+    "google_trends": [
+     {
+      "ricerca": "lotto mittwoch",
+      "paese": "DE",
+      "volume": 20000,
+      "volume_testo": "20000+",
+      "notizia": "Lotto am Mittwoch: Das sind die aktuellen Lotto-Zahlen vom 23. Dezember 2026",
+      "url": "https://web.de/magazine/panorama/lotto/lotto-mittwoch-aktuellen-lotto-zahlen-23-dezember-2026-43076356"
+     },
+     {
+      "ricerca": "sophia thomalla",
+      "paese": "DE",
+      "volume": 2000,
+      "volume_testo": "2000+",
+      "notizia": "„Dieses Jahr ist es so weit ...“: Warum Thomalla nicht mit Zverev Weihnachten feiert",
+      "url": "https://sportbild.bild.de/sportmix/tennis/dieses-jahr-ist-es-so-weit-warum-thomalla-nicht-mit-zverev-weihnachten-feiert-6b2bf2d68faa7dd00aa9c865"
+     },
+     {
+      "ricerca": "tankrabatt",
+      "paese": "DE",
+      "volume": 2000,
+      "volume_testo": "2000+",
+      "notizia": "Wirtschaftsweise Schnitzer erwartet kräftigen Anstieg bei Spritpreisen",
+      "url": "https://www.tagesschau.de/wirtschaft/wirtschaftsweise-schnitzer-spritpreise-100.html"
+     },
+     {
+      "ricerca": "igor matanovic",
+      "paese": "DE",
+      "volume": 2000,
+      "volume_testo": "2000+",
+      "notizia": "Matanovic stays at Freiburg in January, Saier rules out sale",
+      "url": "https://www.tufutbolero.com/en/news/matanovic-stays-at-freiburg-in-january-saier-rules-out-sale-75b447"
+     },
+     {
+      "ricerca": "xavier garcía albiol",
+      "paese": "ES",
+      "volume": 2000,
+      "volume_testo": "2000+",
+      "notizia": "La basura se acumula en las calles de Badalona por la huelga del servicio de limpieza",
+      "url": "https://elpais.com/espana/catalunya/2026-12-23/la-basura-se-acumula-en-las-calles-de-badalona-por-la-huelga-del-servicio-de-limpieza.html"
+     },
+     {
+      "ricerca": "clint eastwood cause of passing",
+      "paese": "GB",
+      "volume": 2000,
+      "volume_testo": "2000+",
+      "notizia": "The six best Clint Eastwood films",
+      "url": "https://www.economist.com/culture/2026/12/23/the-six-best-clint-eastwood-films"
+     },
+     {
+      "ricerca": "spotify probleme",
+      "paese": "DE",
+      "volume": 1000,
+      "volume_testo": "1000+",
+      "notizia": "Spotify-Störung aktuell: Musik lässt sich am Donnerstagmittag nicht abspielen",
+      "url": "https://www.netzwelt.de/ist-down/262559-spotify-stoerung-aktuell-musik-laesst-donnerstagmittag-abspielen.html"
+     },
+     {
+      "ricerca": "paul seixas",
+      "paese": "FR",
+      "volume": 1000,
+      "volume_testo": "1000+",
+      "notizia": "Comment Nino Seixas, le frère de Paul, se retrouve en stage avec UAE Emirates",
+      "url": "https://www.lequipe.fr/Cyclisme-sur-route/Actualites/Comment-nino-seixas-le-frere-de-paul-se-retrouve-en-stage-avec-uae-emirates/1752512"
+     },
+     {
+      "ricerca": "nick frost",
+      "paese": "GB",
+      "volume": 1000,
+      "volume_testo": "1000+",
+      "notizia": "Nick Frost takes on the role of Hagrid in the new Harry Potter Series",
+      "url": "https://www.itv.com/thismorning/articles/nick-frost-takes-on-the-role-of-hagrid-in-the-new-harry-potter-series"
+     },
+     {
+      "ricerca": "sendersuchlauf",
+      "paese": "DE",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "Neue TV-Sender ab Ende Januar: Für wen sich bald ein Sendersuchlauf lohnt",
+      "url": "https://www.chip.de/news/tv-streaming-sound/neue-tv-sender-ab-ende-januar-fuer-wen-sich-bald-ein-sendersuchlauf-lohnt_3601d1ee-685f-46c0-9581-46c25ef397fd.html"
+     },
+     {
+      "ricerca": "bremen",
+      "paese": "DE",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "Feuer in Bremer Stahlwerk vor Heiligabend – ein Mitarbeiter verletzt",
+      "url": "https://www.weser-kurier.de/bremen/feuer-in-bremer-stahlwerk-vor-heiligabend-ein-mitarbeiter-verletzt-doc891db5ckkhd16lk8ae7h"
+     },
+     {
+      "ricerca": "hellfest",
+      "paese": "FR",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "Un partenaire du Hellfest claque la porte du festival, le groupe de métal qu’il devait produire reste programmé pour l’édition 2027",
+      "url": "https://www.ouest-france.fr/festivals/hellfest/un-partenaire-du-hellfest-claque-la-porte-du-festival-le-groupe-de-metal-quil-devait-produire-reste-programme-pour-ledition-2027-a155f94e-fe10-11f1-83ca-55352d6cd7ec"
+     },
+     {
+      "ricerca": "catherine pollard",
+      "paese": "FR",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "Guyanese diplomat Catherine Pollard sworn in as UN interim leader",
+      "url": "https://www.lemonde.fr/en/international/article/2026/12/23/guyanese-diplomat-catherine-pollard-sworn-in-as-un-interim-leader_6811510_4.html"
+     },
+     {
+      "ricerca": "tournee pere noel",
+      "paese": "FR",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "Le visage du jour : Père Noël, l'éternel retour !",
+      "url": "https://www.tf1.fr/tf1/bonjour-la-matinale-tf1/videos/le-visage-du-jour-pere-noel-leternel-retour_xt-20261224-0077.html"
+     },
+     {
+      "ricerca": "banque postale",
+      "paese": "FR",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "Elle empochait 100 euros de primes pour 5,4 euros de remboursement: la Banque postale sanctionnée d'une amende de 6,5 millions d'euros pour des manquements sur des contrats d'assurance",
+      "url": "https://www.bfmtv.com/economie/entreprises/assurance-banque/elle-empochait-100-euros-de-primes-pour-5-4-euros-de-remboursement-la-banque-postale-sanctionnee-d-une-amende-de-6-5-millions-d-euros-pour-des-manquements-sur-des-contrats-d-assurance_AD-202612230573.html"
+     }
+    ]
+   }
+  },
+  "Mondo": {
+   "temi": [],
+   "fonti": {
+    "google_trends": [
+     {
+      "ricerca": "hobart hurricanes vs melbourne renegades standings",
+      "paese": "IN",
+      "volume": 10000,
+      "volume_testo": "10000+",
+      "notizia": "Live Cricket Score, Schedule, Latest News, Stats & Videos",
+      "url": "https://m.cricbuzz.com/player-match-performance/match/167501/player/13794/batting"
+     },
+     {
+      "ricerca": "iowa road conditions",
+      "paese": "US",
+      "volume": 2000,
+      "volume_testo": "2000+",
+      "notizia": "Iowa weather: Snow totals from Wednesday's winter storm",
+      "url": "https://www.kcci.com/article/iowa-weather-snow-totals-wednesday-dec-23-2026-winter-storm-blizzard/74774990"
+     },
+     {
+      "ricerca": "snow totals mn",
+      "paese": "US",
+      "volume": 1000,
+      "volume_testo": "1000+",
+      "notizia": "Minnesota weather: Snow emergencies, road conditions, blizzard warning",
+      "url": "https://www.fox9.com/live-blog/news/minnesota-weather-winter-storm-dec-23-2026"
+     },
+     {
+      "ricerca": "praia clube uberlândia",
+      "paese": "BR",
+      "volume": 1000,
+      "volume_testo": "1000+",
+      "notizia": "Esporte: veja lances de Minas 3 x 1 Praia Clube pela Superliga feminina",
+      "url": "https://g1.globo.com/mg/triangulo-mineiro/mg1-uberlandia/video/esporte-veja-lances-de-minas-3-x-1-praia-clube-pela-superliga-feminina-15356989.ghtml"
+     },
+     {
+      "ricerca": "americanas",
+      "paese": "BR",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "Alagoas mantém multa de quase R$ 800 mil contra a Lojas Americanas",
+      "url": "https://ojornalextra.com.br/noticias/alagoas/2026/12/134908-alagoas-mantem-multa-de-quase-r-800-mil-contra-a-lojas-americanas"
+     },
+     {
+      "ricerca": "resultado nacional",
+      "paese": "BR",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "Divulgados resultados do Encceja 2026",
+      "url": "https://www.gov.br/inep/pt-br/centrais-de-conteudo/noticias/encceja/divulgados-resultados-do-encceja-2026"
+     },
+     {
+      "ricerca": "ధాన్యం",
+      "paese": "IN",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "సర్వర్‌ మొరాయించి నిలిచిన ధాన్యం సేకరణ",
+      "url": "https://www.eenadu.net/telugu-news/andhra-pradesh/general/1799/126233816"
+     },
+     {
+      "ricerca": "tripura cricket team vs odisha cricket team",
+      "paese": "IN",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "Tripura vs Assam at Ranchi, Vijay Hazare Trophy Elite, 21 Dec 2026",
+      "url": "https://www.bcci.tv/matches/65837a33-4838-4726-93af-920d5492b23d/tripura-vs-assam/commentary"
+     },
+     {
+      "ricerca": "किंग फिल्म समीक्षा",
+      "paese": "IN",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "शाहरुख का खूनी नॉस्टैल्जिया! छैंया छैंया, बादशाह के गानों पर झूमा 'किंग'... मचाई मार काट, क्रेजी फैंस",
+      "url": "https://www.aajtak.in/entertainment/bollywood-news/story/shah-rukh-khan-nostalgic-factor-in-king-uses-dil-se-badshah-old-song-in-action-sequences-tmova-dskc-2729790-2026-12-24"
+     },
+     {
+      "ricerca": "날씨",
+      "paese": "US",
+      "volume": 200,
+      "volume_testo": "200+",
+      "notizia": "포근한 이브, 매서운 성탄절",
+      "url": "https://www.chosun.com/national/transport-environment/2026/12/24/CZJXPKVQHNETRJQRFVQCOKRY4U/"
+     },
+     {
+      "ricerca": "alyssa milano",
+      "paese": "US",
+      "volume": 200,
+      "volume_testo": "200+",
+      "notizia": "People Are Struggling To Recognize Alyssa Milano In This Totally Unedited Photo",
+      "url": "https://www.yahoo.com/entertainment/celebrity/articles/people-struggling-recognize-alyssa-milano-153959875.html"
+     },
+     {
+      "ricerca": "погода",
+      "paese": "US",
+      "volume": 200,
+      "volume_testo": "200+",
+      "notizia": "На Святвечер и Рождество в Украине будет тепло, но дождливо: прогноз синоптика",
+      "url": "https://www.rbc.ua/ukr/news/svyatvechir-i-rizdvo-ukrayini-bude-teplo-1798031871.html"
+     },
+     {
+      "ricerca": "天气",
+      "paese": "US",
+      "volume": 200,
+      "volume_testo": "200+",
+      "notizia": "澳洲聖誕天氣反差大 東南寒涼西部炎熱",
+      "url": "https://www.epochtimes.com/gb/26/12/24/n14913129.htm"
+     },
+     {
+      "ricerca": "casos mpox brasil",
+      "paese": "BR",
+      "volume": 200,
+      "volume_testo": "200+",
+      "notizia": "Casos de Mpox no Brasil estão em tendência de queda, mas há alerta para NE e RS",
+      "url": "https://g1.globo.com/saude/noticia/2026/12/23/casos-de-mpox-no-brasil-estao-em-tendencia-de-queda-mas-ha-alerta-para-ne-e-rs.ghtml"
+     },
+     {
+      "ricerca": "rayssa leal",
+      "paese": "BR",
+      "volume": 200,
+      "volume_testo": "200+",
+      "notizia": "Maior pista de skate do mundo: Ginásio do Ibirapuera lota para finais da SLS Super Crown",
+      "url": "https://www.agenciasp.sp.gov.br/esportes/maior-pista-de-skate-do-mundo-ginasio-do-ibirapuera-lota-para-finais-da-sls-super-crown/"
+     }
+    ]
+   }
+  }
+ }
+}

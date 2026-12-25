@@ -1,0 +1,347 @@
+{
+ "data": "2026-12-25",
+ "generato": "2026-12-25T11:59:21.325138+00:00",
+ "aree": {
+  "Italia": {
+   "temi": [],
+   "fonti": {
+    "google_trends": [
+     {
+      "ricerca": "decreto bollette 2027",
+      "paese": "IT",
+      "volume": 5000,
+      "volume_testo": "5000+",
+      "notizia": "Bollette, cosa cambia da gennaio 2027 con price cap a prezzo del gas?",
+      "url": "https://tg24.sky.it/economia/2026/12/25/decreto-bollette-gas-elettricita-2027"
+     },
+     {
+      "ricerca": "streaming",
+      "paese": "IT",
+      "volume": 2000,
+      "volume_testo": "2000+",
+      "notizia": "\"Era un ragazzone biondo di Trastevere, diventò Clint Eastwood\". I ricordi dell’amico Tonino Pinto (di A. Marrocco)",
+      "url": "https://www.huffingtonpost.it/cultura/2026/12/23/news/tonino_pinto_clint_eastwood_intervista_amicizia_gioventu-23887441/"
+     },
+     {
+      "ricerca": "paolini",
+      "paese": "IT",
+      "volume": 1000,
+      "volume_testo": "1000+",
+      "notizia": "The Six, Paolini eliminata da Swiatek (6-4, 7-5) in Corea del Sud",
+      "url": "https://sport.sky.it/tennis/2026/12/25/paolini-swiatek-the-six-risultato"
+     },
+     {
+      "ricerca": "oggi in tv",
+      "paese": "IT",
+      "volume": 200,
+      "volume_testo": "200+",
+      "notizia": "Natale e Santo Stefano, il programma completo degli eventi sportivi",
+      "url": "https://video.gazzetta.it/video-natale-e-santo-stefano-il-programma-completo-degli-eventi-sportivi/ec0ff9d4-fa33-4cd0-a510-1830bb1eaxlk"
+     },
+     {
+      "ricerca": "rally",
+      "paese": "IT",
+      "volume": 200,
+      "volume_testo": "200+",
+      "notizia": "Stocks close higher in shortened session, fueling hopes for Santa Claus rally into year-end",
+      "url": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html"
+     },
+     {
+      "ricerca": "djed spence",
+      "paese": "IT",
+      "volume": 200,
+      "volume_testo": "200+",
+      "notizia": "Inter, 35 milioni di dubbi su Spence: tutti i suoi errori, perché ancora non convince",
+      "url": "https://www.gazzetta.it/Calcio/Serie-A/Inter/25-12-2026/inter-dubbi-su-spence-gol-errori-rendimento.shtml"
+     },
+     {
+      "ricerca": "anna falchi",
+      "paese": "IT",
+      "volume": 200,
+      "volume_testo": "200+",
+      "notizia": "La Lazio trionfa in Supercoppa, i tifosi della Roma si sfogano sui social: le ironie sono irresistibili",
+      "url": "https://www.corrieredellosport.it/foto/calcio/serie-a/2026/12/22-153490373/la_lazio_trionfa_in_supercoppa_i_tifosi_della_roma_si_sfogano_sui_social_le_ironie_sono_irresistibili"
+     },
+     {
+      "ricerca": "harry potter serie streaming",
+      "paese": "IT",
+      "volume": 200,
+      "volume_testo": "200+",
+      "notizia": "Promo: Harry Potter e i doni della morte: Parte II Video",
+      "url": "https://mediasetinfinity.mediaset.it/video/promo/harry-potter-e-i-doni-della-morte-parte-ii_FD00000000558627"
+     },
+     {
+      "ricerca": "apple iphone 18 pro",
+      "paese": "IT",
+      "volume": 100,
+      "volume_testo": "100+",
+      "notizia": "iPhone 18 cambia design per ridurre i costi sarà simile a iPhone 18e",
+      "url": "https://www.fastweb.it/fastweb-plus/digital-dev-security/iphone-18-cambia-design-per-ridurre-i-costi-sara-simile-a-iphone-18e/"
+     },
+     {
+      "ricerca": "play store",
+      "paese": "IT",
+      "volume": 100,
+      "volume_testo": "100+",
+      "notizia": "If you're a parent, make these changes to secure your Play Store now",
+      "url": "https://www.androidpolice.com/if-youre-a-parent-make-these-changes-to-secure-your-play-store-now/"
+     }
+    ]
+   }
+  },
+  "Europa": {
+   "temi": [],
+   "fonti": {
+    "google_trends": [
+     {
+      "ricerca": "diciembre",
+      "paese": "ES",
+      "volume": 5000,
+      "volume_testo": "5000+",
+      "notizia": "Comprobar Bonoloto de hoy jueves 24 de diciembre de 2026",
+      "url": "https://www.lavanguardia.com/comprobar-loteria/bonoloto/bonoloto-20261224/"
+     },
+     {
+      "ricerca": "mateta man utd january move",
+      "paese": "GB",
+      "volume": 5000,
+      "volume_testo": "5000+",
+      "notizia": "Mauricio Pochettino demands 'warriors' in Man United January transfer push",
+      "url": "https://www.espn.co.uk/football/story/_/id/50872801/mauricio-pochettino-manchester-united-transfers"
+     },
+     {
+      "ricerca": "anis lounifi",
+      "paese": "FR",
+      "volume": 2000,
+      "volume_testo": "2000+",
+      "notizia": "Anis Lounifi, premier Africain sacré champion du monde, est mort",
+      "url": "https://www.lequipe.fr/Judo/Actualites/Anis-lounifi-premier-africain-sacre-champion-du-monde-est-mort/1753066"
+     },
+     {
+      "ricerca": "mijas",
+      "paese": "ES",
+      "volume": 2000,
+      "volume_testo": "2000+",
+      "notizia": "Encuentran a un niño de 4 años con pijama y sin zapatos solo en Navidad en Mijas (Málaga)",
+      "url": "https://www.elmundo.es/andalucia/2026/12/25/6b2e4c4fe85ece78488b4583.html"
+     },
+     {
+      "ricerca": "record warm christmas morning uk",
+      "paese": "GB",
+      "volume": 2000,
+      "volume_testo": "2000+",
+      "notizia": "UK records its mildest Christmas Day morning on record",
+      "url": "https://www.bbc.co.uk/weather/articles/cq74482xkpgzo"
+     },
+     {
+      "ricerca": "queen camilla",
+      "paese": "DE",
+      "volume": 1000,
+      "volume_testo": "1000+",
+      "notizia": "Camilla misses traditional service at Sandringham due to flu",
+      "url": "https://www.bbc.com/news/articles/crz66j8wze87o"
+     },
+     {
+      "ricerca": "frédéric vasseur",
+      "paese": "FR",
+      "volume": 1000,
+      "volume_testo": "1000+",
+      "notizia": "Selon la presse italienne, Christian Horner et Massimo Rivola seraient les mieux placés pour remplacer Frédéric Vasseur à la tête de Ferrari",
+      "url": "https://www.lequipe.fr/Formule-1/Actualites/Selon-la-presse-italienne-christian-horner-et-massimo-rivola-seraient-les-mieux-places-pour-remplacer-frederic-vasseur-a-la-tete-de-ferrari/1753118"
+     },
+     {
+      "ricerca": "donald trump christmas",
+      "paese": "GB",
+      "volume": 1000,
+      "volume_testo": "1000+",
+      "notizia": "Where's Santa? Trump answers kids' calls to Norad tracker",
+      "url": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o"
+     },
+     {
+      "ricerca": "a72",
+      "paese": "DE",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "Unfall an Heiligabend auf der A72: LKW prallt gegen Audi",
+      "url": "https://www.blick.de/erzgebirge/unfall-auf-der-a72-lkw-kracht-in-fahrerseite-eines-audi-artikel14532701"
+     },
+     {
+      "ricerca": "airbus a350",
+      "paese": "DE",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "Airbus A350-900 von Lufthansa kehrt nach München um",
+      "url": "https://www.aero.de/news-54481/Airbus-A350-900-von-Lufthansa-kehrt-nach-Muenchen-um.html"
+     },
+     {
+      "ricerca": "siegen",
+      "paese": "DE",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "Polizei-Ticker für Siegen: Aktuelle Meldungen am Freitag, 25.12.2026",
+      "url": "https://www.siegener-zeitung.de/lokales/siegerland/siegen/polizei-ticker-fuer-siegen-aktuelle-meldungen-am-freitag-25-12-2026-B3HQAG62GBCJ7GNSMPYRSFLL4Q.html"
+     },
+     {
+      "ricerca": "floyd mayweather",
+      "paese": "FR",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "Nevada bankruptcy judge denies motion by CSI Entertainment to lift stay on court cases",
+      "url": "https://www.espn.com/boxing/story/_/id/50870310/nevada-judge-denies-motion-csi-entertainment-lift-stay-court-cases"
+     },
+     {
+      "ricerca": "urbi et orbi",
+      "paese": "FR",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
+      "url": "https://www.bbc.com/news/articles/c6eww2r589vzo"
+     },
+     {
+      "ricerca": "la promesa",
+      "paese": "ES",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "La Promesa, avance del capítulo 978 el lunes 28 de diciembre",
+      "url": "https://www.elindependiente.com/series-y-television/2026/12/24/la-promesa-avance-del-capitulo-978-el-lunes-28-de-diciembre-curro-llama-asesina-a-leocadia-a-la-cara-y-angela-le-escucha/"
+     },
+     {
+      "ricerca": "oriol junqueras",
+      "paese": "ES",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "Junqueras acusa a Álvarez de Toledo de estar \"obsesionada\" con el catalán: \"Quizá le viene de familia\"",
+      "url": "https://www.lasexta.com/noticias/nacional/junqueras-acusa-alvarez-toledo-estar-obsesionada-catalan-quiza-viene-familia_202612256b2e456ee379b114e4e42f26.html"
+     }
+    ]
+   }
+  },
+  "Mondo": {
+   "temi": [],
+   "fonti": {
+    "google_trends": [
+     {
+      "ricerca": "దాదా",
+      "paese": "IN",
+      "volume": 2000,
+      "volume_testo": "2000+",
+      "notizia": "DADA: ‘దాదా’పై ఆ రివ్యూలు నమ్మకండి: నెటిజన్‌ పోస్టును పంచుకున్న దర్శకుడు",
+      "url": "https://www.eenadu.net/telugu-news/movies/gopichand-malineni-post-on-dada-negitive-reviews-and-first-day-collections/0201/126235395"
+     },
+     {
+      "ricerca": "weather in chicago",
+      "paese": "US",
+      "volume": 1000,
+      "volume_testo": "1000+",
+      "notizia": "Chicago weather forecast: Mild weather gives Chicago a holiday reprieve, temperatures drop ahead of Christmas amid travel rush",
+      "url": "https://abc7chicago.com/post/chicago-weather-forecast-severe-storms-possible-wednesday-afternoon-including-tornado-risk/20190286/"
+     },
+     {
+      "ricerca": "frente fria",
+      "paese": "BR",
+      "volume": 1000,
+      "volume_testo": "1000+",
+      "notizia": "Após calor sufocante no Natal, frente fria e ciclone avança pelo Brasil, derruba temperaturas em até 6°C e traz ventos de até 100 km/h e risco de temporais",
+      "url": "https://ndmais.com.br/tempo/frente-fria-ciclone-apos-natal-temporais-queda-temperaturas/"
+     },
+     {
+      "ricerca": "buffalo weather",
+      "paese": "US",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "Travel advisories issued for Buffalo, Erie County",
+      "url": "https://www.wivb.com/news/local-news/buffalo/travel-advisory-to-take-effect-at-midnight-in-buffalo/"
+     },
+     {
+      "ricerca": "gabriely miranda",
+      "paese": "BR",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "Gabriely e Endrick mostram filho pela primeira vez: 'Que nenhum mal encontre lugar na nossa família'",
+      "url": "https://revistamarieclaire.globo.com/celebridades/noticia/2026/12/em-clima-natalino-gabriely-miranda-e-endrick-mostram-filho-pela-primeira-vez.ghtml"
+     },
+     {
+      "ricerca": "afogamento",
+      "paese": "BR",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "Bombeiros resgatam 55 pessoas de afogamento no litoral de SP às vésperas do Natal",
+      "url": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/25/bombeiros-salvam-55-pessoas-em-34-casos-de-afogamento-no-litoral-de-sp.ghtm"
+     },
+     {
+      "ricerca": "camila pitanga",
+      "paese": "BR",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "Aos 18 anos, filha de Camila Pitanga com diretor mostra talento para as artes: 'Que voz linda'",
+      "url": "https://oglobo.globo.com/retratos-da-vida/noticia/2026/12/25/aos-18-anos-filha-de-camila-pitanga-com-diretor-mostra-talento-para-as-artes-que-voz-linda.ghtml"
+     },
+     {
+      "ricerca": "careca do inss",
+      "paese": "BR",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "Careca do INSS e ex-chefe do órgão passam de 400 dias presos, e defesas alegam tratamento desigual",
+      "url": "https://www1.folha.uol.com.br/mercado/2026/12/careca-do-inss-e-ex-chefe-do-orgao-passam-de-400-dias-presos-e-defesas-alegam-tratamento-desigual.shtml"
+     },
+     {
+      "ricerca": "casas bahia",
+      "paese": "BR",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "Casas Bahia aprova ampliação de operação com fornecedores em até R$ 200 milhões",
+      "url": "https://valor.globo.com/empresas/noticia/2026/12/23/casas-bahia-aprova-ampliao-de-operao-com-fornecedores-em-at-r-200-milhes.ghtml"
+     },
+     {
+      "ricerca": "날씨",
+      "paese": "US",
+      "volume": 200,
+      "volume_testo": "200+",
+      "notizia": "[사진] 설악산의 설경…성탄절 연휴 극한 한파",
+      "url": "https://www.koreadaily.com/article/20261224071534292"
+     },
+     {
+      "ricerca": "погода",
+      "paese": "US",
+      "volume": 200,
+      "volume_testo": "200+",
+      "notizia": "Новый год в резиновых сапогах: прогноз погоды для регионов на 1 января",
+      "url": "https://www.rosbalt.ru/news/2026-12-25/novyy-god-v-rezinovyh-sapogah-sinoptiki-udivili-prognozom-pogody-dlya-regionov-5767611"
+     },
+     {
+      "ricerca": "in",
+      "paese": "US",
+      "volume": 200,
+      "volume_testo": "200+",
+      "notizia": "Finland's president says object shot down in Finland was a Russian cruise missile",
+      "url": "https://www.reuters.com/business/aerospace-defense/finlands-president-says-object-shot-down-finland-was-russian-cruise-missile-2026-12-25/"
+     },
+     {
+      "ricerca": "katie timmerman shooting",
+      "paese": "US",
+      "volume": 200,
+      "volume_testo": "200+",
+      "notizia": "Utah woman, headed home for Christmas, fatally shot by police in an Oregon store parking lot",
+      "url": "https://www.nbcnews.com/news/us-news/utah-woman-headed-home-christmas-fatally-shot-police-rcna616293"
+     },
+     {
+      "ricerca": "manaus",
+      "paese": "BR",
+      "volume": 200,
+      "volume_testo": "200+",
+      "notizia": "ATUALIZAÇÃO – Ponta do Ismael é impactado por queda de energia",
+      "url": "https://www.aguasdemanaus.com.br/atualizacao-ponta-do-ismael-e-impactado-por-queda-de-energia/"
+     },
+     {
+      "ricerca": "എ.കെ. ആന്റണി",
+      "paese": "IN",
+      "volume": 200,
+      "volume_testo": "200+",
+      "notizia": "എങ്ങനെയുണ്ട് സതീശൻ സർക്കാർ, ചോദ്യത്തിന് എകെ ആന്റണിയുടെ ഉത്തരം; ബിന്ദു കൃഷ്ണ പ്രതീക്ഷിച്ചതിനേക്കാൾ മികച്ച മന്ത്രി",
+      "url": "https://www.asianetnews.com/kerala-news/a-k-antony-stated-that-overall-the-performance-of-the-udf-government-has-been-satisfactory-articleshow-001egiu"
+     }
+    ]
+   }
+  }
+ }
+}

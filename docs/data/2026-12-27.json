@@ -1,0 +1,347 @@
+{
+ "data": "2026-12-27",
+ "generato": "2026-12-27T11:38:56.094705+00:00",
+ "aree": {
+  "Italia": {
+   "temi": [],
+   "fonti": {
+    "google_trends": [
+     {
+      "ricerca": "modena - palermo",
+      "paese": "IT",
+      "volume": 10000,
+      "volume_testo": "10000+",
+      "notizia": "Modena-Palermo: le formazioni ufficiali",
+      "url": "https://www.palermofc.com/it/news/modena-palermo-le-formazioni-ufficiali-5"
+     },
+     {
+      "ricerca": "oroscopo",
+      "paese": "IT",
+      "volume": 2000,
+      "volume_testo": "2000+",
+      "notizia": "Oroscopo 2027 di Ada Alberti: cosa dicono le stelle per ogni segno",
+      "url": "https://www.ilfattoquotidiano.it/2026/12/27/oroscopo-2027-di-ada-alberti-per-il-toro-una-manna-dal-cielo-pesci-dovrete-lottare-senza-sosta-scorpione-liberati-di-qualche-parassita-gemelli-le-occasioni-migliori-arrivano-tra-maggio-e/8612027/"
+     },
+     {
+      "ricerca": "quando escono i nuovi episodi di harry potter",
+      "paese": "IT",
+      "volume": 2000,
+      "volume_testo": "2000+",
+      "notizia": "Che ci fanno il West Ham e il poster di Maradona nella nuova serie di Harry Potter",
+      "url": "https://www.gazzetta.it/Calcio/Estero/26-12-2026/harry-potter-serie-maradona-west-ham.shtml"
+     },
+     {
+      "ricerca": "condono edilizio",
+      "paese": "IT",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "Condono edilizio 2027, via libera al silenzio-assenso sulle pratiche pendenti",
+      "url": "https://www.edilportale.com/news/2026/12/normativa/condono-edilizio-2027-silenzio-assenso-e-pratiche-pendenti_113354_15.html"
+     },
+     {
+      "ricerca": "federica nargi",
+      "paese": "IT",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "Alessandro Matri e Federica Nargi, Natale alle Maldive con le figlie: lui torna a ballare",
+      "url": "https://www.gazzetta.it/spettacolo-tv-gossip/27-12-2026/federica-nargi-e-alessandro-matri-natale-alle-maldive-a-passo-di-danza.shtml"
+     },
+     {
+      "ricerca": "ricoveri covid",
+      "paese": "IT",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "Aumentano i ricoveri ospedalieri per Covid, passati dal 4% di novembre al 10%",
+      "url": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/26/covid-ricoveri-ospedalieri-in-aumento-toccano-il-10_45d6ad54-8504-433b-84b7-16e8a4ab39d6.html"
+     },
+     {
+      "ricerca": "george russell",
+      "paese": "IT",
+      "volume": 200,
+      "volume_testo": "200+",
+      "notizia": "IN CIFRE: le incredibili statistiche della stagione 2026 di F1",
+      "url": "https://www.formula1.com/it-IT/latest/article/in-numbers-the-incredible-statistics-behind-the-2026-f1-season.U4I9VvGOuxwQ07N7Ml1Rr"
+     },
+     {
+      "ricerca": "gioco gratis epic games",
+      "paese": "IT",
+      "volume": 100,
+      "volume_testo": "100+",
+      "notizia": "Giochi PC Gratis a Natale: il 25 dicembre c'è un FPS candidato al GOTY in regalo su Epic Store!",
+      "url": "https://www.everyeye.it/notizie/giochi-pc-gratis-natale-25-dicembre-e-fps-candidato-goty-regalo-epic-store-918522.html"
+     },
+     {
+      "ricerca": "hayden panettiere",
+      "paese": "IT",
+      "volume": 100,
+      "volume_testo": "100+",
+      "notizia": "Dolly Parton, Jesse Jackson, Michael Caine and more notable deaths 2026",
+      "url": "https://www.bbc.com/news/articles/cm1j6e1w00pko"
+     },
+     {
+      "ricerca": "frank ocean",
+      "paese": "IT",
+      "volume": 100,
+      "volume_testo": "100+",
+      "notizia": "Is Frank Ocean Dropping a New Album on Christmas Day? Here’s What We Know",
+      "url": "https://www.vice.com/en/article/is-frank-ocean-dropping-a-new-album-on-christmas-day-heres-what-we-know/"
+     }
+    ]
+   }
+  },
+  "Europa": {
+   "temi": [],
+   "fonti": {
+    "google_trends": [
+     {
+      "ricerca": "subsidio",
+      "paese": "ES",
+      "volume": 10000,
+      "volume_testo": "10000+",
+      "notizia": "El SEPE denegará desde el 1 de enero el subsidio para mayores de 52 años a los solicitantes con rentas superiores a 964,50 euros",
+      "url": "https://www.lasprovincias.es/economia/sepe-concedera-enero-subsidio-mayores-anos-solicitantes-20261225201340-nt.html"
+     },
+     {
+      "ricerca": "mette-marit",
+      "paese": "DE",
+      "volume": 5000,
+      "volume_testo": "5000+",
+      "notizia": "\"Den Kredit hat sie aufgebraucht\": Wie kann Königin Mette-Marit wieder beliebt werden?",
+      "url": "https://www.t-online.de/unterhaltung/royals/id_101581878/koenigin-mette-marit-den-kredit-aus-dieser-zeit-hat-sie-aufgebraucht-.html"
+     },
+     {
+      "ricerca": "île berder",
+      "paese": "FR",
+      "volume": 5000,
+      "volume_testo": "5000+",
+      "notizia": "Bloqués par la marée sur une île dans le golfe du Morbihan, cinq adultes et quatre enfants secourus par les pompiers et les gendarmes",
+      "url": "https://www.ouest-france.fr/societe/faits-divers/cinq-adultes-et-quatre-enfants-bloques-par-la-maree-sur-une-ile-dans-le-golfe-du-morbihan-secourus-par-les-pompiers-et-les-gendarmes-e334b46a-01d3-11f2-a58a-82dd8596aa49"
+     },
+     {
+      "ricerca": "facharzt",
+      "paese": "DE",
+      "volume": 2000,
+      "volume_testo": "2000+",
+      "notizia": "Gesundheitsreform: Krankenkassen kritisieren 7-Tage-Garantie für Facharzttermine",
+      "url": "https://www.zeit.de/gesundheit/2026-12/facharzttermine-carsten-linnemann-cdu-krankenkassen-7-tage-garantie"
+     },
+     {
+      "ricerca": "dílar",
+      "paese": "ES",
+      "volume": 2000,
+      "volume_testo": "2000+",
+      "notizia": "Un terremoto de madrugada vuelve a sacudir Granada y su Área Metropolitana",
+      "url": "https://www.ideal.es/granada/terremoto-madrugada-vuelve-sacudir-granada-area-metropolitana-20261227084827-nt.html"
+     },
+     {
+      "ricerca": "avance la promesa del 28 al 31 de diciembre 2026",
+      "paese": "ES",
+      "volume": 2000,
+      "volume_testo": "2000+",
+      "notizia": "Avance semanal de 'La Promesa’ del 28 de diciembre al 1 de enero",
+      "url": "https://www.rtve.es/play/noticias/20261227/avance-semanal-promesa-28-diciembre-1-enero/17371845.shtml"
+     },
+     {
+      "ricerca": "actualité",
+      "paese": "FR",
+      "volume": 1000,
+      "volume_testo": "1000+",
+      "notizia": "Rétrospective 2026 : à Pontivy, quels ont été les faits marquants l’actualité du second semestre ?",
+      "url": "https://actu.fr/bretagne/pontivy_56178/retrospective-2026-a-pontivy-quels-ont-ete-les-faits-marquants-lactualite-du-second-semestre_65223285.html"
+     },
+     {
+      "ricerca": "vox",
+      "paese": "ES",
+      "volume": 1000,
+      "volume_testo": "1000+",
+      "notizia": "Vox enfría las prisas del PP por cerrar un acuerdo: “Dar una fecha es imposible”",
+      "url": "https://elpais.com/espana/2026-12-27/vox-enfria-las-prisas-del-pp-por-cerrar-un-acuerdo-dar-una-fecha-es-imposible.html"
+     },
+     {
+      "ricerca": "joventut - manresa",
+      "paese": "ES",
+      "volume": 1000,
+      "volume_testo": "1000+",
+      "notizia": "Nico Laprovittola, base del ASISA Joventut, de cara al duelo ante el KIDS&US Manresa: \"Toca empezar a recuperarse\"",
+      "url": "https://www.sport.es/es/noticias/baloncesto/nico-laprovittola-base-asisa-joventut-137838552"
+     },
+     {
+      "ricerca": "motard",
+      "paese": "FR",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "Encore des accidents de la route dans notre département",
+      "url": "https://www.zoomdici.fr/actualite/encore-des-accidents-de-la-route-dans-notre-departement-0"
+     },
+     {
+      "ricerca": "brad pitt",
+      "paese": "ES",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "Brad Pitt's Non-Stop 155-Minute Action Hit Is Apple's No. 1 Movie of the Year",
+      "url": "https://movieweb.com/f1-the-movie-brad-pitt-apple-stream-hit-2026/"
+     },
+     {
+      "ricerca": "recorrido san silvestre salamanca 2026",
+      "paese": "ES",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "¿A qué hora pasarás por la Plaza Mayor? Simula cómo vas a acabar San Silvestre de Salamanca 2026 antes de la salida",
+      "url": "https://www.salamancahoy.es/deportes/mas-deportes/hora-pasaras-plaza-mayor-simula-vas-acabar-20261220190150-nt.html"
+     },
+     {
+      "ricerca": "department for work and pensions",
+      "paese": "GB",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "New 2027 rates for Universal Credit, state pension and PIP shared by DWP",
+      "url": "https://www.independent.co.uk/news/uk/home-news/dwp-2027-benefits-pensions-pip-universal-credit-changes-b3108760.html"
+     },
+     {
+      "ricerca": "gus atkinson",
+      "paese": "GB",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "South Africa vs England second Test live commentary as Stephen Fleming targets series win",
+      "url": "https://talksport.com/sport/4780936/south-africa-england-second-test-live-commentary-stephen-fleming/"
+     },
+     {
+      "ricerca": "hearts vs hibernian",
+      "paese": "GB",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "'It's all emotions' - Hampden upset clouds Edinburgh derby calls",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwq66lr4y4l5o"
+     }
+    ]
+   }
+  },
+  "Mondo": {
+   "temi": [],
+   "fonti": {
+    "google_trends": [
+     {
+      "ricerca": "wnba",
+      "paese": "US",
+      "volume": 10000,
+      "volume_testo": "10000+",
+      "notizia": "Women's sports outlet leaves Sophie Cunningham off its list of the year's most viral female athletes | OutKick",
+      "url": "https://www.foxnews.com/outkick-sports/womens-sports-outlet-leaves-sophie-cunningham-off-list-years-most-viral-female-athletes"
+     },
+     {
+      "ricerca": "forças armadas dos estados unidos",
+      "paese": "BR",
+      "volume": 10000,
+      "volume_testo": "10000+",
+      "notizia": "Como Cuba se preparou por décadas para uma invasão dos EUA",
+      "url": "https://g1.globo.com/mundo/noticia/2026/12/26/como-cuba-se-preparou-por-decadas-para-uma-invasao-dos-eua.ghtml"
+     },
+     {
+      "ricerca": "casa",
+      "paese": "BR",
+      "volume": 10000,
+      "volume_testo": "10000+",
+      "notizia": "Como oxigênio em lar de idosos pode ter agravado incêndio com 14 mortos",
+      "url": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/27/por-que-cilindros-de-oxigenio-podem-ter-agravado-incendio-em-asilo-de-sc.ghtm"
+     },
+     {
+      "ricerca": "uttar pradesh cricket team vs karnataka cricket team standings",
+      "paese": "IN",
+      "volume": 2000,
+      "volume_testo": "2000+",
+      "notizia": "KAR:268/6 (49.1) | Live Cricket Score | KAR vs UP | vijay hazare trophy 2026/27 | Cricket Scoreboard",
+      "url": "https://sports.ndtv.com/cricket/kar-vs-up-scorecard-live-cricket-score-vijay-hazare-trophy-2026-27-match-99-kaup12272026273128"
+     },
+     {
+      "ricerca": "elizabeth hurley christmas photo",
+      "paese": "US",
+      "volume": 1000,
+      "volume_testo": "1000+",
+      "notizia": "Elizabeth Hurley's naked Christmas Instagram has big smile, bigger stocking",
+      "url": "https://www.usatoday.com/story/entertainment/celebrities/2026/12/25/elizabeth-hurley-ellen-degeneres-brooke-shields-post-christmas-shots-instagram/93379847007/"
+     },
+     {
+      "ricerca": "frank ocean",
+      "paese": "US",
+      "volume": 1000,
+      "volume_testo": "1000+",
+      "notizia": "Is Frank Ocean Dropping a New Album on Christmas Day? Here’s What We Know",
+      "url": "https://www.vice.com/en/article/is-frank-ocean-dropping-a-new-album-on-christmas-day-heres-what-we-know/"
+     },
+     {
+      "ricerca": "nvidia stocks",
+      "paese": "US",
+      "volume": 1000,
+      "volume_testo": "1000+",
+      "notizia": "Nvidia Stock Has a History of Big January Price Swings. Here's What to Expect for 2027.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-history-big-january-092602060.html"
+     },
+     {
+      "ricerca": "supermercado",
+      "paese": "BR",
+      "volume": 1000,
+      "volume_testo": "1000+",
+      "notizia": "Justiça determina prisão preventiva de homem que esfaqueou ex em supermercado na Grande BH",
+      "url": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/25/justica-determina-prisao-preventiva-de-homem-que-esfaqueou-ex-em-supermercado-na-grande-bh.ghtml"
+     },
+     {
+      "ricerca": "jordan cox",
+      "paese": "IN",
+      "volume": 1000,
+      "volume_testo": "1000+",
+      "notizia": "Michael Atherton says Jordan Cox's role as England's wicketkeeper is 'his to lose' after taking gloves from Jamie Smith",
+      "url": "https://www.skysports.com/cricket/news/13627701/michael-atherton-says-jordan-coxs-role-as-englands-wicketkeeper-is-his-to-lose-after-taking-gloves-from-jamie-smith"
+     },
+     {
+      "ricerca": "ugc net",
+      "paese": "IN",
+      "volume": 1000,
+      "volume_testo": "1000+",
+      "notizia": "UGC NET Answer Key 2026 December, Subject-Wise PDF Link",
+      "url": "https://www.adda247.com/teaching-jobs-exam/ugc-net-december-answer-key-2026/"
+     },
+     {
+      "ricerca": "पाकिस्तान",
+      "paese": "IN",
+      "volume": 1000,
+      "volume_testo": "1000+",
+      "notizia": "",
+      "url": ""
+     },
+     {
+      "ricerca": "vôlei",
+      "paese": "BR",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "Vôlei: campeão olímpico se reinventa e lidera 2 rankings da Superliga ao fim do turno",
+      "url": "https://noataque.com.br/volei/superliga-masculina-de-volei/noticia/2026/12/26/volei-campeao-olimpico-se-reinventa-e-lidera-2-rankings-da-superliga-ao-fim-do-turno/"
+     },
+     {
+      "ricerca": "situação de inundação próxima ao rio quaraí",
+      "paese": "BR",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "Centro de Monitoramento da Defesa Civil do Estado atualiza as condições hidrológicas para os próximos dias no RS",
+      "url": "https://www.defesacivil.rs.gov.br/centro-de-monitoramento-da-defesa-civil-do-estado-atualiza-as-condicoes-hidrologicas-para-os-proximos-dias-no-rs"
+     },
+     {
+      "ricerca": "ఈనాడు",
+      "paese": "IN",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "Naga Vamsi’s Super Fun With Abbavaram",
+      "url": "https://english.tupaki.com/entertainment/naga-vamsi-kiran-abbavaram-reality-visa-promotions-1521532"
+     },
+     {
+      "ricerca": "sam elliott",
+      "paese": "US",
+      "volume": 200,
+      "volume_testo": "200+",
+      "notizia": "Sam Elliott Voiced One Of TV's Most Beloved Safety Mascots",
+      "url": "https://www.tvline.com/2352079/sam-elliott-voice-tv-beloved-safety-mascot-smokey-bear/"
+     }
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,347 @@
+{
+ "data": "2026-12-28",
+ "generato": "2026-12-28T13:58:55.774964+00:00",
+ "aree": {
+  "Italia": {
+   "temi": [],
+   "fonti": {
+    "google_trends": [
+     {
+      "ricerca": "francesca fagnani",
+      "paese": "IT",
+      "volume": 2000,
+      "volume_testo": "2000+",
+      "notizia": "Belve 11 - Il meglio di Stefano De Martino a Belve - Video",
+      "url": "https://www.raiplay.it/video/2026/12/Il-meglio-di-Stefano-De-Martino-a-Belve---Belve-26122026-b3cfd7d2-60a0-4a7a-bdfa-c4674eb8348f.html"
+     },
+     {
+      "ricerca": "influenza",
+      "paese": "IT",
+      "volume": 1000,
+      "volume_testo": "1000+",
+      "notizia": "Più casi di Covid che influenza: perché fare il tampone anche con il raffreddore? Quali sono i sintomi? Domande e risposte",
+      "url": "https://www.corriere.it/cronache/26_dicembre_26/piu-covid-che-influenza-perche-fare-il-tampone-anche-con-il-raffreddore-1d5f494f-a2c1-43b5-9934-c97d9ab72xlk.shtml"
+     },
+     {
+      "ricerca": "federico dimarco",
+      "paese": "IT",
+      "volume": 1000,
+      "volume_testo": "1000+",
+      "notizia": "Inter, risentimento all'adduttore per Dimarco: ecco quali partite salta",
+      "url": "https://www.gazzetta.it/calcio/fantanews/strumenti-fantacalcio/indisponibili/28-12-2026/dimarco-infortunio-condizioni-e-tempi-di-recupero-del-difensore-dell-inter.shtml"
+     },
+     {
+      "ricerca": "famiglia reale britannica",
+      "paese": "IT",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "Antonio Caprarica e il 2026 dei Windsor: «Re Carlo è riuscito a meritare rispetto e affetto. Kate Middleton è doppiamente vincitrice. Harry e William nei prossimi anni non si stringeranno nemmeno più la mano»",
+      "url": "https://www.vanityfair.it/article/antonio-caprarica-2026-windsor-re-carlo-riuscito-meritare-rispetto-affetto-kate-middleton-harry-william-non-si-stringeranno-nemmeno-piu-mano"
+     },
+     {
+      "ricerca": "nucleo investigativo",
+      "paese": "IT",
+      "volume": 200,
+      "volume_testo": "200+",
+      "notizia": "Carabinieri, nuovi incarichi investigativi al Comando Provinciale",
+      "url": "https://www.rainews.it/tgr/lazio/articoli/2026/12/carabinieri-nuovi-incarichi-investigativi-al-comando-provinciale-65f2ee45-5f0f-40a6-a86e-051f9318005c.html"
+     },
+     {
+      "ricerca": "wall street",
+      "paese": "IT",
+      "volume": 200,
+      "volume_testo": "200+",
+      "notizia": "Profiting From Wild Swings in Asian Markets",
+      "url": "https://www.wsj.com/finance/stocks/profiting-from-wild-swings-in-asian-markets-c1af3109"
+     },
+     {
+      "ricerca": "vivaticket palermo",
+      "paese": "IT",
+      "volume": 200,
+      "volume_testo": "200+",
+      "notizia": "Capodanno 2027 a Palermo – “L’anno che verrà”: Nuove modalità di richiesta e rilascio dei pass riservati alle persone con disabilità – Città di Palermo",
+      "url": "https://www.comune.palermo.it/novita/capodanno-2027-a-palermo-lanno-che-verr-nuove-modalit-di-richiesta-e-rilascio-dei-pass-riservati-alle-persone-con-disabilit/"
+     },
+     {
+      "ricerca": "arrampicata",
+      "paese": "IT",
+      "volume": 200,
+      "volume_testo": "200+",
+      "notizia": "Palestra di arrampicata e passaggio di atleti dall’Asd Ragni al CAI Climbing, la posizione dei Ragni",
+      "url": "https://lecconotizie.com/sport/lecco-sport/palestra-di-arrampicata-e-passaggio-di-atleti-dallasd-ragni-al-cai-climbing-la-posizione-dei-ragni/"
+     },
+     {
+      "ricerca": "mandato",
+      "paese": "IT",
+      "volume": 200,
+      "volume_testo": "200+",
+      "notizia": "Sindaco Nizzi, 'Olbia punta su Università, grandi opere e viabilità'",
+      "url": "https://www.ansa.it/sardegna/notizie/2026/12/28/sindaco-nizzi-olbia-punta-su-universita-grandi-opere-e-viabilita_4a4a5281-e4f3-42ab-bf12-e5117729975e.html"
+     },
+     {
+      "ricerca": "val fogarè",
+      "paese": "IT",
+      "volume": 200,
+      "volume_testo": "200+",
+      "notizia": "Escursionista estone di 37 anni morta dopo caduta di 20 metri a Sedico",
+      "url": "https://www.rainews.it/articoli/2026/12/escursionista-estone-di-37-anni-morta-dopo-caduta-di-20-metri-a-sedico-65e62cf2-96f9-4a2d-a001-e6228d3bc3fe.html"
+     }
+    ]
+   }
+  },
+  "Europa": {
+   "temi": [],
+   "fonti": {
+    "google_trends": [
+     {
+      "ricerca": "arrest",
+      "paese": "GB",
+      "volume": 50000,
+      "volume_testo": "50000+",
+      "notizia": "Man arrested after police officer injured in Glasgow",
+      "url": "https://www.bbc.co.uk/news/articles/cmdxxn795gewo"
+     },
+     {
+      "ricerca": "manuel neuer",
+      "paese": "DE",
+      "volume": 5000,
+      "volume_testo": "5000+",
+      "notizia": "Foto aufgetaucht: Anika Neuer feiert Weihnachten nicht allein",
+      "url": "https://muenchen.t-online.de/region/muenchen/id_101594652/anika-neuer-ex-von-manuel-neuer-feiert-weihnachten-nicht-allein-muenchen.html"
+     },
+     {
+      "ricerca": "casa",
+      "paese": "ES",
+      "volume": 5000,
+      "volume_testo": "5000+",
+      "notizia": "Ocho casas de comidas imprescindibles para 2027",
+      "url": "https://elpais.com/gastronomia/2026-12-28/ocho-casas-de-comidas-donde-comer-de-maravilla-este-2027.html"
+     },
+     {
+      "ricerca": "la liga futures",
+      "paese": "ES",
+      "volume": 5000,
+      "volume_testo": "5000+",
+      "notizia": "LaLiga FC Futures, en directo: ¡el desenlace de la fase de grupos está que arde!",
+      "url": "https://as.com/futbol/videos/laliga-fc-futures-en-directo-el-desenlace-de-la-fase-de-grupos-esta-que-arde-f202612-v/"
+     },
+     {
+      "ricerca": "gianluigi donnarumma",
+      "paese": "DE",
+      "volume": 2000,
+      "volume_testo": "2000+",
+      "notizia": "Premier League: Gianluigi Donnarumma patzt erneut - Sport - SZ.de",
+      "url": "https://www.sueddeutsche.de/sport/premier-league-gianluigi-donnarumma-manchester-city-fehler-li.3601514"
+     },
+     {
+      "ricerca": "orage",
+      "paese": "FR",
+      "volume": 2000,
+      "volume_testo": "2000+",
+      "notizia": "Attention, ces départements sont menacés par les orages ce jeudi",
+      "url": "https://www.cnews.fr/france/2026-12-28/attention-ces-departements-sont-menaces-par-les-orages-ce-jeudi-1979830"
+     },
+     {
+      "ricerca": "shadow fleet",
+      "paese": "GB",
+      "volume": 2000,
+      "volume_testo": "2000+",
+      "notizia": "Russian shadow-fleet tankers loiter over critical cables",
+      "url": "https://www.telegraph.co.uk/news/2026/12/27/russian-shadow-fleet-tankers-loiter-over-critical-cables/"
+     },
+     {
+      "ricerca": "cathie wood",
+      "paese": "DE",
+      "volume": 1000,
+      "volume_testo": "1000+",
+      "notizia": "Cathie Wood was 57 and could have retired — instead she put $5 million of her savings into a new firm",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-57-could-retired-221000281.html"
+     },
+     {
+      "ricerca": "the legend of zelda ocarina of time",
+      "paese": "FR",
+      "volume": 1000,
+      "volume_testo": "1000+",
+      "notizia": "The Legend of Zelda: Echoes of Hyrule officially out now",
+      "url": "https://www.polygon.com/legend-zelda-echoes-hyrule-release-date-2027/"
+     },
+     {
+      "ricerca": "marc marquez",
+      "paese": "FR",
+      "volume": 1000,
+      "volume_testo": "1000+",
+      "notizia": "MotoGP, ce que le paddock nous a appris aujourd'hui : Rivola prépare le terrain, Marquez avertit Liberty Media et Crutchlow accable Aprilia",
+      "url": "https://www.paddock-gp.com/motogp-ce-que-le-paddock-nous-a-appris-aujourdhui-rivola-prepare-le-terrain-marquez-avertit-liberty-media-et-crutchlow-accable-aprilia/"
+     },
+     {
+      "ricerca": "fabrizio romano",
+      "paese": "GB",
+      "volume": 1000,
+      "volume_testo": "1000+",
+      "notizia": "Amad Diallo: Should Sunderland Bring Him Back to Wearside?",
+      "url": "https://rokerreport.sbnation.com/opinion/163492/amad-diallo-should-sunderland-bring-him-back-to-wearside"
+     },
+     {
+      "ricerca": "lindsey vonn",
+      "paese": "DE",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "CORRECTION Italy World Cup Alpine Skiing",
+      "url": "https://www.corsicanadailysun.com/sports/national_sports/correction-italy-world-cup-alpine-skiing/image_40f218c5-b8d1-5e10-ac34-5dadfa59eea4.html"
+     },
+     {
+      "ricerca": "mönchengladbach",
+      "paese": "DE",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "Borussia Mönchengladbach: Markus Aretz erklärt den Transfer-Plan",
+      "url": "https://www.bild.de/sport/fussball/borussia-moenchengladbach-markus-aretz-erklaert-den-transfer-plan-6b2e6a975a25007e0a36b1dd"
+     },
+     {
+      "ricerca": "john wayne",
+      "paese": "FR",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "78 Years Later, John Wayne's Best Western Still Beats 'The Searchers' and 'Rio Bravo'",
+      "url": "https://www.yahoo.com/entertainment/movies/articles/78-years-later-john-waynes-190016297.html"
+     },
+     {
+      "ricerca": "drew barrymore",
+      "paese": "FR",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "Drew Barrymore's $26 Art Set Lets You Easily Refresh Your Gallery Wall",
+      "url": "https://shopping.yahoo.com/home-garden/home-decor/articles/drew-barrymores-26-art-set-023000977.html"
+     }
+    ]
+   }
+  },
+  "Mondo": {
+   "temi": [],
+   "fonti": {
+    "google_trends": [
+     {
+      "ricerca": "bangladesh",
+      "paese": "BR",
+      "volume": 2000,
+      "volume_testo": "2000+",
+      "notizia": "Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
+      "url": "https://www.bbc.com/news/articles/cm755z9y31plo"
+     },
+     {
+      "ricerca": "gold price forecast 2027",
+      "paese": "IN",
+      "volume": 1000,
+      "volume_testo": "1000+",
+      "notizia": "Gold may rebound 40% to $5,000 in 2027 after sharp correction in 2026, say experts",
+      "url": "https://www.thehindubusinessline.com/markets/commodities/gold-may-rebound-40-to-5000-in-2027-after-sharp-correction-says-experts/article71861389.ece"
+     },
+     {
+      "ricerca": "শুভেন্দু অধিকারী",
+      "paese": "IN",
+      "volume": 1000,
+      "volume_testo": "1000+",
+      "notizia": "‘মা-দিদি-বোন-কন্যার উপর অত্যাচার হলে, আইন অনুযায়ী হাত খোলা আছে’, পুলিশের নিয়োগপত্র দিয়ে জানালেন মুখ্যমন্ত্রী",
+      "url": "https://www.thewall.in/west-bengal/cm-free-hand-women-safety-police-recruitment-training-push/tid/212973"
+     },
+     {
+      "ricerca": "न्यू झीलंड राष्ट्रीय क्रिकेट संघ",
+      "paese": "IN",
+      "volume": 1000,
+      "volume_testo": "1000+",
+      "notizia": "Steve Smith bombshell as MCG fear emerges",
+      "url": "https://www.news.com.au/sport/cricket/steve-smith-retirement-rumour-swirls-as-struggling-aussies-fuel-end-of-an-era-claim/news-story/f872412c7258cf292968943ebd5c4fdf"
+     },
+     {
+      "ricerca": "jeff ross",
+      "paese": "US",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "Exclusive | Comedian Jeff Ross got a life-changing surprise the day he also earned first Grammy nomination",
+      "url": "https://pagesix.com/2026/12/26/celebrity-news/comedian-jeff-ross-got-a-life-changing-surprise-the-day-he-also-earned-grammy-nomination/"
+     },
+     {
+      "ricerca": "us cuban airspace closure",
+      "paese": "US",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "U.S. closes Cuba airspace to commercial flights after attack",
+      "url": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html"
+     },
+     {
+      "ricerca": "salario minimo 2027",
+      "paese": "BR",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "Salário mínimo sobe para R$ 1.743 em 2027 e eleva piso do INSS e do seguro-desemprego",
+      "url": "https://istoedinheiro.com.br/salario-minimo-2027-valor-inss-bpc-mei"
+     },
+     {
+      "ricerca": "carta",
+      "paese": "BR",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "Estudante de MG encontra carta de mais de 30 anos endereçada ao PR, localiza destinatária e descobre história de amizade e divórcio",
+      "url": "https://g1.globo.com/pr/norte-noroeste/noticia/2026/12/28/estudante-de-mg-encontra-carta-de-mais-de-30-anos-enderecada-ao-pr-localiza-destinataria-e-descobre-historia-de-amizade-e-divorcio.ghtml"
+     },
+     {
+      "ricerca": "ரிஷபம்",
+      "paese": "IN",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "விருச்சிகம் - இன்றைய ராசி பலன் (27.12.2026)",
+      "url": "https://www.dinamani.com/astrology/daily-predictions/2026/Dec/26/daily-predictions-4450"
+     },
+     {
+      "ricerca": "camryn manheim",
+      "paese": "US",
+      "volume": 200,
+      "volume_testo": "200+",
+      "notizia": "Camryn Manheim Reveals 110-Pound Weight Loss via a GLP-1: ‘This Has Been a Miracle for Me’ (Exclusive)",
+      "url": "https://people.com/camryn-manheim-reveals-110-pound-weight-loss-with-glp1-12410124"
+     },
+     {
+      "ricerca": "emma raducanu",
+      "paese": "US",
+      "volume": 200,
+      "volume_testo": "200+",
+      "notizia": "Aussie great’s joke causes stir in tennis world",
+      "url": "https://www.news.com.au/sport/cricket/big-bash/former-aussie-odi-captain-aaron-finchs-joke-about-emma-raducanu-causes-stir-in-tennis-world/news-story/6c9b3afaa6ca2fc807f2fe8413433e77"
+     },
+     {
+      "ricerca": "secretary of state",
+      "paese": "US",
+      "volume": 200,
+      "volume_testo": "200+",
+      "notizia": "Pompeo: Overthrowing Cuban regime would ‘benefit’ US and Cuba",
+      "url": "https://thehill.com/policy/international/6303287-mike-pompeo-overthrowing-cuban-regime-enormous-benefit/"
+     },
+     {
+      "ricerca": "caleb williams trolls micah parsons",
+      "paese": "US",
+      "volume": 200,
+      "volume_testo": "200+",
+      "notizia": "Caleb Williams Trolls Packers with Grinch Joke After Bears' Christmas Day Rivalry Win",
+      "url": "https://bleacherreport.com/articles/25549253-caleb-williams-trolls-packers-grinch-joke-after-bears-christmas-day-rivalry-win"
+     },
+     {
+      "ricerca": "dale earnhardt",
+      "paese": "US",
+      "volume": 200,
+      "volume_testo": "200+",
+      "notizia": "NASCAR driver who helped Dale Earnhardt get his start dies at 93. Here’s the latest",
+      "url": "https://www.pennlive.com/sports/2026/12/nascar-driver-who-helped-dale-earnhardt-get-his-start-dies-at-93-heres-the-latest.html"
+     },
+     {
+      "ricerca": "oscar piastri future f1 rumors",
+      "paese": "US",
+      "volume": 200,
+      "volume_testo": "200+",
+      "notizia": "Oscar Piastri backed for surprising F1 team switch after 2027 season",
+      "url": "https://racingnews365.com/oscar-piastri-backed-for-surprising-f1-team-switch-after-2027-season"
+     }
+    ]
+   }
+  }
+ }
+}

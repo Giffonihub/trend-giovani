@@ -1,0 +1,347 @@
+{
+ "data": "2026-12-31",
+ "generato": "2026-12-31T12:55:15.859440+00:00",
+ "aree": {
+  "Italia": {
+   "temi": [],
+   "fonti": {
+    "google_trends": [
+     {
+      "ricerca": "rave party bologna",
+      "paese": "IT",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "Tensioni a Bologna durante lo sgombero di un rave party",
+      "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/31/tensioni-a-bologna-durante-lo-sgombero-di-un-rave-party_5f988b57-f5fc-459e-94e4-50f591aa22d5.html"
+     },
+     {
+      "ricerca": "acf fiorentina",
+      "paese": "IT",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "Vanoli, messaggio a Mastantuono: \"Nessuno è al di sopra della Fiorentina\"",
+      "url": "https://sport.sky.it/calcio/serie-a/2026/12/30/vanoli-fiorentina-lazio-mastantuono-video"
+     },
+     {
+      "ricerca": "sentiero",
+      "paese": "IT",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "Vandalismo sul sentiero. Abbattuto il segnavia: è la quarta volta in un anno. Il Cai: \"Vogliamo capire. L'autore si faccia avanti. Presentate due denunce\"",
+      "url": "https://www.ildolomiti.it/cronaca/2026/vandalismo-sul-sentiero-abbattuto-il-segnavia-e-la-quarta-volta-in-un-anno-il-cai-vogliamo-capire-lautore-si-faccia-avanti-presentate-due-denunce"
+     },
+     {
+      "ricerca": "'ndrangheta",
+      "paese": "IT",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "’Ndrangheta, le vacanze di Natale in Calabria tra false fatture e soldi sottovuoto. «'Nduja e pane duro, vi scialate stasera»",
+      "url": "https://www.corrieredellacalabria.it/2026/12/30/ndrangheta-vacanze-natale-calabria-false-fatture-soldi-sottovuoto-nduja/"
+     },
+     {
+      "ricerca": "mattarella",
+      "paese": "IT",
+      "volume": 200,
+      "volume_testo": "200+",
+      "notizia": "I «fuori onda» di Mattarella",
+      "url": "https://www.corriere.it/frammenti-ferruccio-de-bortoli/26_dicembre_31/i-fuori-onda-di-mattarella-7135ba17-727b-46d2-adeb-ab9185c9dxlk.shtml"
+     },
+     {
+      "ricerca": "kim jong-un",
+      "paese": "IT",
+      "volume": 200,
+      "volume_testo": "200+",
+      "notizia": "Key points from North Korean leader Kim Jong Un’s year-end policy speech",
+      "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/30/key-points-from-north-korean-leader-kim-jong-un-s-year-end-policy-speech"
+     },
+     {
+      "ricerca": "associazione calcio reggiana 1919",
+      "paese": "IT",
+      "volume": 200,
+      "volume_testo": "200+",
+      "notizia": "Reggiana, saltata la cessione del club. Futre srl: “Mancano elementi essenziali”",
+      "url": "https://www.24emilia.com/reggiana-saltata-cessione-club-futre-mancano-elementi-essenziali/"
+     },
+     {
+      "ricerca": "francesco rocca",
+      "paese": "IT",
+      "volume": 200,
+      "volume_testo": "200+",
+      "notizia": "Romanisti infuriati e vendetta di Lotito: guai per Rocca, il governatore-ultrà",
+      "url": "https://www.ilfoglio.it/politica/2026/12/31/news/romanisti-infuriati-e-vendetta-di-lotito-guai-per-rocca-il-governatore-ultra--418075"
+     },
+     {
+      "ricerca": "nuova zelanda",
+      "paese": "IT",
+      "volume": 100,
+      "volume_testo": "100+",
+      "notizia": "Capodanno 2027, festeggiamenti e celebrazioni nel mondo. FOTO",
+      "url": "https://tg24.sky.it/mondo/2026/12/31/capodanno-2027-festeggiamenti-mondo-foto"
+     },
+     {
+      "ricerca": "united cup 2027",
+      "paese": "IT",
+      "volume": 100,
+      "volume_testo": "100+",
+      "notizia": "Shelton, Fils, Cobolli among ATP stars to watch at United Cup: Scouting Report",
+      "url": "https://www.atptour.com/en/news/united-cup-2027-scouting-report"
+     }
+    ]
+   }
+  },
+  "Europa": {
+   "temi": [],
+   "fonti": {
+    "google_trends": [
+     {
+      "ricerca": "bild",
+      "paese": "DE",
+      "volume": 10000,
+      "volume_testo": "10000+",
+      "notizia": "Silvester 2026: Pyro bremst Tram-Fahrer aus: „Habt ihr einen Dachschaden?“",
+      "url": "https://www.bild.de/news/inland/silvester-2026-pyro-bremst-tram-fahrer-aus-habt-ihr-einen-dachschaden-6b350c6da11b8fcd3184f2e5"
+     },
+     {
+      "ricerca": "línea de alta velocidad madrid-sevilla",
+      "paese": "ES",
+      "volume": 5000,
+      "volume_testo": "5000+",
+      "notizia": "El detalle de Iryo con los pasajeros tras recuperar la conexión ferroviaria entre Madrid y Sevilla - Libre Mercado",
+      "url": "https://www.libertaddigital.com/libremercado/negocios/2026-12-18/el-detalle-de-iryo-con-los-pasajeros-tras-recuperar-la-conexion-ferroviaria-entre-madrid-y-sevilla-7507461/"
+     },
+     {
+      "ricerca": "skigebiet",
+      "paese": "DE",
+      "volume": 2000,
+      "volume_testo": "2000+",
+      "notizia": "Rekord für Skitickets in Altjahreswoche: 139 Franken für einen Tag",
+      "url": "https://www.srf.ch/news/wirtschaft/altjahrswoche-am-teuersten-139-franken-fuer-einen-tag-neuer-rekord-fuer-skitickets"
+     },
+     {
+      "ricerca": "johann lafer",
+      "paese": "DE",
+      "volume": 2000,
+      "volume_testo": "2000+",
+      "notizia": "„Meine Gesundheit ist für mich im Moment nicht das Wichtigste“ – Johann Lafer über Geldsorgen",
+      "url": "https://www.welt.de/vermischtes/article6b313a0ca11b8fcd3184aca6/johann-lafer-ueber-krebs-und-geldsorgen-meine-gesundheit-ist-fuer-mich-im-moment-nicht-das-wichtigste.html"
+     },
+     {
+      "ricerca": "permis de conduire",
+      "paese": "FR",
+      "volume": 2000,
+      "volume_testo": "2000+",
+      "notizia": "Le permis B permet désormais de conduire des véhicules plus lourds",
+      "url": "https://www.20minutes.fr/auto/4272909-20261231-depuis-mercredi-autorise-conduire-nouveaux-vehicules-permis-b"
+     },
+     {
+      "ricerca": "fraude",
+      "paese": "FR",
+      "volume": 2000,
+      "volume_testo": "2000+",
+      "notizia": "La loi anti-fraude concernant les allocations chômage entre en vigueur",
+      "url": "https://www.franceinfo.fr/economie/emploi/chomage/la-loi-anti-fraude-concernant-les-allocations-chomage-entre-en-vigueur_8350577.html"
+     },
+     {
+      "ricerca": "rocío jurado",
+      "paese": "ES",
+      "volume": 2000,
+      "volume_testo": "2000+",
+      "notizia": "Rocio Carrasco (49 años): \"Yo no me llamo Jurado y soy de familia elegida. A mi la familia impuesta por sangre no me gusta. No me gusta que me imponga nadie nada\"",
+      "url": "https://www.elperiodico.com/cuore/famosos/2026/12/29/rocio-carrasco-madre-familia-jurado-137847583"
+     },
+     {
+      "ricerca": "sat.1-frühstücksfernsehen",
+      "paese": "DE",
+      "volume": 1000,
+      "volume_testo": "1000+",
+      "notizia": "Marlene Lufen & Co. feiern tränenreichen Abschied im „SAT.1 Frühstücksfernsehen“",
+      "url": "https://www.bunte.de/entertainment/marlene-lufen-co-feiern-traenenreichen-abschied-im-sat-1-fruehstuecksfernsehen_18fbe816-bc86-40b7-80b6-3b4084513c94.html"
+     },
+     {
+      "ricerca": "fécamp",
+      "paese": "FR",
+      "volume": 1000,
+      "volume_testo": "1000+",
+      "notizia": "[Photos] Sécurité. Une mini-tornade fait des dégâts dans une petite commune du Pays de Caux",
+      "url": "https://www.tendanceouest.com/actualite-445396-photos-securite-une-mini-tornade-fait-des-degats-dans-une-petite-commune-du-pays-de-caux"
+     },
+     {
+      "ricerca": "les 12 coups de midi les 12 coups de midi",
+      "paese": "FR",
+      "volume": 1000,
+      "volume_testo": "1000+",
+      "notizia": "",
+      "url": ""
+     },
+     {
+      "ricerca": "max dowman",
+      "paese": "GB",
+      "volume": 1000,
+      "volume_testo": "1000+",
+      "notizia": "Arsenal news: Max Dowman signs first professional contract with Gunners",
+      "url": "https://www.bbc.co.uk/sport/football/articles/crq55z5j50vjo"
+     },
+     {
+      "ricerca": "sovereign trust guernsey pilot payout",
+      "paese": "GB",
+      "volume": 1000,
+      "volume_testo": "1000+",
+      "notizia": "Ex-pilot calls for apology after $15m judgement",
+      "url": "https://www.bbc.co.uk/news/articles/c5vggwgzr2v1o"
+     },
+     {
+      "ricerca": "sauerlach",
+      "paese": "DE",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "Tödlicher Unfall: Fußgängerin wird von Bus überfahren und stirbt",
+      "url": "https://www.zeit.de/news/2026-12/31/fussgaengerin-wird-von-bus-ueberfahren-und-stirbt"
+     },
+     {
+      "ricerca": "alba berlin – rostock",
+      "paese": "DE",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "Top-Spiel Alba gegen Rostock: HIER den Silvester-Kracher in der BBL live sehen!",
+      "url": "https://www.bild.de/sport/mehr-sport/top-spiel-alba-gegen-rostock-hier-den-silvester-kracher-in-der-bbl-live-sehen-6b3618275a25007e0a372667"
+     },
+     {
+      "ricerca": "jörg pilawa",
+      "paese": "DE",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "„Deal or no Deal“: Gastwirt aus Kelbra gewinnt 8.160 Euro bei TV-Show",
+      "url": "https://www.mz.de/lokal/sangerhausen/tv-show-geldgewinn-traumurlaub-4381472"
+     }
+    ]
+   }
+  },
+  "Mondo": {
+   "temi": [],
+   "fonti": {
+    "google_trends": [
+     {
+      "ricerca": "supermarket chain",
+      "paese": "US",
+      "volume": 5000,
+      "volume_testo": "5000+",
+      "notizia": "Woolworths: Australian supermarket giant announces A$1bn losses after cyber-attack",
+      "url": "https://www.bbc.com/news/articles/cm933gg8dwl2o"
+     },
+     {
+      "ricerca": "ryan seacrest",
+      "paese": "US",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "Ryan Seacrest Shares the Late Dick Clark’s ‘Really Good’ Advice for Hosting New Year’s Rockin’ Eve (Exclusive)",
+      "url": "https://people.com/ryan-seacrest-shares-dick-clark-advice-for-hosting-new-years-rockin-eve-exclusive-12428301"
+     },
+     {
+      "ricerca": "plane crashed",
+      "paese": "US",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "Dramatic video shows military plane slamming into buildings near Ecuador airport",
+      "url": "https://www.foxnews.com/world/dramatic-video-shows-military-plane-slamming-buildings-near-ecuador-airport"
+     },
+     {
+      "ricerca": "al-ettifaq x al feiha",
+      "paese": "BR",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "No winter signings: Papas puts Al-Ettifaq to a tough test",
+      "url": "https://www.goal.com/en-za/news/no-winter-signings-papas-puts-al-ettifaq-to-a-tough-test/bltc8c56c323afa364f"
+     },
+     {
+      "ricerca": "nova zelandia",
+      "paese": "BR",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "Já é 2027 na Nova Zelândia: Oceania comemora a chegada do Ano Novo",
+      "url": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/31/ja-e-2027-na-oceania-kiribati-e-primeira-nacao-a-receber-o-ano-novo.ghtm"
+     },
+     {
+      "ricerca": "কর্মকর্তা",
+      "paese": "IN",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "সরকারি চাকরিজীবীদের রাজনীতিতে নিষেধাজ্ঞা, পক্ষে-বিপক্ষে স্ট্যাটাস দিলেও ব্যবস্থা",
+      "url": "https://thedailycampus.com/government/289927"
+     },
+     {
+      "ricerca": "dylan dreyer",
+      "paese": "US",
+      "volume": 200,
+      "volume_testo": "200+",
+      "notizia": "Dylan Dreyer on How Her Mom Helps Her Raise Her 3 Boys",
+      "url": "https://www.today.com/video/dylan-dreyer-on-raising-her-3-boys-with-help-from-her-mother-276028997647"
+     },
+     {
+      "ricerca": "wcco staff departures",
+      "paese": "US",
+      "volume": 200,
+      "volume_testo": "200+",
+      "notizia": "Meteorologist Mike Augustyniak reveals next move after leaving WCCO",
+      "url": "https://bringmethenews.com/minnesota-lifestyle/meteorologist-mike-augustyniak-reveals-next-move-after-leaving-wcco"
+     },
+     {
+      "ricerca": "togo",
+      "paese": "US",
+      "volume": 200,
+      "volume_testo": "200+",
+      "notizia": "Togo : quatre plateformes agroalimentaires et des équipements pastoraux annoncés dans le Nord",
+      "url": "https://www.togofirst.com/fr/agro/3112-21067-togo-quatre-plateformes-agroalimentaires-et-des-equipements-pastoraux-annonces-dans-le-nord"
+     },
+     {
+      "ricerca": "power ball",
+      "paese": "US",
+      "volume": 200,
+      "volume_testo": "200+",
+      "notizia": "Powerball winning numbers, results for Wednesday, Dec. 30, 2026",
+      "url": "https://www.freep.com/story/news/lottery/2026/12/30/powerball-numbers-wednesday-december-30-2026-results/92992513007/"
+     },
+     {
+      "ricerca": "kaio césar",
+      "paese": "BR",
+      "volume": 200,
+      "volume_testo": "200+",
+      "notizia": "Vasco pode assinar com queridinho da torcida do Corinthians",
+      "url": "https://www.terra.com.br/esportes/vasco/vasco-pode-assinar-com-queridinho-da-torcida-do-corinthians,5dfd83c62ca36f28a29d708dec3fd3167a7cn66s.html"
+     },
+     {
+      "ricerca": "rei da america 2026",
+      "paese": "BR",
+      "volume": 200,
+      "volume_testo": "200+",
+      "notizia": "Paredes supera Messi e dupla do Palmeiras e é eleito Rei da América; veja lista",
+      "url": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/31/paredes-supera-messi-e-dupla-do-palmeiras-e-e-eleito-rei-da-america-veja-lista.ghtml"
+     },
+     {
+      "ricerca": "ಕರ್ನಾಟಕ ಪೊಲೀಸ್",
+      "paese": "IN",
+      "volume": 200,
+      "volume_testo": "200+",
+      "notizia": "",
+      "url": ""
+     },
+     {
+      "ricerca": "al-ettifaq vs al-fayha",
+      "paese": "IN",
+      "volume": 200,
+      "volume_testo": "200+",
+      "notizia": "Al-Ettifaq lose Duda for clash against Al-Fayha in… | Yalla Shoot",
+      "url": "https://www.ysscores.com/en/news/14138575/al-ettifaq-lose-duda-for-clash-against-al-fayha-in-saudi-pro-league"
+     },
+     {
+      "ricerca": "नीतू सिंह",
+      "paese": "IN",
+      "volume": 200,
+      "volume_testo": "200+",
+      "notizia": "नीतू कपूर के समर्थन में उतरे अनूप जलोटा, पाकिस्तानी कलाकारों संग कॉन्सर्ट में पहुंचने पर हुआ था विवाद",
+      "url": "https://www.indiatv.in/entertainment/bollywood/anup-jalota-defends-neetu-kapoor-amid-backlash-over-attending-rahat-fateh-ali-khan-dubai-concert-with-pakistani-celebs-2026-12-31-1262467"
+     }
+    ]
+   }
+  }
+ }
+}

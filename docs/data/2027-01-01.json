@@ -1,0 +1,347 @@
+{
+ "data": "2027-01-01",
+ "generato": "2027-01-01T13:28:26.062902+00:00",
+ "aree": {
+  "Italia": {
+   "temi": [],
+   "fonti": {
+    "google_trends": [
+     {
+      "ricerca": "george clooney",
+      "paese": "IT",
+      "volume": 2000,
+      "volume_testo": "2000+",
+      "notizia": "George Clooney Reportedly Stressed Out As Amal’s Demanding New Job Pulls Couple Apart: ‘Marriage Could Really Suffer’",
+      "url": "https://www.yahoo.com/entertainment/celebrity/articles/george-clooney-reportedly-stressed-amal-150000407.html"
+     },
+     {
+      "ricerca": "ciclone",
+      "paese": "IT",
+      "volume": 2000,
+      "volume_testo": "2000+",
+      "notizia": "Avviso meteo: ciclone in formazione nel weekend. Porterà pioggia, vento forte e neve a quote basse.",
+      "url": "https://www.3bmeteo.com/giornale-meteo/avviso-meteo-ciclone-formazione-weekend-portera-pioggia-vento-forte-neve-quote-basse--1000166657"
+     },
+     {
+      "ricerca": "andrea canepa",
+      "paese": "IT",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "Il 2027 si apre in tragedia: schianto alla Foce, morto il motociclista Andrea Canepa",
+      "url": "https://www.genovatoday.it/cronaca/incidente-stradale/andrea-canepa-morto-motociclista-schianto-auto-moto-foce.html"
+     },
+     {
+      "ricerca": "proverbio",
+      "paese": "IT",
+      "volume": 200,
+      "volume_testo": "200+",
+      "notizia": "Calendario: venerdì 1° gennaio",
+      "url": "https://www.qdpnews.it/rubriche/ricorrenze/calendario-venerdi-1-gennaio/"
+     },
+     {
+      "ricerca": "cortina d'ampezzo",
+      "paese": "IT",
+      "volume": 200,
+      "volume_testo": "200+",
+      "notizia": "Parcheggi a Cortina d'Ampezzo, auto bloccate sul ghiaccio in via dello Stadio. «Vengono i pompieri a trainare le auto»",
+      "url": "https://www.ilgazzettino.it/nordest/belluno/cortina_caos_traffico_parcheggi_ghiaccio_turisti_cabinovia_apollonio_socrepes-9980308.html"
+     },
+     {
+      "ricerca": "millwall - wolverhampton",
+      "paese": "IT",
+      "volume": 200,
+      "volume_testo": "200+",
+      "notizia": "Championship: 12 games starting with Wolves' lunchtime trip to Millwall",
+      "url": "https://www.bbc.com/sport/football/live/cqvg2ye4ydx4t"
+     },
+     {
+      "ricerca": "vitinha",
+      "paese": "IT",
+      "volume": 200,
+      "volume_testo": "200+",
+      "notizia": "Genoa, addio a Vitinha: destinazione Cagliari. Terracciano idea per la difesa. L’alternativa è Martinez Quarta",
+      "url": "https://www.primocanale.it/sport/75311-genoa-calcio-mercato-vitinha-terracciano-martinez-quarta.html"
+     },
+     {
+      "ricerca": "joel zwarts",
+      "paese": "IT",
+      "volume": 200,
+      "volume_testo": "200+",
+      "notizia": "Parma, c'è Zwarts per l'attacco",
+      "url": "https://www.parmatoday.it/sport/parma-zwarts-calciomercato-cska-sofia.html"
+     },
+     {
+      "ricerca": "bellanova",
+      "paese": "IT",
+      "volume": 200,
+      "volume_testo": "200+",
+      "notizia": "Bellanova esclusivo: \"Io terzino? Vi spiego. Un sogno diventare papà. E quella finale di Champions con l'Inter...\"",
+      "url": "https://mediasetinfinity.mediaset.it/video/sportmediaset/bellanova-esclusivo-io-terzino-vi-spiego-un-sogno-diventare-papa-e-quella-finale-di-champions-con-linter_FD00000000559616"
+     },
+     {
+      "ricerca": "biathlon",
+      "paese": "IT",
+      "volume": 200,
+      "volume_testo": "200+",
+      "notizia": "Biathlon: Samuela Comola, Martina Trabucchi e Didier Bionaz in Coppa del Mondo a Pokljuka",
+      "url": "https://www.gazzettamatin.com/2026/12/31/comola-trabucchi-bionaz-pokljuka/"
+     }
+    ]
+   }
+  },
+  "Europa": {
+   "temi": [],
+   "fonti": {
+    "google_trends": [
+     {
+      "ricerca": "programme tv",
+      "paese": "FR",
+      "volume": 20000,
+      "volume_testo": "20000+",
+      "notizia": "Star Academy 2026 - Quotidienne 80 du 30 décembre 2026",
+      "url": "https://www.tf1.fr/tf1/star-academy/videos/star-academy-2026-quotidienne-80-du-30-decembre-2026_ep-20261211-3545.html"
+     },
+     {
+      "ricerca": "ukraine",
+      "paese": "FR",
+      "volume": 10000,
+      "volume_testo": "10000+",
+      "notizia": "EN DIRECT, guerre en Ukraine : des attaques de drones et des bombardements malgré la trêve du Nouvel An instaurée avec la Russie",
+      "url": "https://www.lemonde.fr/international/live/2027/01/01/en-direct-guerre-en-ukraine-des-attaques-de-drones-et-des-bombardements-malgre-la-treve-du-nouvel-an-instauree-avec-la-russie_6825724_3210.html"
+     },
+     {
+      "ricerca": "biathlon",
+      "paese": "DE",
+      "volume": 2000,
+      "volume_testo": "2000+",
+      "notizia": "Kurzfristige Renn-Änderung: Deutsche Biathleten hoffen",
+      "url": "https://www.sport1.de/news/wintersport/biathlon/2027/01/biathlon-rennen-in-pokljuka-verschoben-dsv-hofft-auf-fairere-bedingungen"
+     },
+     {
+      "ricerca": "primitiva jueves 31 diciembre 2026",
+      "paese": "ES",
+      "volume": 2000,
+      "volume_testo": "2000+",
+      "notizia": "Bonoloto today, Friday 1 January 2027: check the result of the first draw of the year",
+      "url": "https://www.democrata.es/en/draws-and-lotteries-today-results-from-once-bonoloto-primitiva-and-national-lottery/bonoloto-today-friday-1-january-2027-check-the-result-of-the-first-draw-of-the-year/"
+     },
+     {
+      "ricerca": "rundfunkbeitrag",
+      "paese": "DE",
+      "volume": 1000,
+      "volume_testo": "1000+",
+      "notizia": "Frau stoppt Vollstreckung wegen offener Rundfunkbeiträge – NDR kann Mahnung nicht nachweisen",
+      "url": "https://www.buergergeld.org/news/frau-stoppt-vollstreckung-wegen-offener-rundfunkbeitraege-ndr-kann-mahnung-nicht-nachweisen/"
+     },
+     {
+      "ricerca": "alan soutar",
+      "paese": "DE",
+      "volume": 1000,
+      "volume_testo": "1000+",
+      "notizia": "PDC world darts quarter-finals: Soutar v Joyce, Anderson v Smith, and more – live",
+      "url": "https://www.theguardian.com/sport/live/2027/jan/01/pdc-world-darts-quarter-finals-live-luke-littler-gary-anderson-ross-smith-luke-humphries"
+     },
+     {
+      "ricerca": "film",
+      "paese": "FR",
+      "volume": 1000,
+      "volume_testo": "1000+",
+      "notizia": "The Best Movies of 2026, According to Times Readers: ‘Club Kid,’ ‘Michael’ and More",
+      "url": "https://www.nytimes.com/2026/12/31/movies/2026-best-movies-readers-you-can-see-everything-michael.html"
+     },
+     {
+      "ricerca": "flechette championnat du monde",
+      "paese": "FR",
+      "volume": 1000,
+      "volume_testo": "1000+",
+      "notizia": "A quelle heure et sur quelle chaîne voir Luke Littler en quarts de finale du Championnat du monde de Fléchettes ?",
+      "url": "https://www.lequipe.fr/Flechettes/Actualites/A-quelle-heure-et-sur-quelle-chaine-voir-luke-littler-en-quarts-de-finale-du-championnat-du-monde-de-flechettes/1753867"
+     },
+     {
+      "ricerca": "marc márquez",
+      "paese": "ES",
+      "volume": 1000,
+      "volume_testo": "1000+",
+      "notizia": "F1 and MotoGP share eight race weekends in 2027 but only two have starts just an hour apart",
+      "url": "https://grandepremio.com/en/motogp/f1-and-motogp-share-eight-race-weekends-in-2027-but-only-two-have-starts-just-an-hour-apart/"
+     },
+     {
+      "ricerca": "toni kroos",
+      "paese": "ES",
+      "volume": 1000,
+      "volume_testo": "1000+",
+      "notizia": "Icon League: Toni Kroos Exits After Sale as the League Is Scaled Back",
+      "url": "https://www.trendingtopics.eu/icon-league-toni-kroos-exit-sale/"
+     },
+     {
+      "ricerca": "katy karrenbauer",
+      "paese": "DE",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "Ganz nebenbei 64 geworden: Fans lassen Katy Karrenbauer hochleben",
+      "url": "https://www.rtl.de/unterhaltung/stars/ganz-nebenbei-64-geworden-fans-lassen-katy-karrenbauer-hochleben-id31693200.html"
+     },
+     {
+      "ricerca": "hacker",
+      "paese": "DE",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "Meinung: News des Tages: Plötzlich ist Google auf der Suche",
+      "url": "https://www.spiegel.de/politik/deutschland/news-des-tages-hacker-angriff-auf-google-boris-pistorius-preise-fuer-sprit-und-bahntickets-a-cbe034e7-68b8-47bf-b46a-4e09e67f0acc"
+     },
+     {
+      "ricerca": "professional fighters league",
+      "paese": "FR",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "MVP announces cuts as it is ‘reshaping the PFL roster’; heavyweight champion Sergei Bilostenniy let go",
+      "url": "https://www.mmafighting.com/mvp-mma/528933/mvp-announces-cuts-as-it-is-reshaping-the-pfl-roster-heavyweight-champion-sergei-bilostenniy-let-go"
+     },
+     {
+      "ricerca": "taïwan",
+      "paese": "FR",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "Après Cuba, Taïwan ? Et si Xi Jinping se retrouvait à la Maison-Blanche…",
+      "url": "https://www.nouvelobs.com/monde/20261231.OBS344831/apres-cuba-taiwan-et-si-xi-jinping-se-retrouvait-a-la-maison-blanche.html"
+     },
+     {
+      "ricerca": "vicente vallés",
+      "paese": "ES",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "Ángeles Blanco, 54 años, sobre sus Navidades junto a Vicente Vallés y su hijo: «Llevamos más de una década pasándolas en Canarias. Con lo cual, la novedad sería quedarnos en Madrid»",
+      "url": "https://www.abc.es/gente/angeles-blanco-anos-sobre-navidades-junto-vicente-20261229104421-nt.html"
+     }
+    ]
+   }
+  },
+  "Mondo": {
+   "temi": [],
+   "fonti": {
+    "google_trends": [
+     {
+      "ricerca": "sambad lottery",
+      "paese": "IN",
+      "volume": 5000,
+      "volume_testo": "5000+",
+      "notizia": "Nagaland State Lottery Dear Victory Friday Result Today 1 PM: Who Won Rs 1 Crore Jackpot? Full Winners List Here",
+      "url": "https://newsable.asianetnews.com/india/nagaland-state-lottery-dear-victory-friday-result-today-1-pm-who-won-rs-1-crore-jackpot-full-winners-list-here-articleshow-g8yshzi"
+     },
+     {
+      "ricerca": "imposto split payment",
+      "paese": "BR",
+      "volume": 2000,
+      "volume_testo": "2000+",
+      "notizia": "Comunicado Conjunto RFB/CGIBS — Receita Federal",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-conjunto-rfb-cgibs"
+     },
+     {
+      "ricerca": "afc playoff picture entering week 17",
+      "paese": "US",
+      "volume": 1000,
+      "volume_testo": "1000+",
+      "notizia": "NFL Week 17 playoff picture: Clinching scenarios for postseason spots, divisions",
+      "url": "https://www.espn.com/nfl/story/_/id/50910070/nfl-playoff-picture-2026-clinching-scenarios-week-17"
+     },
+     {
+      "ricerca": "neom x al-ahli saudi",
+      "paese": "BR",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "Desfalques inesperados complicam os planos do Al-Ahli antes do duelo contra o Neom",
+      "url": "https://www.goal.com/br/not%C3%ADcias/desfalques-inesperados-complicam-os-planos-do-al-ahli-antes-do-duelo-contra-o-neom/bltb4fbdaba61b1d027"
+     },
+     {
+      "ricerca": "minissérie",
+      "paese": "BR",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "Antártida | Filme com Marina Ruy Barbosa chega à Globo como minissérie, com cenas inéditas",
+      "url": "https://www.omelete.com.br/series-tv/antartida-marina-ruy-barbosa-anuncio-minisserie-globo-cenas-ineditas"
+     },
+     {
+      "ricerca": "mercado",
+      "paese": "BR",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "Bitcoin (BTC) caiu quase 50%, mas estas 5 criptomoedas subiram até 156% em 2026; veja as campeãs do ano",
+      "url": "https://www.moneytimes.com.br/bitcoin-btc-caiu-quase-50-mas-estas-5-criptomoedas-subiram-ate-156-em-2026-veja-as-campeas-do-ano-rens/"
+     },
+     {
+      "ricerca": "కిరణ్ అబ్బవరం",
+      "paese": "IN",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "Kiran Abbavaram: కిరణ్‌ అబ్బవరం అలా మాట్లాడటం సరికాదు: ఎన్వీ ప్రసాద్‌",
+      "url": "https://www.eenadu.net/telugu-news/movies/it-is-not-right-for-kiran-abbavaram-to-speak-like-that/0299/127000082"
+     },
+     {
+      "ricerca": "expected da from january 2027",
+      "paese": "IN",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "Dearness allowance: AICPI-IW rises 0.8 points to 157.5 in November; how much can DA increase from January 1, 2027?",
+      "url": "https://upstox.com/news/personal-finance/latest-updates/dearness-allowance-aicpi-iw-rises-0-8-points-to-157-5-in-november-how-much-can-da-increase-from-january-1-2027/article-205931/"
+     },
+     {
+      "ricerca": "british royal family 2027 challenges",
+      "paese": "US",
+      "volume": 200,
+      "volume_testo": "200+",
+      "notizia": "What It Means for the Royal Family That Princess Diana’s Story Will Take Center Stage in 2027",
+      "url": "https://www.yahoo.com/entertainment/celebrity/royals/articles/means-royal-family-princess-diana-120000578.html"
+     },
+     {
+      "ricerca": "brandon gill",
+      "paese": "US",
+      "volume": 200,
+      "volume_testo": "200+",
+      "notizia": "Firebrands, newcomers, and dark horses: Political rising stars in both parties to watch heading into 2027",
+      "url": "https://www.foxnews.com/politics/firebrands-newcomers-dark-horses-political-rising-stars-both-parties-watch-heading-2027"
+     },
+     {
+      "ricerca": "nvidia stock outlook end 2027",
+      "paese": "US",
+      "volume": 200,
+      "volume_testo": "200+",
+      "notizia": "Prediction: A $10,000 Investment in Nvidia on the First Trading Day of 2027 Will Be Worth This Much by Year's End",
+      "url": "https://www.fool.com/investing/2026/12/31/prediction-a-usd10-000-investment-in-nvidia-on-the-first-trading-day-of-2027-will-be-worth-this-much-by-year-s-end/"
+     },
+     {
+      "ricerca": "beto carrero",
+      "paese": "BR",
+      "volume": 200,
+      "volume_testo": "200+",
+      "notizia": "Travessia pelo Guaíba, Beto Carrero e outras atrações com desconto do Clube do Assinante",
+      "url": "https://gauchazh.clicrbs.com.br/cultura-e-lazer/agenda-cultural/noticia/2027/01/travessia-pelo-guaiba-beto-carrero-e-outras-atracoes-com-desconto-do-clube-do-assinante-cmycv2r3l01ce015rgzcvrr7v.html"
+     },
+     {
+      "ricerca": "míssil",
+      "paese": "BR",
+      "volume": 200,
+      "volume_testo": "200+",
+      "notizia": "O que os chips de um míssil russo derrubado na Finlândia podem revelar sobre a tese de falha técnica",
+      "url": "https://www.gazetadopovo.com.br/mundo/o-que-os-chips-de-um-missil-russo-derrubado-na-finlandia-podem-revelar-sobre-a-tese-de-falha-tecnica/"
+     },
+     {
+      "ricerca": "sunil bharti mittal",
+      "paese": "IN",
+      "volume": 200,
+      "volume_testo": "200+",
+      "notizia": "Inside Airtel founder Sunil Mittal’s son’s stunning wedding in Bhutan: Traditional rituals to dreamy outfits | Fashion Trends",
+      "url": "https://www.hindustantimes.com/lifestyle/fashion/inside-airtel-founder-sunil-mittal-s-son-s-stunning-wedding-in-bhutan-traditional-rituals-to-dreamy-outfits-101798434505362.html"
+     },
+     {
+      "ricerca": "championship",
+      "paese": "IN",
+      "volume": 200,
+      "volume_testo": "200+",
+      "notizia": "Steve Sarkisian Belives Texas Has Become a Championship Program",
+      "url": "https://sports.yahoo.com/college-football/articles/steve-sarkisian-belives-texas-become-203001898.html"
+     }
+    ]
+   }
+  }
+ }
+}

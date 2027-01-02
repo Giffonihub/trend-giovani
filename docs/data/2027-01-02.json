@@ -1,0 +1,347 @@
+{
+ "data": "2027-01-02",
+ "generato": "2027-01-02T11:59:24.782678+00:00",
+ "aree": {
+  "Italia": {
+   "temi": [],
+   "fonti": {
+    "google_trends": [
+     {
+      "ricerca": "cagliari - genoa",
+      "paese": "IT",
+      "volume": 20000,
+      "volume_testo": "20000+",
+      "notizia": "Cagliari-Genoa, le probabili formazioni del match",
+      "url": "https://sport.sky.it/calcio/serie-a/video/2027/01/02/cagliari-genoa-probabili-formazioni-news-1150851"
+     },
+     {
+      "ricerca": "ascolti tv",
+      "paese": "IT",
+      "volume": 10000,
+      "volume_testo": "10000+",
+      "notizia": "La bella addormentata nel bosco",
+      "url": "https://www.raiplay.it/dirette/rai1/La-bella-addormentata-nel-bosco-aa80c169-4ea6-4fc2-ac22-7fa2b393cec5.html"
+     },
+     {
+      "ricerca": "brighton & hove albion - manchester united",
+      "paese": "IT",
+      "volume": 1000,
+      "volume_testo": "1000+",
+      "notizia": "Brighton & Hove Albion vs Manchester United: Premier League preview, team news, stats & head-to-head",
+      "url": "https://www.bbc.com/sport/football/live/cky99djwx4y1t"
+     },
+     {
+      "ricerca": "dusan vlahovic",
+      "paese": "IT",
+      "volume": 200,
+      "volume_testo": "200+",
+      "notizia": "Man Utd reach decision on signing Dusan Vlahovic from Besiktas in January",
+      "url": "https://www.teamtalk.com/manchester-united/man-utd-reach-decision-signing-dusan-vlahovic-besiktas-january"
+     },
+     {
+      "ricerca": "jon bernthal",
+      "paese": "IT",
+      "volume": 200,
+      "volume_testo": "200+",
+      "notizia": "Netflix’s ‘His & Hers’ Was the Most-Watched TV Series of 2026; ‘Dick Clark’s New Year’s Rockin’ Eve’ Tops Specials",
+      "url": "https://variety.com/2026/tv/news/netflix-his-hers-most-watched-tv-series-2026-1236986410/"
+     },
+     {
+      "ricerca": "vr46 racing",
+      "paese": "IT",
+      "volume": 200,
+      "volume_testo": "200+",
+      "notizia": "MotoGP, Pertamina disappears from the VR46 logo. But where have the big sponsors gone?",
+      "url": "https://www.gpone.com/en/2027/01/02/motogp/pertamina-disappears-from-the-vr46-logo-but-where-have-the-big-sponsors-gone.html"
+     },
+     {
+      "ricerca": "yahoo! finanza",
+      "paese": "IT",
+      "volume": 200,
+      "volume_testo": "200+",
+      "notizia": "Dow drops nearly 500 points as tech weakness drags market to a third losing day",
+      "url": "https://www.cnbc.com/2026/12/29/stock-market-today-live-updates.html"
+     },
+     {
+      "ricerca": "cagliari vs genoa",
+      "paese": "IT",
+      "volume": 200,
+      "volume_testo": "200+",
+      "notizia": "Cagliari-Genoa, Pisacane's squad list for the Serie A match",
+      "url": "https://www.unionesarda.it/en/cagliari-genoa-pisacane39-s-squad-list-first-call-up-for-primavera-player-mawassa-ch274ffm"
+     },
+     {
+      "ricerca": "frangia",
+      "paese": "IT",
+      "volume": 200,
+      "volume_testo": "200+",
+      "notizia": "La frangia di Elisabetta Canalis è tutto quello che desideriamo per il 2027",
+      "url": "https://www.elle.com/it/bellezza-beauty/capelli/a74756681/taglio-capelli-frangia-elisabetta-canalis-tendenze-2027/"
+     },
+     {
+      "ricerca": "sport oggi in tv rai",
+      "paese": "IT",
+      "volume": 200,
+      "volume_testo": "200+",
+      "notizia": "Dove vedere Monza-Milan, Roma-Frosinone, Fiorentina-Lazio: sport in tv del 2 gennaio",
+      "url": "https://www.gazzetta.it/spettacolo-tv-gossip/storie/02-01-2027/dove-vedere-monza-milan-roma-frosinone-e-sport-in-tv-2-gennaio-2027/calcio.shtml"
+     }
+    ]
+   }
+  },
+  "Europa": {
+   "temi": [],
+   "fonti": {
+    "google_trends": [
+     {
+      "ricerca": "raúl cimas",
+      "paese": "ES",
+      "volume": 50000,
+      "volume_testo": "50000+",
+      "notizia": "Who was Raúl Cimas: his best series, programs, and where to watch them",
+      "url": "https://www.democrata.es/en/current-events/who-was-raul-cimas-his-best-series-programs-and-where-to-watch-them/"
+     },
+     {
+      "ricerca": "brücke",
+      "paese": "DE",
+      "volume": 5000,
+      "volume_testo": "5000+",
+      "notizia": "Russland verlegt Verkehr: Autos rollen über Eisenbahnteil der Krim-Brücke",
+      "url": "https://www.n-tv.de/politik/Autos-rollen-ueber-die-Krim-Zugbruecke-id31694906.html"
+     },
+     {
+      "ricerca": "brighton – man utd",
+      "paese": "FR",
+      "volume": 5000,
+      "volume_testo": "5000+",
+      "notizia": "Brighton v Manchester United: Premier League – live",
+      "url": "https://www.theguardian.com/football/live/2027/jan/02/brighton-v-manchester-united-premier-league-live-score-updates"
+     },
+     {
+      "ricerca": "netflix miniserie thriller neu",
+      "paese": "DE",
+      "volume": 2000,
+      "volume_testo": "2000+",
+      "notizia": "The Twin mit Jamie Dornan auf Netflix: Wahrheit? Welche Wahrheit? - Medien - SZ.de",
+      "url": "https://www.sueddeutsche.de/medien/jamie-dornan-the-twin-netflix-serie-kritik-li.3599478"
+     },
+     {
+      "ricerca": "brighton - manchester united",
+      "paese": "ES",
+      "volume": 2000,
+      "volume_testo": "2000+",
+      "notizia": "Brighton vs Man Utd LIVE! Premier League score updates, news, prediction and line-ups",
+      "url": "https://www.skysports.com/football/live-blog/13610875/brighton-vs-man-utd-live-premier-league-score-updates-news-prediction-and-line-ups"
+     },
+     {
+      "ricerca": "luke shaw",
+      "paese": "GB",
+      "volume": 2000,
+      "volume_testo": "2000+",
+      "notizia": "Now not the time for Shaw and Maguire contract talks - Pochettino",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6geenzn487zo"
+     },
+     {
+      "ricerca": "aktie",
+      "paese": "DE",
+      "volume": 1000,
+      "volume_testo": "1000+",
+      "notizia": "Cable ONE-Aktie über 38-Tage-Linie",
+      "url": "https://www.boerse.de/nachrichten/Cable-ONE-Aktie-ueber-38-Tage-Linie/38792852"
+     },
+     {
+      "ricerca": "coletta rydzek",
+      "paese": "DE",
+      "volume": 1000,
+      "volume_testo": "1000+",
+      "notizia": "Livestream: Langlauf der Frauen in Les Rousses",
+      "url": "https://www.sportschau.de/wintersport/langlauf/verfolgung-der-frauen-in-les-rousses,livestream-langlauf-les-rousses-100.html"
+     },
+     {
+      "ricerca": "n'oubliez pas les paroles !",
+      "paese": "FR",
+      "volume": 1000,
+      "volume_testo": "1000+",
+      "notizia": "ENTRETIEN. « Je pars comme je suis arrivée » : Marie, cinquième plus grande maestra, est éliminée de « N’oubliez pas les paroles »",
+      "url": "https://programmetv.ouest-france.fr/divers/jeu/n-oubliez-pas-les-paroles-m96227549/entretien-je-pars-comme-je-suis-arrivee-marie-cinquieme-plus-grande-maestra-est-eliminee-de-noubliez-pas-les-paroles-df2d6dd8-02c0-11f2-8655-5e6c9321deed"
+     },
+     {
+      "ricerca": "take-two interactive",
+      "paese": "FR",
+      "volume": 1000,
+      "volume_testo": "1000+",
+      "notizia": "GTA 6 Online: Take-Two CEO to speak at CES 2027",
+      "url": "https://www.xboxygen.com/en/news-en/380363-gta-6-online-take-two-ceo-ces-2027"
+     },
+     {
+      "ricerca": "jorge lorenzo",
+      "paese": "ES",
+      "volume": 1000,
+      "volume_testo": "1000+",
+      "notizia": "",
+      "url": ""
+     },
+     {
+      "ricerca": "brighton – manunited",
+      "paese": "DE",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "Brighton vs. Man United Tipp, Quoten, News, Prognose & TV-Übertragung",
+      "url": "https://www.tipico.de/wett-tipps/sportwetten-news/brighton-vs-man-united-tipp-quoten-news-prognose-tv-uebertragung"
+     },
+     {
+      "ricerca": "brighton vs man utd",
+      "paese": "DE",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "Brighton & Hove Albion vs Manchester United: Premier League preview, team news, stats & head-to-head",
+      "url": "https://www.bbc.com/sport/football/live/cky99djwx4y1t"
+     },
+     {
+      "ricerca": "carney chukwuemeka",
+      "paese": "DE",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "Was steckt dahinter? BVB-Star löscht plötzlich alle Dortmund-Fotos!",
+      "url": "https://www.bild.de/sport/fussball/was-steckt-dahinter-bvb-star-loescht-ploetzlich-alle-dortmund-fotos-6b38d402a11b8fcd3185264b"
+     },
+     {
+      "ricerca": "om mercato",
+      "paese": "FR",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "Bruno Genesio, l'entraîneur de l'OM avant d'aller à Brest : « Malgré la décision de la DNCG, on n'a pas la possibilité de faire tout et n'importe quoi »",
+      "url": "https://www.lequipe.fr/Football/Actualites/Bruno-genesio-l-entraineur-de-l-om-avant-d-aller-a-brest-malgre-la-decision-de-la-dncg-on-n-a-pas-la-possibilite-de-faire-tout-et-n-importe-quoi/1754009"
+     }
+    ]
+   }
+  },
+  "Mondo": {
+   "temi": [],
+   "fonti": {
+    "google_trends": [
+     {
+      "ricerca": "sydney thunder vs perth scorchers standings",
+      "paese": "IN",
+      "volume": 20000,
+      "volume_testo": "20000+",
+      "notizia": "Big Bash Tips Matches 21 and 22: Big runs at Showground and keep on with Short",
+      "url": "https://betting.betfair.com/cricket/big-bash/big-bash-tips-matches-21-and-22-big-runs-at-showground-and-keep-on-with-short-010127-194.html"
+     },
+     {
+      "ricerca": "brow",
+      "paese": "US",
+      "volume": 10000,
+      "volume_testo": "10000+",
+      "notizia": "Warriors GM says Kristaps Porzingis' no-show was a 'lowbrow move'",
+      "url": "https://www.espn.com/nba/story/_/id/50940501/warriors-gm-says-kristaps-porzingis-no-show-was-low-brow"
+     },
+     {
+      "ricerca": "brighton vs man utd",
+      "paese": "IN",
+      "volume": 10000,
+      "volume_testo": "10000+",
+      "notizia": "Brighton vs Man Utd LIVE! Premier League score updates, news, prediction and line-ups",
+      "url": "https://www.skysports.com/football/live-blog/13610875/brighton-vs-man-utd-live-premier-league-score-updates-news-prediction-and-line-ups"
+     },
+     {
+      "ricerca": "brighton x manchester united",
+      "paese": "BR",
+      "volume": 5000,
+      "volume_testo": "5000+",
+      "notizia": "Brighton vs Manchester United Confirmed Lineups",
+      "url": "https://www.whoscored.com/news/0Y4Gh8OhOUOZ6bfnzPTzqQ/show/cng112-20270102-brighton-vs-manchester-united-confirmed-lineup-1798889188"
+     },
+     {
+      "ricerca": "brighton vs man utd",
+      "paese": "US",
+      "volume": 2000,
+      "volume_testo": "2000+",
+      "notizia": "Brighton & Hove Albion vs Manchester United: Premier League preview, team news, stats & head-to-head",
+      "url": "https://www.bbc.com/sport/football/live/cky99djwx4y1t"
+     },
+     {
+      "ricerca": "pittsburgh",
+      "paese": "US",
+      "volume": 2000,
+      "volume_testo": "2000+",
+      "notizia": "Seven people, including juvenile, shot during New Year's party in Pittsburgh",
+      "url": "https://www.wtae.com/article/five-people-shot-in-marshall-shadeland-pittsburgh-police-investigating/74826153"
+     },
+     {
+      "ricerca": "por você",
+      "paese": "BR",
+      "volume": 2000,
+      "volume_testo": "2000+",
+      "notizia": "Por Você: Peixe é preso após briga com Aroldo",
+      "url": "https://gshow.globo.com/novelas/por-voce/vem-por-ai/noticia/por-voce-peixe-e-preso-apos-briga-com-aroldo.ghtml"
+     },
+     {
+      "ricerca": "oman",
+      "paese": "IN",
+      "volume": 2000,
+      "volume_testo": "2000+",
+      "notizia": "Prime Minister expresses deep concern over recent developments in West Asia; urges restraint, dialogue and diplomacy",
+      "url": "https://www.narendramodi.in/prime-minister-expresses-deep-concern-over-recent-developments-in-west-asia-urges-restraint-dialogue-and-diplomacy-2nd-january-2027-611667"
+     },
+     {
+      "ricerca": "bbc news",
+      "paese": "US",
+      "volume": 1000,
+      "volume_testo": "1000+",
+      "notizia": "David Miliband: 2027 'shaping up to be year of living dangerously'",
+      "url": "https://www.bbc.com/news/articles/cr8661pglw9go"
+     },
+     {
+      "ricerca": "aline fanju",
+      "paese": "BR",
+      "volume": 1000,
+      "volume_testo": "1000+",
+      "notizia": "Aline Fanju fala do diagnóstico de mieloma múltiplo, da preparação para transplante e do apoio da família",
+      "url": "https://oglobo.globo.com/play/entrevistas/noticia/2027/01/02/aline-fanju-fala-do-diagnostico-de-mieloma-multiplo-da-preparacao-para-transplante-e-do-apoio-da-familia.ghtml"
+     },
+     {
+      "ricerca": "cagliari x genoa",
+      "paese": "BR",
+      "volume": 1000,
+      "volume_testo": "1000+",
+      "notizia": "Cagliari x Genoa ao vivo hoje: onde assistir ao jogo na TV e por streaming?",
+      "url": "https://www.goal.com/br/not%C3%ADcias/cagliari-x-genoa-ao-vivo-hoje-onde-assistir-ao-jogo-na-tv-e-por-streaming/blt1fed0d8c034c6703"
+     },
+     {
+      "ricerca": "love and war",
+      "paese": "IN",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "‘Do You Love Me Like A Dog’: Alia Bhatt sets the stage ablaze in ‘Love & War’ song",
+      "url": "https://www.telegraphindia.com/entertainment/do-you-love-me-like-a-dog-alia-bhatt-sets-the-stage-ablaze-in-love-war-song/cid/2197232"
+     },
+     {
+      "ricerca": "cagliari vs genoa",
+      "paese": "IN",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "Watch Cagliari vs Genoa live today: TV channel and streaming details",
+      "url": "https://www.goal.com/en-in/news/watch-cagliari-vs-genoa-live-today-tv-channel-and-streaming-details/blt1fed0d8c034c6703"
+     },
+     {
+      "ricerca": "चोरी",
+      "paese": "IN",
+      "volume": 500,
+      "volume_testo": "500+",
+      "notizia": "बूंदी में शोरूम की छत से कॉपर वायर चोरी: सीसीटीवी में दिखा चोर; लगातार चोरी से व्यापारियों में नाराजगी",
+      "url": "https://www.bhaskar.com/local/rajasthan/bundi/news/bundi-showroom-copper-wire-theft-cctv-footage-traders-protest-140175126.html"
+     },
+     {
+      "ricerca": "cagliari - genoa",
+      "paese": "US",
+      "volume": 200,
+      "volume_testo": "200+",
+      "notizia": "Cagliari-Genoa, le formazioni ufficiali: Pisacane con Sugamele, De Rossi lancia Lucca",
+      "url": "https://www.gazzetta.it/calcio/fantanews/02-01-2027/cagliari-genoa-le-formazioni-ufficiali-tutti-i-titolari.shtml"
+     }
+    ]
+   }
+  }
+ }
+}
